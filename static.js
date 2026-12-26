@@ -46,7 +46,7 @@ body{margin:0}
 .sw{max-width:960px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
 .sh-top{border-bottom:2px solid var(--line);background:var(--bg)}
 .sh-top .sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap}
-.sh-top .lg{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.sh-top .lg{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
 .sh-top nav{display:flex;gap:4px 14px;flex-wrap:wrap;font-weight:700;font-size:14px}
 .sh-top nav a{color:var(--ink);text-decoration:none;padding:8px 0}
 @media(max-width:520px){.sh-top .sw{gap:0;padding-block:8px}.sh-top nav{gap:0 12px;font-size:13px}}
@@ -54,8 +54,8 @@ main.sw{padding-block:24px 56px}
 .bc ol{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px;padding:0;font-size:13px;color:var(--sub)}
 .bc li+li::before{content:"›";margin-right:4px}
 .bc a{color:var(--sub);padding:0;font-weight:400;font-size:13px;min-height:0;display:inline}
-h1{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(24px,4.6vw,36px);line-height:1.3;margin:0 0 10px;text-wrap:balance}
-h2{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(19px,3vw,24px);margin:36px 0 10px}
+h1{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:clamp(24px,4.6vw,36px);line-height:1.3;margin:0 0 10px;text-wrap:balance}
+h2{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:clamp(19px,3vw,24px);margin:36px 0 10px}
 .lead{color:var(--sub);margin:0 0 18px;max-width:62ch}
 .facts{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px 14px;margin:0;padding:16px 18px;border:2px solid var(--line);border-radius:14px;background:var(--card)}
 .facts dt{color:var(--sub);font-weight:700}.facts dd{margin:0;font-weight:700}
@@ -70,7 +70,7 @@ h2{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(19px
 .done{display:inline-block;background:var(--sub);color:var(--bg);border-radius:6px;padding:2px 10px;font-weight:900;margin-bottom:10px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .vgrid a{display:block;padding:14px 16px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
-.vgrid b{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:18px;display:block}
+.vgrid b{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:18px;display:block}
 .vgrid span{color:var(--sub);font-size:14px}
 .months{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .months a{padding:8px 14px;border:2px solid var(--line);border-radius:999px;font-weight:700;color:var(--ink);text-decoration:none}
@@ -95,7 +95,7 @@ h2{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(19px
 .wk{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
 .wk a{display:block;padding:16px 18px;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none}
 .wk .lb{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:900;margin-bottom:8px}
-.wk b{display:block;font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:19px;line-height:1.35;margin-bottom:6px}
+.wk b{display:block;font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:19px;line-height:1.35;margin-bottom:6px}
 .wk span{display:block;color:var(--sub);font-size:14px}
 `;
 const header = `<header class="sh-top"><div class="sw"><a class="lg" href="/">${SITE}</a><nav aria-label="メイン"><a href="/schedule/">スケジュール</a><a href="/shindan/">診断</a><a href="/bands/">バンド</a><a href="/venues/">ライブハウス</a><a href="/guide/">はじめての方へ</a><a href="/my/">マイリスト</a></nav></div></header>`;
@@ -118,7 +118,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:t
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sawarabi+Gothic&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
 <link rel="stylesheet" href="/assets/page.css">
 ${ld.map(jsonld).join('\n')}
 </head>
