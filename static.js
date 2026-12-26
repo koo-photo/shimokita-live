@@ -79,7 +79,7 @@ h2{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(19px
 .sf nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
 .sf a{color:var(--ink)}
 .note{color:var(--sub);font-size:14px}
-.easy{display:inline-block;background:#1f8a4c;color:#fff;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:900;margin-right:6px;vertical-align:2px}
+.easy{display:inline-block;background:#ddf3ec;color:#1e6b59;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:900;margin-right:6px;vertical-align:2px}
 .evl .t .easy{font-size:11px}
 .blinks{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0;padding:0;list-style:none}
 .blinks a{display:inline-block;padding:6px 12px;border:2px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
