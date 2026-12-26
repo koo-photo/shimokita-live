@@ -915,6 +915,9 @@ function start(d){
     setup(data);
     if(d?.st)st=d.st;if(d?.tab)tab=d.tab;if(d?.f)FS.forEach((i,n)=>{if(d.f[n]!=null)$(i).value=d.f[n]});if(d?.fav)$("fFav").checked=true;
     renderFinder();renderEvents();renderBands();renderVenues();renderMy();renderCreator();renderPickup();renderWeek();renderListing();openShared();
+    // データを表示し終えてから、URLの#の位置（例：#listing）へ移動し直す（読み込み中にページが伸びてずれるため）
+    const goHash=()=>{const id=decodeURIComponent(location.hash.slice(1));const t=id&&document.getElementById(id);if(t)t.scrollIntoView({behavior:"instant",block:"start"})};
+    if(location.hash&&!d?.st){requestAnimationFrame(goHash);setTimeout(goHash,400);(document.fonts?.ready||Promise.resolve()).then(()=>setTimeout(goHash,50))}
   }).catch(()=>{$("src").textContent="スケジュールを読み込めませんでした。時間をおいて再読み込みしてください。";$("finder").innerHTML="<h3>読み込みに失敗しました</h3>"});
 }
 h?.ready?h.ready(start):start(h?.data??{});
