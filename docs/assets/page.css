@@ -260,6 +260,7 @@ nav a:hover{color:var(--redk)}
 #lform .radios label{display:inline-flex;grid-template-columns:none;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;font-size:14px}
 #lform .radios input{width:18px;height:18px;min-height:0;accent-color:var(--red)}
 #lout{display:grid;gap:10px}
+#lout[hidden]{display:none}
 #lout textarea{width:100%;min-height:200px;font:inherit;font-size:14px;border:2px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
 .err{color:var(--redk);font-weight:700;font-size:14px;margin:0}
 

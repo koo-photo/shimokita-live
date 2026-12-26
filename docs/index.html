@@ -390,6 +390,7 @@ nav a:hover{color:var(--redk)}
 #lform .radios label{display:inline-flex;grid-template-columns:none;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;font-size:14px}
 #lform .radios input{width:18px;height:18px;min-height:0;accent-color:var(--red)}
 #lout{display:grid;gap:10px}
+#lout[hidden]{display:none}
 #lout textarea{width:100%;min-height:200px;font:inherit;font-size:14px;border:2px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
 .err{color:var(--redk);font-weight:700;font-size:14px;margin:0}
 </style>
@@ -868,16 +869,17 @@ document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.clos
 const UA=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1),AND=/Android/.test(UA),MOB=IOS||AND;
 let GM={web:"",app:""};
 // PC：新しいタブで開く。開けない環境（アプリ内ブラウザなど）では同じタブで開く
-function openGmail(ev){if(MOB)return;ev.preventDefault();let w=null;try{w=window.open(GM.web,"_blank");if(w)w.opener=null}catch(_){}if(!w)location.assign(GM.web)}
+function openGmail(ev){if(!GM.web){ev.preventDefault();buildListing(false);return}if(MOB)return;ev.preventDefault();let w=null;try{w=window.open(GM.web,"_blank");if(w)w.opener=null}catch(_){}if(!w)location.assign(GM.web)}
 function renderListing(){
   const L=SITE.listing||{},c=SITE.creator||{};
   if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+(MOB?"（Gmailアプリが入っていないときや開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください。iPhoneで「“Gmail”で開きますか？」と出たら「開く」を押してください）":"（Gmailが開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください）");$("lout").appendChild(pe)}
   $("lVenue").innerHTML=V.map(v=>`<option>${esc(v.name)}</option>`).join("")+"<option>その他（下北沢）</option>";
   $("lsend").innerHTML=[L.email?`<a class="btn r" id="lgmail" href="#" target="_blank" rel="noopener">${MOB?"Gmailアプリで送る":"Gmail（ブラウザ）で送る"} ↗</a><a class="btn o" id="lmail" href="#">メールアプリで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
 }
-$("lform").addEventListener("submit",ev=>{
-  ev.preventDefault();const f=ev.target,g=n=>(f.elements[n].value||"").trim(),miss=[["who","お名前・団体名"],["date","公演日"],["title","公演名"],["contact","連絡先"]].filter(([n])=>!g(n));
-  const er=$("lerr");if(miss.length){er.hidden=false;er.textContent=miss.map(x=>x[1]).join("・")+"を入力してください";f.elements[miss[0][0]].focus();return}
+// 文面をつくる（quiet=true は入力を直したときの作り直し：エラー表示やスクロールをしない）
+function buildListing(quiet){
+  const f=$("lform"),g=n=>(f.elements[n].value||"").trim(),miss=[["who","お名前・団体名"],["date","公演日"],["title","公演名"],["contact","連絡先"]].filter(([n])=>!g(n));
+  const er=$("lerr");if(miss.length){if(quiet)return false;er.hidden=false;er.textContent=miss.map(x=>x[1]).join("・")+"を入力してください";f.elements[miss[0][0]].focus();return false}
   er.hidden=true;const kind=f.querySelector("[name=kind]:checked").value;
   const txt=[`【シモキタ ライブナビ】${kind}のご相談`,`お名前・団体名：${g("who")}（${g("role")}）`,`公演日：${g("date").replace(/-/g,"/")}`,`会場：${g("venue")}`,`公演名：${g("title")}`,g("time")&&`開場／開演：${g("time")}`,g("price")&&`料金：${g("price")}`,g("acts")&&`出演：${g("acts")}`,g("url")&&`チケット：${g("url")}`,g("text")&&`紹介文：${g("text")}`,`連絡先：${g("contact")}`].filter(Boolean).join("\n");
   $("ltext").value=txt;$("lout").hidden=false;$("lcopy").dataset.copy=txt;
@@ -886,8 +888,13 @@ $("lform").addEventListener("submit",ev=>{
   GM.web="https://mail.google.com/mail/?view=cm&fs=1&to="+enc(to)+"&su="+enc(sub)+"&body="+enc(txt);
   GM.app=IOS?"googlegmail:///co?to="+enc(to)+"&subject="+enc(sub)+"&body="+enc(txt):AND?"intent:mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt)+"#Intent;action=android.intent.action.SENDTO;package=com.google.android.gm;S.browser_fallback_url="+enc(GM.web)+";end":"";
   if(gm){gm.href=MOB?GM.app:GM.web;if(MOB)gm.removeAttribute("target");if(!gm.dataset.on){gm.addEventListener("click",openGmail);gm.dataset.on="1"}}
-  $("lout").scrollIntoView({behavior:"smooth",block:"nearest"});
-});
+  if(!quiet)$("lout").scrollIntoView({behavior:"smooth",block:"nearest"});
+  return true;
+}
+$("lform").addEventListener("submit",ev=>{ev.preventDefault();buildListing(false)});
+// 文面をつくったあとに入力を直したら、送る内容も自動で作り直す
+$("lform").addEventListener("input",()=>{if(!$("lout").hidden)buildListing(true)});
+$("lform").addEventListener("change",()=>{if(!$("lout").hidden)buildListing(true)});
 // ---- データ読み込み（events.json を差し替えるだけで更新できる） ----
 function setup(data){
   updated=data.updated||"";SITE=data.site||{};STN=data.station||null;V=data.venues;venueById=Object.fromEntries(V.map(v=>[v.id,v]));
