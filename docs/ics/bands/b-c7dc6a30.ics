@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:金魚太郎の下北沢ライブ（シモキタ ライブ
+ ナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-28-mona-45b424@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T173000
+DTEND;TZID=Asia/Tokyo:20261228T210000
+SUMMARY:『MÅNGATA mona records年末イベント2026』（mona records
+ ）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 17:30／開演 17:30\n出演：fazeer era（band set
+ ）、東京タブレッツ娘、金魚太郎、まつりのはなを買
+ いに行く、Wang-Wang（旺旺）、どっちつかズ、猿臂 -Empi
+ -\nhttps://shimokita-live.com/events/2026-12-28-mona-45b424/
+URL:https://shimokita-live.com/events/2026-12-28-mona-45b424/
+END:VEVENT
+END:VCALENDAR

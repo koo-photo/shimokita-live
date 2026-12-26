@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:奔走狂走局の下北沢ライブ（シモキタ ライ
+ ブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-chikamichi-7f13b5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:『Jinsei ni Namida Ari』CHIKAMICHI COUNTDOWN ~2026→2027~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：アイジロ。、おかえり、かんぺきな星
+ 、シベリアンハスキー、セツナフレンド、フランジウ
+ ラル、奔走狂走局、ヨルノピクニック\nhttps://shimokita-l
+ ive.com/events/2026-12-30-chikamichi-7f13b5/
+URL:https://shimokita-live.com/events/2026-12-30-chikamichi-7f13b5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-chikamichi-a92efe@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：山崎大樹(deddecay)、Reinore、おかえり、
+ 奔走狂走局、grating hunny、アンジーモーテル\nチケット
+ ：https://chikamichi-otemae.com/chikamichi/4231/\nhttps://shimokita-liv
+ e.com/events/2027-01-31-chikamichi-a92efe/
+URL:https://shimokita-live.com/events/2027-01-31-chikamichi-a92efe/
+END:VEVENT
+END:VCALENDAR

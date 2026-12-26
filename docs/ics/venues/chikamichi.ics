@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢近道のライブ（シモキタ ライブナビ
+ ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-chikamichi-7b41f6@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T183000
+DTEND;TZID=Asia/Tokyo:20261226T220000
+SUMMARY:Jinsei ni Namida Ari ~2026→2027~（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:開場 18:30／開演 19:00\n出演：deddecay、Reinore、
+ レイラ\nhttps://shimokita-live.com/events/2026-12-26-chikamichi-7b41f
+ 6/
+URL:https://shimokita-live.com/events/2026-12-26-chikamichi-7b41f6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-chikamichi-7f13b5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:『Jinsei ni Namida Ari』CHIKAMICHI COUNTDOWN ~2026→2027~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：アイジロ。、おかえり、かんぺきな星
+ 、シベリアンハスキー、セツナフレンド、フランジウ
+ ラル、奔走狂走局、ヨルノピクニック\nhttps://shimokita-l
+ ive.com/events/2026-12-30-chikamichi-7f13b5/
+URL:https://shimokita-live.com/events/2026-12-30-chikamichi-7f13b5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-chikamichi-e2f27f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:近道大忘年会2026（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：折川仁(奔走狂走局)、宮路三鼓(ドカド
+ カ)、戌亥(Cera)、あるた(あいか:クラブ)、サトヨシ(BIG 
+ MOUSE GLORY)、コクボ(人間模様)、モモノマナト(爛漫天国
+ )、サンドウ(そよ風1万発)、カノン(三毛とアネモネ)、
+ 森 奎太朗 (AUBREI)、守屋友翔(Ripcord)\nチケット：https://c
+ hikamichi-otemae.com/chikamichi/4249/\nhttps://shimokita-live.com/events
+ /2026-12-31-chikamichi-e2f27f/
+URL:https://shimokita-live.com/events/2026-12-31-chikamichi-e2f27f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-chikamichi-59e64c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:『Jinsei ni Namida Ari』-下北沢近道4周年記念公演-（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：ひおり(band set)、ヨルノピクニック、ONE
+ DA！、エントラスト、LATERE\nチケット：https://chikamichi-o
+ temae.com/chikamichi/4232/\nhttps://shimokita-live.com/events/2027-01-06
+ -chikamichi-59e64c/
+URL:https://shimokita-live.com/events/2027-01-06-chikamichi-59e64c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-chikamichi-ff1217@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:BIG MOUSE GLORY pre. 連続自主企画第一弾「躁鬱爆散GI
+ G!」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：BIG MOUSE GLORY、ガロ、あいか:クラブ、極
+ 東飯店\nチケット：https://chikamichi-otemae.com/chikamichi/4209/
+ \nhttps://shimokita-live.com/events/2027-01-08-chikamichi-ff1217/
+URL:https://shimokita-live.com/events/2027-01-08-chikamichi-ff1217/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-chikamichi-21c5fe@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:雨ノ杏 1st ONE-MAN LIVE 『旱天の慈雨』（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：雨ノ杏\nチケット：https://chikamichi-otemae.
+ com/chikamichi/4211/\nhttps://shimokita-live.com/events/2027-01-09-chika
+ michi-21c5fe/
+URL:https://shimokita-live.com/events/2027-01-09-chikamichi-21c5fe/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-chikamichi-896ed1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:『Small Light』-下北沢近道４周年記念公演-（近道
+ ）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：suzuro、雨つつ寝、KOMAGOME、The Märbles、No
+ ime。\nチケット：https://chikamichi-otemae.com/chikamichi/4234/\nh
+ ttps://shimokita-live.com/events/2027-01-11-chikamichi-896ed1/
+URL:https://shimokita-live.com/events/2027-01-11-chikamichi-896ed1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-chikamichi-44253c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:fusion（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：無患子、LONELY BABY DOLL、CKOUR\nチケット
+ ：https://chikamichi-otemae.com/chikamichi/4252/\nhttps://shimokita-liv
+ e.com/events/2027-01-12-chikamichi-44253c/
+URL:https://shimokita-live.com/events/2027-01-12-chikamichi-44253c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-chikamichi-6265ce@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:人工天国 企画公演『式日』（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：人工天国、ベイビーフーノー、是猫\n
+ チケット：https://chikamichi-otemae.com/chikamichi/4132/\nhttps://s
+ himokita-live.com/events/2027-01-15-chikamichi-6265ce/
+URL:https://shimokita-live.com/events/2027-01-15-chikamichi-6265ce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-chikamichi-280660@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:ドラマチックアラスカ pre.「アラスカナイズゼロ
+ キョリワンマン 2026-2027」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：ドラマチックアラスカ\nチケット：https
+ ://chikamichi-otemae.com/chikamichi/4168/\nhttps://shimokita-live.com/ev
+ ents/2027-01-17-chikamichi-280660/
+URL:https://shimokita-live.com/events/2027-01-17-chikamichi-280660/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-chikamichi-4dbaf7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:「utopia」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：宇宙遊泳、軒下はたち、Kina Krush、sweatp
+ ool、yorishiro\nチケット：https://chikamichi-otemae.com/chikamichi
+ /4189/\nhttps://shimokita-live.com/events/2027-01-20-chikamichi-4dbaf7/
+URL:https://shimokita-live.com/events/2027-01-20-chikamichi-4dbaf7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-chikamichi-740406@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:変態エンジン&下北沢近道 共催自主企画「ボーイ
+ ・ミーツ・変態」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：変態エンジン、ベイビーフーノー、帰
+ 翠域、あいか:クラブ\nチケット：https://chikamichi-otemae.c
+ om/chikamichi/4205/\nhttps://shimokita-live.com/events/2027-01-21-chikam
+ ichi-740406/
+URL:https://shimokita-live.com/events/2027-01-21-chikamichi-740406/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-chikamichi-d336de@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:超☆社会的サンダル pre.「新☆春 楽園、此処二
+ 有リ。其之二」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：超☆社会的サンダル\nチケット：https://
+ chikamichi-otemae.com/chikamichi/4207/\nhttps://shimokita-live.com/event
+ s/2027-01-24-chikamichi-d336de/
+URL:https://shimokita-live.com/events/2027-01-24-chikamichi-d336de/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-chikamichi-65d493@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:「HAPPY NIGHT」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：アイオモイ、トラックジャケッツ、み
+ あれ、toy2、white octopus\nチケット：https://chikamichi-otemae.
+ com/chikamichi/4236/\nhttps://shimokita-live.com/events/2027-01-27-chika
+ michi-65d493/
+URL:https://shimokita-live.com/events/2027-01-27-chikamichi-65d493/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-chikamichi-5f4bf5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：浦小雪(Sundae May Club)、前田祐快(さらば
+ 帝国)、江野利内\nチケット：https://chikamichi-otemae.com/chi
+ kamichi/4227/\nhttps://shimokita-live.com/events/2027-01-28-chikamichi-5
+ f4bf5/
+URL:https://shimokita-live.com/events/2027-01-28-chikamichi-5f4bf5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-chikamichi-f061c3@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：かんぺきな星、ヘアピンカーブ、teiichi
+ \nチケット：https://chikamichi-otemae.com/chikamichi/4229/\nhttps:/
+ /shimokita-live.com/events/2027-01-29-chikamichi-f061c3/
+URL:https://shimokita-live.com/events/2027-01-29-chikamichi-f061c3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-chikamichi-f6178a@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：night roomers、ヨルノピクニック、アイジ
+ ロ。、シベリアンハスキー、海月にさされたら、irienc
+ hy\nチケット：https://chikamichi-otemae.com/chikamichi/4230/\nhttps
+ ://shimokita-live.com/events/2027-01-30-chikamichi-f6178a/
+URL:https://shimokita-live.com/events/2027-01-30-chikamichi-f6178a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-chikamichi-a92efe@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：山崎大樹(deddecay)、Reinore、おかえり、
+ 奔走狂走局、grating hunny、アンジーモーテル\nチケット
+ ：https://chikamichi-otemae.com/chikamichi/4231/\nhttps://shimokita-liv
+ e.com/events/2027-01-31-chikamichi-a92efe/
+URL:https://shimokita-live.com/events/2027-01-31-chikamichi-a92efe/
+END:VEVENT
+END:VCALENDAR

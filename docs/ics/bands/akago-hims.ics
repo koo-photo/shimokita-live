@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akago himsの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-holic-22af55@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day4（LIVEHOLI
+ C）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:出演：Pororoca、Akago hims、Phantom Style、イロムク
+ \nhttps://shimokita-live.com/events/2026-12-31-holic-22af55/
+URL:https://shimokita-live.com/events/2026-12-31-holic-22af55/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-chikamatsu-95d7f8@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270125T171500
+DTEND;TZID=Asia/Tokyo:20270125T204500
+SUMMARY:『CHIKAMATSU SAMPLER 2027』収録アーティスト選考ライ
+ ブ（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:開場 17:15／開演 17:45\n出演：セピアランド、Dr
+ op!!!!、サンカクスイ、Akago hims、Re:Flame、JUGEM.\nチケッ
+ ト：https://chikamatsu-nite.com/schedule/2027/01/25-id3702.php\nhttps:
+ //shimokita-live.com/events/2027-01-25-chikamatsu-95d7f8/
+URL:https://shimokita-live.com/events/2027-01-25-chikamatsu-95d7f8/
+END:VEVENT
+END:VCALENDAR

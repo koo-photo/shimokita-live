@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:レイラの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-chikamichi-7b41f6@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T183000
+DTEND;TZID=Asia/Tokyo:20261226T220000
+SUMMARY:Jinsei ni Namida Ari ~2026→2027~（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:開場 18:30／開演 19:00\n出演：deddecay、Reinore、
+ レイラ\nhttps://shimokita-live.com/events/2026-12-26-chikamichi-7b41f
+ 6/
+URL:https://shimokita-live.com/events/2026-12-26-chikamichi-7b41f6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mosaic-f6ffc1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:COUNTDOWN MOSAiC 2026➤2027（MOSAiC）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:出演：ENEMY FLECK、スランプガール、Viewtrade、
+ フジタカコ、プライドの高い深夜のコンビニアルバイ
+ ト、Blue rose paradigm、「夜と同時に、動き出す。」、レ
+ イラ\nhttps://shimokita-live.com/events/2026-12-30-mosaic-f6ffc1/
+URL:https://shimokita-live.com/events/2026-12-30-mosaic-f6ffc1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-chikamatsu-a59a25@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.5（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:出演：プライドの高い深夜のコンビニアルバ
+ イト、レイラ、ノーボアダムズ、東京パピーズ、弁天
+ ランド、マイアミパーティ\nhttps://shimokita-live.com/events/
+ 2026-12-30-chikamatsu-a59a25/
+URL:https://shimokita-live.com/events/2026-12-30-chikamatsu-a59a25/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-mosaic-92f3cd@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T183000
+DTEND;TZID=Asia/Tokyo:20270107T220000
+SUMMARY:Mercy Woodpecker × レイラ pre 「ニコイチ！」（MOSAiC
+ ）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Mercy Woodpecker、レ
+ イラ\nチケット：https://livepocket.jp/e/l6y58\nhttps://shimokita-
+ live.com/events/2027-01-07-mosaic-92f3cd/
+URL:https://shimokita-live.com/events/2027-01-07-mosaic-92f3cd/
+END:VEVENT
+END:VCALENDAR

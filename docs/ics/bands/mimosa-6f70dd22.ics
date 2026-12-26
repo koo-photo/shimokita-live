@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mimosaの下北沢ライブ（シモキタ ライブナビ
+ ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-daisy-13c6ac@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:DaisyBar COUNT DOWN ordinary（DaisyBar）
+LOCATION:下北沢DaisyBar 東京都世田谷区北沢2-2-3 エルサン
+ ト北沢B1
+DESCRIPTION:出演：もしもFortissimo、Mimosa、去勢、弱社男性
+ 、Blue rose paradigm、sidewynder、ぬま (band set)、low's\nチケ
+ ット：https://giggs.eggs.mu/vCxMqTs\nhttps://shimokita-live.com/event
+ s/2026-12-30-daisy-13c6ac/
+URL:https://shimokita-live.com/events/2026-12-30-daisy-13c6ac/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-waver-dcb3ac@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T142000
+DTEND;TZID=Asia/Tokyo:20261230T175000
+SUMMARY:『COUNTDOWN WAVER 2026』（WAVER）
+LOCATION:下北沢WAVER 東京都世田谷区北沢2-14-13 B1F
+DESCRIPTION:開場 14:20／開演 14:35\n出演：ManKind、Lux pipe、UN
+ SER、トリケラトプス、Mimosa、ウミトラ、弱社男性、蝙
+ 蝠、鳥葬\nhttps://shimokita-live.com/events/2026-12-30-waver-dcb3ac/
+URL:https://shimokita-live.com/events/2026-12-30-waver-dcb3ac/
+END:VEVENT
+END:VCALENDAR

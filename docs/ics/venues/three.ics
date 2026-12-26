@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢THREEのライブ（シモキタ ライブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-27-three-4f7306@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T173000
+DTEND;TZID=Asia/Tokyo:20261227T210000
+SUMMARY:LOVE SPREADS（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 17:30／開演 18:00\n出演：CLUMPEN、Chambers、Na
+ vajo McGrady、みずびたcity\nhttps://shimokita-live.com/events/2026-
+ 12-27-three-4f7306/
+URL:https://shimokita-live.com/events/2026-12-27-three-4f7306/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-three-de015f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T190000
+DTEND;TZID=Asia/Tokyo:20261228T223000
+SUMMARY:IN-KYA in Canada ONEMAN LIVE「O23 ONLINE TO THREE」（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開演 19:00\n出演：IN-KYA in Canada\nhttps://shimokita-li
+ ve.com/events/2026-12-28-three-de015f/
+URL:https://shimokita-live.com/events/2026-12-28-three-de015f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-three-8a84aa@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261229T183000
+DTEND;TZID=Asia/Tokyo:20261229T220000
+SUMMARY:好好惡童天国 絶好調！想い出の冬休みスペシャ
+ ル（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開演 18:30\n出演：The Biscats、Rip van cats、ヤスナ
+ ガシュウヘイズ\nhttps://shimokita-live.com/events/2026-12-29-thre
+ e-8a84aa/
+URL:https://shimokita-live.com/events/2026-12-29-three-8a84aa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-three-2adf02@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T173000
+DTEND;TZID=Asia/Tokyo:20261230T210000
+SUMMARY:shimokitazawa THREE pre. MINI MISOKA（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開演 17:30\n出演：Nami Nami Beers、シシジュウロ
+ ク、キッサ・コッポラ、OLYS.、sickufo\nhttps://shimokita-live
+ .com/events/2026-12-30-three-2adf02/
+URL:https://shimokita-live.com/events/2026-12-30-three-2adf02/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-three-a244e5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T183000
+DTEND;TZID=Asia/Tokyo:20270106T220000
+SUMMARY:Three'n Counter（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Boogeyman、LoFi Resist
+ 、SEASIDE SHEEP、キキ・エディ、正岡子規\nチケット：htt
+ ps://toos.co.jp/calabash.b1f/event/threen-counter-2/\nhttps://shimokita-
+ live.com/events/2027-01-06-three-a244e5/
+URL:https://shimokita-live.com/events/2027-01-06-three-a244e5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-three-842ee2@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T190000
+DTEND;TZID=Asia/Tokyo:20270107T223000
+SUMMARY:新春SANDADA GIG（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：LAPIZ、Futoshi、Makot
+ su、TatsuyaNakamura\nチケット：https://toos.co.jp/calabash.b1f/eve
+ nt/%e6%96%b0%e6%98%a5sandada-gig/\nhttps://shimokita-live.com/events/202
+ 7-01-07-three-842ee2/
+URL:https://shimokita-live.com/events/2027-01-07-three-842ee2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-three-66d3a9@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:夕刻 『晩年 II - EP』リリース記念（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:出演：晩年、砂の壁、ヤスエでんじゃらすお
+ じさん（BAND）\nチケット：https://toos.co.jp/calabash.b1f/even
+ t/%e5%a4%95%e5%88%bb/\nhttps://shimokita-live.com/events/2027-01-08-thre
+ e-66d3a9/
+URL:https://shimokita-live.com/events/2027-01-08-three-66d3a9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-three-471df7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270109T180000
+DTEND;TZID=Asia/Tokyo:20270109T213000
+SUMMARY:I Love You(daisansei ONE-MAN LIVE)（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 18:00／開演 19:00\n出演：daisansei\nチケット
+ ：https://tiget.net/events/514421\nhttps://shimokita-live.com/events/20
+ 27-01-09-three-471df7/
+URL:https://shimokita-live.com/events/2027-01-09-three-471df7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-three-57b370@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270112T190000
+DTEND;TZID=Asia/Tokyo:20270112T223000
+SUMMARY:LOVE SPREADS（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：江戸川ドミノス
+ 、タローコジマ二重奏、Nami Nami Beers、Maju2\nチケット
+ ：https://toos.co.jp/calabash.b1f/event/love-spreads-8/\nhttps://shimok
+ ita-live.com/events/2027-01-12-three-57b370/
+URL:https://shimokita-live.com/events/2027-01-12-three-57b370/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-three-867434@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270113T183000
+DTEND;TZID=Asia/Tokyo:20270113T220000
+SUMMARY:themeless vol.24（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：SSHY・ザ・SSHY、Den
+ chi、tiny-yang-yang、SENd Me MP4、cupid tem\nチケット：https://t
+ oos.co.jp/calabash.b1f/event/themeless-vol-24/\nhttps://shimokita-live.c
+ om/events/2027-01-13-three-867434/
+URL:https://shimokita-live.com/events/2027-01-13-three-867434/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-three-9b4fd9@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270114T183000
+DTEND;TZID=Asia/Tokyo:20270114T220000
+SUMMARY:開花-KAIHO-（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Backbeard、カウン
+ トスリー、Maugham、pandana、THE TOWER\nチケット：https://too
+ s.co.jp/calabash.b1f/event/%e9%96%8b%e8%8a%b1-kaiho-2/\nhttps://shimokit
+ a-live.com/events/2027-01-14-three-9b4fd9/
+URL:https://shimokita-live.com/events/2027-01-14-three-9b4fd9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-three-f313df@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:totemぽぉる＆io Pre. Kids Return（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:出演：totemぽぉる、io\nチケット：https://toos.co.
+ jp/calabash.b1f/event/kids-return/\nhttps://shimokita-live.com/events/20
+ 27-01-17-three-f313df/
+URL:https://shimokita-live.com/events/2027-01-17-three-f313df/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-three-d586eb@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:LOVE SPREADS（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:出演：ヒノヨーコバンド、荒井清弥、Talk House
+ 、ヘアピンカーブ\nチケット：https://toos.co.jp/calabash.b1f
+ /event/love-spreads-6/\nhttps://shimokita-live.com/events/2027-01-20-thr
+ ee-d586eb/
+URL:https://shimokita-live.com/events/2027-01-20-three-d586eb/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-three-856d97@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:honoka & SPOT pre. BOON（THREE）
+LOCATION:下北沢THREE 東京都世田谷区代沢5-18-1 カラバッシ
+ ュビルB1
+DESCRIPTION:出演：OLDSKL、Roronuph、SOMAOTA\nチケット：https://
+ toos.co.jp/calabash.b1f/event/boon/\nhttps://shimokita-live.com/events/2
+ 027-01-31-three-856d97/
+URL:https://shimokita-live.com/events/2027-01-31-three-856d97/
+END:VEVENT
+END:VCALENDAR

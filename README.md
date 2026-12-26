@@ -13,3 +13,13 @@
 node build.js && BASE_URL=https://shimokita-live.com OUT_DIR=docs node static.js
 git add -A && git commit -m "週次更新" && git push
 ```
+
+## 自動で作られるもの
+- バンドページ `/bands/<名前>/`（出演予定・よく対バンしているバンド・音源リンク）と一覧 `/bands/`
+- 今週のおすすめ3本 `/this-week/`（ビルド日から7日間）。SNS投稿用の文面は `this_week_post.txt`（サイトには載せない）
+- カレンダー購読用 `/ics/bands/<名前>.ics`・`/ics/venues/<会場>.ics`（毎週の更新で新しい公演が増える）
+- 「はじめてOK」の印：出演2〜4組・12時〜19時45分開始・前売3,000円以下／キャパ200人以下／着席のいずれか
+- 「終電までに終わる」：開演＋1組40分（1.5〜4時間）で23時までに終わる公演（目安）
+
+## 予習プレイリストの動画
+`research/videos.tsv` に「バンド名<TAB>YouTubeの動画ID<TAB>出典」を1行ずつ追加すると、公演ページ・バンドページで動画が続けて再生される。公式チャンネルの動画だけを登録する。

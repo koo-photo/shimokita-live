@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shimada ＆ Zumaの下北沢ライブ（シモキタ ライ
+ ブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-11-que-cb1fd1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T180000
+DTEND;TZID=Asia/Tokyo:20270111T213000
+SUMMARY:modern room 『The Sound Gallery "New Year Special"』（CLUB Que
+ ）
+LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
+ ンビルB2
+DESCRIPTION:開場 18:00／開演 18:00\n出演：Number the.、Francis w
+ ith Lily、54NUDE HONEYS、中村ジョー＆イーストウッズ、Shi
+ mada ＆ Zuma\nチケット：https://livepocket.jp/e/que20270111\nhttps
+ ://shimokita-live.com/events/2027-01-11-que-cb1fd1/
+URL:https://shimokita-live.com/events/2027-01-11-que-cb1fd1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-mona-fe5e7f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270128T183000
+DTEND;TZID=Asia/Tokyo:20270128T220000
+SUMMARY:“Good Beer\, Good Vibes”『Grow Up! Vol.10』（mona records
+ ）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 18:30\n出演：中村ジョー、raddi
+ ewoo、Rae Spoon、Shimada ＆ Zuma\nチケット：https://www.mona-rec
+ ords.com/livespace/27442/\nhttps://shimokita-live.com/events/2027-01-28-
+ mona-fe5e7f/
+URL:https://shimokita-live.com/events/2027-01-28-mona-fe5e7f/
+END:VEVENT
+END:VCALENDAR

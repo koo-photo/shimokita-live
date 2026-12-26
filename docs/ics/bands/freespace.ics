@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:freespaceの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-25-holic-cd9eee@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270125T173000
+DTEND;TZID=Asia/Tokyo:20270125T210000
+SUMMARY:NEO POP JUNCTION（LIVEHOLIC）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：岡村丁寧、freespac
+ e、Rummy Nose Tetra、BlooMoon、人装美人、赤塚壮太、Loavy\n
+ チケット：https://liveholic.jp/schedule/2027/01/neo_pop_junction_3.
+ php\nhttps://shimokita-live.com/events/2027-01-25-holic-cd9eee/
+URL:https://shimokita-live.com/events/2027-01-25-holic-cd9eee/
+END:VEVENT
+END:VCALENDAR

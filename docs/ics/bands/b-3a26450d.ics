@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:小山空良の下北沢ライブ（シモキタ ライブ
+ ナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-mona-bfea25@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T160000
+DTEND;TZID=Asia/Tokyo:20261230T193000
+SUMMARY:mona records 年末イベント2026 ～今年もお世話にな
+ りました～（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 16:00／開演 16:30\n出演：杏結、サンサロ
+ サンセット、齊藤隼之介、スズキケント、正岡子規、
+ まんぷくっ、茶封筒、小山空良\nhttps://shimokita-live.com/e
+ vents/2026-12-30-mona-bfea25/
+URL:https://shimokita-live.com/events/2026-12-30-mona-bfea25/
+END:VEVENT
+END:VCALENDAR

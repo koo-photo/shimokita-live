@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:仮屋ナオトの下北沢ライブ（シモキタ ライ
+ ブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-05-basement-34b44a@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270105T180000
+DTEND;TZID=Asia/Tokyo:20270105T213000
+SUMMARY:UTAIZOME（BASEMENTBAR）
+LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
+ ッシュビルB1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：佐古勇気、藤本
+ 慎平、三島、オクマサハル、仮屋ナオト、たぶちとう
+ や、前田祐快、セリザワヒナタ、松澤リンタロウ、ク
+ ックヨシザワ\nチケット：https://forms.gle/TB5aQDZpJJthw8BQ9\n
+ https://shimokita-live.com/events/2027-01-05-basement-34b44a/
+URL:https://shimokita-live.com/events/2027-01-05-basement-34b44a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-flowers-3ca1a0@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T170000
+DTEND;TZID=Asia/Tokyo:20270106T203000
+SUMMARY:Cozy vol.4（Flowers Loft）
+LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
+ A FRONT B1
+DESCRIPTION:開場 17:00／開演 17:15\n出演：花酔い、仮屋ナ
+ オト、ずく(band)\nチケット：https://www.loft-prj.co.jp/schedul
+ e/flowersloft/370391\nhttps://shimokita-live.com/events/2027-01-06-flowe
+ rs-3ca1a0/
+URL:https://shimokita-live.com/events/2027-01-06-flowers-3ca1a0/
+END:VEVENT
+END:VCALENDAR

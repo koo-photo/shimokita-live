@@ -1,0 +1,429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢440のライブ（シモキタ ライブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-440-0c6614@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T173000
+DTEND;TZID=Asia/Tokyo:20261226T210000
+SUMMARY:藤井一彦 ソロ弾き語り『THE HIKIGATARI JOURNEY 2026 忘
+ 年会スペシャル』（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：藤井一彦、伊東
+ ミキオ\nhttps://shimokita-live.com/events/2026-12-26-440-0c6614/
+URL:https://shimokita-live.com/events/2026-12-26-440-0c6614/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-440-ce812b@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T123000
+DTEND;TZID=Asia/Tokyo:20261227T160000
+SUMMARY:勝井祐二 × U-zhaan × 武藤景介 lunch live（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:30／開演 13:30\n出演：勝井祐二、U-zhaan
+ 、武藤景介\nhttps://shimokita-live.com/events/2026-12-27-440-ce812b
+ /
+URL:https://shimokita-live.com/events/2026-12-27-440-ce812b/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-440-55b850@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T183000
+DTEND;TZID=Asia/Tokyo:20261227T220000
+SUMMARY:440 ALL STARS 2026（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：wilberry、中尾論介
+ 、関谷謙太郎＆フカクシダイキ、荒井清弥\nhttps://shimo
+ kita-live.com/events/2026-12-27-440-55b850/
+URL:https://shimokita-live.com/events/2026-12-27-440-55b850/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-440-5071f1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T190000
+DTEND;TZID=Asia/Tokyo:20261228T223000
+SUMMARY:“Jesus’Son” 勝井祐二 + 沼澤尚 + ナカコー（440
+ ）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 19:00／開演 19:30\n出演：勝井祐二、沼澤
+ 尚、ナカコー\nhttps://shimokita-live.com/events/2026-12-28-440-507
+ 1f1/
+URL:https://shimokita-live.com/events/2026-12-28-440-5071f1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-440-e759cb@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261229T130000
+DTEND;TZID=Asia/Tokyo:20261229T163000
+SUMMARY:上野大樹「up_road大大忘年会2026」（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 13:00／開演 13:30\n出演：上野大樹\nhttps://s
+ himokita-live.com/events/2026-12-29-440-e759cb/
+URL:https://shimokita-live.com/events/2026-12-29-440-e759cb/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-440-c057cf@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T180000
+DTEND;TZID=Asia/Tokyo:20261230T213000
+SUMMARY:開運！占いLIVE presents 年忘れ厄落としLIVE（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:00／開演 19:00\n出演：エミ・エレオノ
+ ーラ、GRACE\nhttps://shimokita-live.com/events/2026-12-30-440-c057cf/
+URL:https://shimokita-live.com/events/2026-12-30-440-c057cf/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-440-b068ef@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T130000
+DTEND;TZID=Asia/Tokyo:20261231T163000
+SUMMARY:OTOGI Band 忘年会ワンマンライブ 2026（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 13:00／開演 13:30\n出演：OTOGI、まいぺん\nh
+ ttps://shimokita-live.com/events/2026-12-31-440-b068ef/
+URL:https://shimokita-live.com/events/2026-12-31-440-b068ef/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-440-d0bd64@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T183000
+DTEND;TZID=Asia/Tokyo:20270106T220000
+SUMMARY:天神「風街」その2F（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：山口洋(HEATWAVE)、
+ 水戸華之介 with 扇愛奈(piano)\nチケット：https://eplus.jp/s
+ f/detail/4615010001-P0030001\nhttps://shimokita-live.com/events/2027-01-
+ 06-440-d0bd64/
+URL:https://shimokita-live.com/events/2027-01-06-440-d0bd64/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-440-cfc917@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T180000
+DTEND;TZID=Asia/Tokyo:20270107T213000
+SUMMARY:メルキュリオ（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：大島正太、重田
+ 拓成、東京カメレオン、米澤 海、Mozuis(アコースティ
+ ック)\nチケット：https://livepocket.jp/e/440270107\nhttps://shimo
+ kita-live.com/events/2027-01-07-440-cfc917/
+URL:https://shimokita-live.com/events/2027-01-07-440-cfc917/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-440-4301a5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T120000
+DTEND;TZID=Asia/Tokyo:20270110T153000
+SUMMARY:あこがれの(さらに)そのしくみ ⅲ（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：新川莉子（合奏
+ ）、山二つ\nチケット：https://livepocket.jp/e/thewonderoflongi
+ ngfurter_3\nhttps://shimokita-live.com/events/2027-01-10-440-4301a5/
+URL:https://shimokita-live.com/events/2027-01-10-440-4301a5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-440-b28ec6@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T183000
+DTEND;TZID=Asia/Tokyo:20270110T220000
+SUMMARY:海舟 2ndワンマンライブ「Echoes House」（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：海舟\nチケット：
+ https://www.zan-live.com/ja/live/detail/11001#event-info\nhttps://shimok
+ ita-live.com/events/2027-01-10-440-b28ec6/
+URL:https://shimokita-live.com/events/2027-01-10-440-b28ec6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-440-faa907@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T123000
+DTEND;TZID=Asia/Tokyo:20270111T160000
+SUMMARY:勝井祐二 + 中村達也「二人旅」｜440 lunch live（440
+ ）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:30／開演 13:30\n出演：勝井祐二、中村
+ 達也\nチケット：https://eplus.jp/sf/detail/4646180001-P0030001\nh
+ ttps://shimokita-live.com/events/2027-01-11-440-faa907/
+URL:https://shimokita-live.com/events/2027-01-11-440-faa907/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-440-b72e57@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T180000
+DTEND;TZID=Asia/Tokyo:20270111T213000
+SUMMARY:新春シャンソンショーVol.15（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：MAGUMI AND THE BREATHLE
+ SS、小池隼人\nチケット：https://tiget.net/events/538868\nhttps
+ ://shimokita-live.com/events/2027-01-11-440-b72e57/
+URL:https://shimokita-live.com/events/2027-01-11-440-b72e57/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-440-62ad5c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270112T190000
+DTEND;TZID=Asia/Tokyo:20270112T223000
+SUMMARY:"Jesus'Son" 勝井祐二 + 沼澤尚 + ナカコー – 新春ラ
+ イブ –（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 19:00／開演 19:30\n出演：勝井祐二、沼澤
+ 尚、ナカコー\nチケット：https://eplus.jp/sf/detail/4646210001
+ -P0030001\nhttps://shimokita-live.com/events/2027-01-12-440-62ad5c/
+URL:https://shimokita-live.com/events/2027-01-12-440-62ad5c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-440-0b35e7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270113T183000
+DTEND;TZID=Asia/Tokyo:20270113T220000
+SUMMARY:A View of Our Music Vol.17（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：キャプテンクー
+ コッチ、Necodacoffee Sonic Rendez-vous、TRIO LOS GATOS\nチケッ
+ ト：https://440.tokyo/schedule/?mo=1&yr=2027\nhttps://shimokita-live.c
+ om/events/2027-01-13-440-0b35e7/
+URL:https://shimokita-live.com/events/2027-01-13-440-0b35e7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-440-37a82f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270114T183000
+DTEND;TZID=Asia/Tokyo:20270114T220000
+SUMMARY:百々和宏 × 奇妙礼太郎 SR_BLUE presents 2man Live（440
+ ）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：百々和宏、奇妙
+ 礼太郎\nチケット：https://eplus.jp/sf/detail/4622330001-P0030001
+ \nhttps://shimokita-live.com/events/2027-01-14-440-37a82f/
+URL:https://shimokita-live.com/events/2027-01-14-440-37a82f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-440-de0e46@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T180000
+DTEND;TZID=Asia/Tokyo:20270115T213000
+SUMMARY:瓜の蔓に茄子が成る（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:00／開演 18:20\n出演：Noctivix(Acoustic set)
+ 、しゅんひろ（サーミスタ）、ワタリ(Roti Art)、宮本
+ 沙也佳、un、kaguya(unRAiN)\nチケット：https://tiget.net/events
+ /544291\nhttps://shimokita-live.com/events/2027-01-15-440-de0e46/
+URL:https://shimokita-live.com/events/2027-01-15-440-de0e46/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-440-b54fac@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T120000
+DTEND;TZID=Asia/Tokyo:20270116T153000
+SUMMARY:ミューズとブランチ Vol.188 新春 2man LIVE!! マギー
+ ☆フランソワ × 中尾諭介（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：マギー☆フラン
+ ソワ、中尾諭介\nチケット：http://midaregamigeinousha.web.fc2
+ .com/museandbrunch/home.html\nhttps://shimokita-live.com/events/2027-01-
+ 16-440-b54fac/
+URL:https://shimokita-live.com/events/2027-01-16-440-b54fac/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-440-5ce8a6@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T183000
+DTEND;TZID=Asia/Tokyo:20270116T220000
+SUMMARY:金子マリ presents 5th element will（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:30\n出演：5th element will、MIMM
+  セッションズ\nチケット：https://eplus.jp/sf/detail/462570000
+ 1-P0030001\nhttps://shimokita-live.com/events/2027-01-16-440-5ce8a6/
+URL:https://shimokita-live.com/events/2027-01-16-440-5ce8a6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-440-d7ea19@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270117T173000
+DTEND;TZID=Asia/Tokyo:20270117T210000
+SUMMARY:中川敬・新年歌い初め音曲会2027＜東京篇＞～ソ
+ ウルフラワー中川敬と奥野真哉のアコースティック・
+ ライヴ！（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：中川敬、奥野真
+ 哉\nチケット：https://tiget.net/events/529889\nhttps://shimokita-l
+ ive.com/events/2027-01-17-440-d7ea19/
+URL:https://shimokita-live.com/events/2027-01-17-440-d7ea19/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-440-38afd3@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270118T190000
+DTEND;TZID=Asia/Tokyo:20270118T223000
+SUMMARY:ルキャナル（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 19:00／開演 19:30\n出演：魁(ALLiCA)、sakipa、
+ 葉月(82回目の終身刑)\nチケット：https://livepocket.jp/e/440
+ 270118\nhttps://shimokita-live.com/events/2027-01-18-440-38afd3/
+URL:https://shimokita-live.com/events/2027-01-18-440-38afd3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-440-993329@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270119T190000
+DTEND;TZID=Asia/Tokyo:20270119T223000
+SUMMARY:メルキュリオ 〜 Special Two Man Show 〜（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 19:00／開演 19:30\n出演：松本明人、村上
+ 達郎\nチケット：https://livepocket.jp/e/440270119\nhttps://shimok
+ ita-live.com/events/2027-01-19-440-993329/
+URL:https://shimokita-live.com/events/2027-01-19-440-993329/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-440-15e399@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270120T183000
+DTEND;TZID=Asia/Tokyo:20270120T220000
+SUMMARY:高木大丈夫『家』リリース記念ライブ（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：高木大丈夫\nチケ
+ ット：https://eplus.jp/DaijobTakagi/\nhttps://shimokita-live.com/even
+ ts/2027-01-20-440-15e399/
+URL:https://shimokita-live.com/events/2027-01-20-440-15e399/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-440-8036fb@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270122T190000
+DTEND;TZID=Asia/Tokyo:20270122T223000
+SUMMARY:440(four forty) presents 新春単独公演 "Sara Wakui"（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 19:00／開演 19:30\n出演：和久井沙良\nチケ
+ ット：https://eplus.jp/sf/detail/4643910001-P0030001\nhttps://shimoki
+ ta-live.com/events/2027-01-22-440-8036fb/
+URL:https://shimokita-live.com/events/2027-01-22-440-8036fb/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-440-5fd498@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270123T183000
+DTEND;TZID=Asia/Tokyo:20270123T220000
+SUMMARY:MIKIO'S 60's 88-KEYS OF LIFE（1日目）（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：伊東ミキオ、石
+ 橋凌、藤井一彦、甲田伸太郎\nチケット：https://eplus.jp
+ /sf/detail/4568920001-P0030001\nhttps://shimokita-live.com/events/2027-0
+ 1-23-440-5fd498/
+URL:https://shimokita-live.com/events/2027-01-23-440-5fd498/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-440-f30187@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270124T183000
+DTEND;TZID=Asia/Tokyo:20270124T220000
+SUMMARY:MIKIO'S 60's 88-KEYS OF LIFE（2日目）（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：伊東ミキオ、三
+ 宅伸治、ウルフルケイスケ、高木克、マエカシ\nチケ
+ ット：https://eplus.jp/sf/detail/4568940001-P0030001\nhttps://shimoki
+ ta-live.com/events/2027-01-24-440-f30187/
+URL:https://shimokita-live.com/events/2027-01-24-440-f30187/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-440-1340dd@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270125T183000
+DTEND;TZID=Asia/Tokyo:20270125T220000
+SUMMARY:440 presents uchuu in the four forty（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：orlik、オオフジ風
+ 花、Momose Yasunaga、shuta inoue\nチケット：https://giggs.eggs.m
+ u/vDRV33y\nhttps://shimokita-live.com/events/2027-01-25-440-1340dd/
+URL:https://shimokita-live.com/events/2027-01-25-440-1340dd/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-440-89e31f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270127T183000
+DTEND;TZID=Asia/Tokyo:20270127T220000
+SUMMARY:440 presents uchuu in the four forty（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：yume sato、中澤ウ
+ ルハ、bay satoh、Hachikome\nチケット：https://giggs.eggs.mu/vDv
+ mjRI\nhttps://shimokita-live.com/events/2027-01-27-440-89e31f/
+URL:https://shimokita-live.com/events/2027-01-27-440-89e31f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-440-630539@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270128T183000
+DTEND;TZID=Asia/Tokyo:20270128T220000
+SUMMARY:Feel Flows vol.5（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：橋本桃子 (band set)
+ 、海羽、ラナメリサ、ワク (Marie Louise)\nチケット：http
+ s://tiget.net/events/536596\nhttps://shimokita-live.com/events/2027-01-2
+ 8-440-630539/
+URL:https://shimokita-live.com/events/2027-01-28-440-630539/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-440-9eb1c7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270129T183000
+DTEND;TZID=Asia/Tokyo:20270129T220000
+SUMMARY:1000のバイオリン vol.3（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：栢本ての、来島
+ エル、山根万理奈、Ritomo\nチケット：https://tiget.net/even
+ ts/540684\nhttps://shimokita-live.com/events/2027-01-29-440-9eb1c7/
+URL:https://shimokita-live.com/events/2027-01-29-440-9eb1c7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-440-862e6e@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270130T120000
+DTEND;TZID=Asia/Tokyo:20270130T153000
+SUMMARY:荒井光42thbirthdayワンマンライブ「Even if far apart」
+ （440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：荒井光\nチケット
+ ：https://440.tokyo/schedule/?mo=1&yr=2027\nhttps://shimokita-live.com/
+ events/2027-01-30-440-862e6e/
+URL:https://shimokita-live.com/events/2027-01-30-440-862e6e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-440-b5f97c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270130T183000
+DTEND;TZID=Asia/Tokyo:20270130T220000
+SUMMARY:Two-man Live（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Bahaha Orchestra、Napo
+ litain Sunglasses\nチケット：https://tiget.net/events/537173\nhttps
+ ://shimokita-live.com/events/2027-01-30-440-b5f97c/
+URL:https://shimokita-live.com/events/2027-01-30-440-b5f97c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-440-ac0354@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270131T120000
+DTEND;TZID=Asia/Tokyo:20270131T153000
+SUMMARY:AQUAAREA Presents Yellow Magic Orchestra Tribute Live 【inceptio
+ n】（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：Shinji、hirasawa、men
+ on、電柱治、LEAK\nチケット：https://peatix.com/event/5185297\n
+ https://shimokita-live.com/events/2027-01-31-440-ac0354/
+URL:https://shimokita-live.com/events/2027-01-31-440-ac0354/
+END:VEVENT
+END:VCALENDAR

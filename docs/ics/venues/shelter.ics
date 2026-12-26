@@ -1,0 +1,540 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢SHELTERのライブ（シモキタ ライブナビ
+ ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-shelter-370396@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T123000
+DTEND;TZID=Asia/Tokyo:20261226T160000
+SUMMARY:THE SENSATIONS presents「PARTY ACROSS THE HALL」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:30／開演 13:00\n出演：THE SENSATIONS\nチケ
+ ット：https://www.loft-prj.co.jp/schedule/shelter/366654\nhttps://shi
+ mokita-live.com/events/2026-12-26-shelter-370396/
+URL:https://shimokita-live.com/events/2026-12-26-shelter-370396/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-shelter-40a58a@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T183000
+DTEND;TZID=Asia/Tokyo:20261226T220000
+SUMMARY:urei Pre. SMAASH!!! Vol.4（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：urei、kurage\nチケ
+ ット：https://www.loft-prj.co.jp/schedule/shelter/367083\nhttps://shi
+ mokita-live.com/events/2026-12-26-shelter-40a58a/
+URL:https://shimokita-live.com/events/2026-12-26-shelter-40a58a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-shelter-3e8af0@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:HAWAIIAN6 presents “ECHOES & 武骨夜 忘年会GIG 2026”（S
+ HELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:出演：HAWAIIAN6、KiM\nチケット：https://www.loft-prj
+ .co.jp/schedule/shelter/368125\nhttps://shimokita-live.com/events/2026-1
+ 2-27-shelter-3e8af0/
+URL:https://shimokita-live.com/events/2026-12-27-shelter-3e8af0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-shelter-95738b@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T120000
+DTEND;TZID=Asia/Tokyo:20261227T153000
+SUMMARY:畳ノ下ニ UNDERGROUNDヲ（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:00／開演 12:30\n出演：UG MAN、ABNORMALS、TH
+ E DEAD PAN SPEAKERS\nチケット：https://www.loft-prj.co.jp/schedule/
+ shelter/368691\nhttps://shimokita-live.com/events/2026-12-27-shelter-957
+ 38b/
+URL:https://shimokita-live.com/events/2026-12-27-shelter-95738b/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-shelter-d3631b@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T183000
+DTEND;TZID=Asia/Tokyo:20261228T220000
+SUMMARY:まりクリ大忘年会《東京編》（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：クリトリック・
+ リス、DJ後藤まりこ、トップシークレットマン\nチケ
+ ット：https://www.loft-prj.co.jp/schedule/shelter/362325\nhttps://shi
+ mokita-live.com/events/2026-12-28-shelter-d3631b/
+URL:https://shimokita-live.com/events/2026-12-28-shelter-d3631b/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-shelter-48e039@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261229T184500
+DTEND;TZID=Asia/Tokyo:20261229T221500
+SUMMARY:IdolPunch presents ViolentPops vol.82『IdolPunch vs 四星球』
+ （SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:45／開演 19:30\n出演：IdolPunch、四星球\n
+ チケット：https://livepocket.jp/e/fthnv\nhttps://shimokita-live.com
+ /events/2026-12-29-shelter-48e039/
+URL:https://shimokita-live.com/events/2026-12-29-shelter-48e039/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-shelter-830a55@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T183000
+DTEND;TZID=Asia/Tokyo:20261230T220000
+SUMMARY:ViolentPops vol.83『IdolPunch ONE MAN LIVE』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：IdolPunch\nチケット
+ ：https://www.loft-prj.co.jp/schedule/shelter/368466\nhttps://shimokita
+ -live.com/events/2026-12-30-shelter-830a55/
+URL:https://shimokita-live.com/events/2026-12-30-shelter-830a55/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-shelter-7e01e8@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T113000
+DTEND;TZID=Asia/Tokyo:20261231T150000
+SUMMARY:Nikoん企画「大晦日」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:30／開演 12:00\n出演：Nikoん、石原祐太
+ 、ルサンチマン\nチケット：https://livepocket.jp/e/pxa7b\nhtt
+ ps://shimokita-live.com/events/2026-12-31-shelter-7e01e8/
+URL:https://shimokita-live.com/events/2026-12-31-shelter-7e01e8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-shelter-278532@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270104T190000
+DTEND;TZID=Asia/Tokyo:20270104T223000
+SUMMARY:CRYMAX NEW YEAR NIGHT（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：DEATHRO、ANORAK!、RED
+ NECKS\nチケット：https://www.loft-prj.co.jp/schedule/shelter/368356
+ \nhttps://shimokita-live.com/events/2027-01-04-shelter-278532/
+URL:https://shimokita-live.com/events/2027-01-04-shelter-278532/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-shelter-25c938@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T190000
+DTEND;TZID=Asia/Tokyo:20270106T223000
+SUMMARY:SHELTER pre. “薄明光線vol.2” -新春超爆発-（SHELTER
+ ）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：ザ ニンクス、さ
+ めさめバンド\nチケット：https://www.loft-prj.co.jp/schedule/s
+ helter/370283\nhttps://shimokita-live.com/events/2027-01-06-shelter-25c9
+ 38/
+URL:https://shimokita-live.com/events/2027-01-06-shelter-25c938/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-shelter-2845f1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T183000
+DTEND;TZID=Asia/Tokyo:20270107T220000
+SUMMARY:【deep dive utopia】（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：すこちゃんずっ
+ ！、もしもFortissimo、小杉ゆん\nチケット：https://www.lof
+ t-prj.co.jp/schedule/shelter/370696\nhttps://shimokita-live.com/events/2
+ 027-01-07-shelter-2845f1/
+URL:https://shimokita-live.com/events/2027-01-07-shelter-2845f1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-shelter-1e63a8@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270108T190000
+DTEND;TZID=Asia/Tokyo:20270108T223000
+SUMMARY:下北沢たこやき野球大会「たこやき野球連盟vs古
+ 山菜の花」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：たこやき野球連
+ 盟\nチケット：https://www.loft-prj.co.jp/schedule/shelter/371001\n
+ https://shimokita-live.com/events/2027-01-08-shelter-1e63a8/
+URL:https://shimokita-live.com/events/2027-01-08-shelter-1e63a8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-shelter-92b959@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270109T110000
+DTEND;TZID=Asia/Tokyo:20270109T143000
+SUMMARY:GiRLS BE BAND 2ndワンマンライブ 『RE:TAKE』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:00／開演 11:30\n出演：GiRLS BE BAND\nチケ
+ ット：https://www.loft-prj.co.jp/schedule/shelter/369396\nhttps://shi
+ mokita-live.com/events/2027-01-09-shelter-92b959/
+URL:https://shimokita-live.com/events/2027-01-09-shelter-92b959/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-shelter-56be21@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T120000
+DTEND;TZID=Asia/Tokyo:20270110T153000
+SUMMARY:コールスロー×SABANNAMAN “コールマン”（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:00／開演 12:15\n出演：コールスロー、SA
+ BANNAMAN\nチケット：https://www.loft-prj.co.jp/schedule/shelter/369
+ 575\nhttps://shimokita-live.com/events/2027-01-10-shelter-56be21/
+URL:https://shimokita-live.com/events/2027-01-10-shelter-56be21/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-shelter-84d3f7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T180000
+DTEND;TZID=Asia/Tokyo:20270110T213000
+SUMMARY:”START HERE AGAIN” vol.3（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ank、FOUR GET ME A NOT
+ S\nチケット：https://www.loft-prj.co.jp/schedule/shelter/368696\nht
+ tps://shimokita-live.com/events/2027-01-10-shelter-84d3f7/
+URL:https://shimokita-live.com/events/2027-01-10-shelter-84d3f7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-shelter-adb098@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T110000
+DTEND;TZID=Asia/Tokyo:20270111T143000
+SUMMARY:RETRORAIN 4th ONEMAN LIVE 「FUZZY RAINY BLUE」at 下北沢SHELT
+ ER（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:00／開演 11:30\n出演：RETRORAIN\nチケット
+ ：https://www.loft-prj.co.jp/schedule/shelter/370344\nhttps://shimokita
+ -live.com/events/2027-01-11-shelter-adb098/
+URL:https://shimokita-live.com/events/2027-01-11-shelter-adb098/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-shelter-25e2f7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T173000
+DTEND;TZID=Asia/Tokyo:20270111T210000
+SUMMARY:マスザワヒロユキ50歳記念！day2！『テルスター
+ 会議』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 17:30／開演 18:00\n出演：テルスター\nチケ
+ ット：https://www.loft-prj.co.jp/schedule/shelter/370347\nhttps://shi
+ mokita-live.com/events/2027-01-11-shelter-25e2f7/
+URL:https://shimokita-live.com/events/2027-01-11-shelter-25e2f7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-shelter-2c0df3@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270112T183000
+DTEND;TZID=Asia/Tokyo:20270112T220000
+SUMMARY:合トレ 〜弾き語りマッチョへの道〜（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：寺中友将、ヒグ
+ チアイ\nチケット：https://www.loft-prj.co.jp/schedule/shelter/37
+ 0341\nhttps://shimokita-live.com/events/2027-01-12-shelter-2c0df3/
+URL:https://shimokita-live.com/events/2027-01-12-shelter-2c0df3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-shelter-0f81da@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270113T190000
+DTEND;TZID=Asia/Tokyo:20270113T223000
+SUMMARY:鴉ワンマンライブ 「ただいまを携え〜in東京〜
+ 」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：鴉\nチケット：htt
+ ps://www.loft-prj.co.jp/schedule/shelter/364454\nhttps://shimokita-live.
+ com/events/2027-01-13-shelter-0f81da/
+URL:https://shimokita-live.com/events/2027-01-13-shelter-0f81da/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-shelter-cf3de4@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270114T180000
+DTEND;TZID=Asia/Tokyo:20270114T213000
+SUMMARY:オレンジの街presents 2nd E.P release party 『この世界
+ は僕らを壊す魔法だ』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：オレンジの街、to
+ temぽぉる、ゼッカ\nチケット：https://www.loft-prj.co.jp/sche
+ dule/shelter/357375\nhttps://shimokita-live.com/events/2027-01-14-shelte
+ r-cf3de4/
+URL:https://shimokita-live.com/events/2027-01-14-shelter-cf3de4/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-shelter-a689fe@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T190000
+DTEND;TZID=Asia/Tokyo:20270115T223000
+SUMMARY:Gordon 投げ銭ONE MAN TOKYO（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：Gordon\nチケット：
+ https://www.loft-prj.co.jp/schedule/shelter/360043\nhttps://shimokita-li
+ ve.com/events/2027-01-15-shelter-a689fe/
+URL:https://shimokita-live.com/events/2027-01-15-shelter-a689fe/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-shelter-025f64@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T114500
+DTEND;TZID=Asia/Tokyo:20270116T151500
+SUMMARY:Bray me pre. 『TIME FLIES』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:45／開演 12:15\n出演：Bray me、Dear Chambers
+ \nチケット：https://www.loft-prj.co.jp/schedule/shelter/367037\nhtt
+ ps://shimokita-live.com/events/2027-01-16-shelter-025f64/
+URL:https://shimokita-live.com/events/2027-01-16-shelter-025f64/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-shelter-26a6df@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T173000
+DTEND;TZID=Asia/Tokyo:20270116T210000
+SUMMARY:Good Grief Presents. SAD STATION “駅伝”（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 17:30／開演 18:00\n出演：Good Grief\nチケッ
+ ト：https://www.loft-prj.co.jp/schedule/shelter/364229\nhttps://shimok
+ ita-live.com/events/2027-01-16-shelter-26a6df/
+URL:https://shimokita-live.com/events/2027-01-16-shelter-26a6df/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-shelter-befa16@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270117T120000
+DTEND;TZID=Asia/Tokyo:20270117T153000
+SUMMARY:ENDALL presents “二重螺旋”（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:00／開演 12:30\n出演：ENDALL、STRAIGHT BACK 
+ FORWARD\nチケット：https://www.loft-prj.co.jp/schedule/shelter/3687
+ 72\nhttps://shimokita-live.com/events/2027-01-17-shelter-befa16/
+URL:https://shimokita-live.com/events/2027-01-17-shelter-befa16/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-shelter-6eb762@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270117T173000
+DTEND;TZID=Asia/Tokyo:20270117T210000
+SUMMARY:GOOD4NOTHING 『BURN SOUL DOWN “Hello me in the past”vol.37-v
+ ol.44』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 17:30／開演 18:00\n出演：GOOD4NOTHING\nチケッ
+ ト：https://www.loft-prj.co.jp/schedule/shelter/370338\nhttps://shimok
+ ita-live.com/events/2027-01-17-shelter-6eb762/
+URL:https://shimokita-live.com/events/2027-01-17-shelter-6eb762/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-shelter-5993da@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270118T180000
+DTEND;TZID=Asia/Tokyo:20270118T213000
+SUMMARY:プルスタンス presents “ONE STEP”（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：プルスタンス、Me
+ rcy Woodpecker\nチケット：https://www.loft-prj.co.jp/schedule/shelt
+ er/367741\nhttps://shimokita-live.com/events/2027-01-18-shelter-5993da/
+URL:https://shimokita-live.com/events/2027-01-18-shelter-5993da/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-shelter-ae422c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270119T183000
+DTEND;TZID=Asia/Tokyo:20270119T220000
+SUMMARY:otona ni nattemo × 下北沢SHELTER 連続企画 『下北沢を
+ ぶん殴れ -準決勝-』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：otona ni nattemo、健
+ やかなる子ら、プライドの高い深夜のコンビニアルバ
+ イト\nチケット：https://www.loft-prj.co.jp/schedule/shelter/36978
+ 4\nhttps://shimokita-live.com/events/2027-01-19-shelter-ae422c/
+URL:https://shimokita-live.com/events/2027-01-19-shelter-ae422c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-shelter-55ecdd@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270122T183000
+DTEND;TZID=Asia/Tokyo:20270122T220000
+SUMMARY:『tiny spark!』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ハイドアウト、
+ ウマシカて、プライドの高い深夜のコンビニアルバイ
+ ト\nチケット：https://www.loft-prj.co.jp/schedule/shelter/370754\n
+ https://shimokita-live.com/events/2027-01-22-shelter-55ecdd/
+URL:https://shimokita-live.com/events/2027-01-22-shelter-55ecdd/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-shelter-f845f8@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270123T113000
+DTEND;TZID=Asia/Tokyo:20270123T150000
+SUMMARY:Danablu presents. “NAVY BLUE TOUR” サブスク解禁記念
+ 編（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:30／開演 12:15\n出演：Danablu、Baby smoker\n
+ チケット：https://www.loft-prj.co.jp/schedule/shelter/370352\nhttps
+ ://shimokita-live.com/events/2027-01-23-shelter-f845f8/
+URL:https://shimokita-live.com/events/2027-01-23-shelter-f845f8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-shelter-0ee6c3@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270124T180000
+DTEND;TZID=Asia/Tokyo:20270124T213000
+SUMMARY:『火の玉宣言新春スペシャル』 STANCE PUNKS vs PK sha
+ mpoo（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：STANCE PUNKS、PK shamp
+ oo\nチケット：https://www.loft-prj.co.jp/schedule/shelter/366281\nh
+ ttps://shimokita-live.com/events/2027-01-24-shelter-0ee6c3/
+URL:https://shimokita-live.com/events/2027-01-24-shelter-0ee6c3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-shelter-04f61d@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270125T190000
+DTEND;TZID=Asia/Tokyo:20270125T223000
+SUMMARY:まなつpre.「まなつ10周年 オープン戦」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：まなつ\nチケット
+ ：https://www.loft-prj.co.jp/schedule/shelter/369097\nhttps://shimokita
+ -live.com/events/2027-01-25-shelter-04f61d/
+URL:https://shimokita-live.com/events/2027-01-25-shelter-04f61d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-shelter-900106@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270126T190000
+DTEND;TZID=Asia/Tokyo:20270126T223000
+SUMMARY:-見放題 20th Anniversary- 見放題NEXT ギャルナイン（S
+ HELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：ちゃくら、Gum-9\n
+ チケット：https://www.loft-prj.co.jp/schedule/shelter/369366\nhttps
+ ://shimokita-live.com/events/2027-01-26-shelter-900106/
+URL:https://shimokita-live.com/events/2027-01-26-shelter-900106/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-shelter-f83fdc@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270127T183000
+DTEND;TZID=Asia/Tokyo:20270127T220000
+SUMMARY:Alaska Jam x 空きっ腹に酒 presents 『PARASKA』（SHELTER
+ ）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Alaska Jam、空きっ
+ 腹に酒\nチケット：https://www.loft-prj.co.jp/schedule/shelter/36
+ 9357\nhttps://shimokita-live.com/events/2027-01-27-shelter-f83fdc/
+URL:https://shimokita-live.com/events/2027-01-27-shelter-f83fdc/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-shelter-7d1e84@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270128T184500
+DTEND;TZID=Asia/Tokyo:20270128T221500
+SUMMARY:ゆけゆけゴーゴー!!! ☆たこち生誕祭☆（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:45／開演 19:15\n出演：ロリータ18号、コ
+ ロボックルズ、リンダ&マーヤ+タイチ\nチケット：https
+ ://www.loft-prj.co.jp/schedule/shelter/369653\nhttps://shimokita-live.co
+ m/events/2027-01-28-shelter-7d1e84/
+URL:https://shimokita-live.com/events/2027-01-28-shelter-7d1e84/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-shelter-0672ee@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270129T190000
+DTEND;TZID=Asia/Tokyo:20270129T223000
+SUMMARY:Qoonelu 「思い立ったが吉日、とりあえずお茶でも
+ 飲みなさんなツアー」 TOUR FINAL 『おあとがよろしいよ
+ うで編FINAL!』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：Qoonelu、カドマチ
+ 、The Whoops\nチケット：https://www.loft-prj.co.jp/schedule/shelte
+ r/368596\nhttps://shimokita-live.com/events/2027-01-29-shelter-0672ee/
+URL:https://shimokita-live.com/events/2027-01-29-shelter-0672ee/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-shelter-4cb923@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270130T173000
+DTEND;TZID=Asia/Tokyo:20270130T210000
+SUMMARY:FIVE STATE DRIVE pre. “Road to PIZZA OF DEATH Tour”（SHELTER
+ ）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 17:30／開演 18:00\n出演：FIVE STATE DRIVE\nチ
+ ケット：https://www.loft-prj.co.jp/schedule/shelter/370336\nhttps://
+ shimokita-live.com/events/2027-01-30-shelter-4cb923/
+URL:https://shimokita-live.com/events/2027-01-30-shelter-4cb923/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-shelter-f6240d@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270131T120000
+DTEND;TZID=Asia/Tokyo:20270131T153000
+SUMMARY:GRAN TiEMPO #19（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:00／開演 12:30\n出演：AND BELIEVE、9991、DE
+ SSERT\nチケット：https://www.loft-prj.co.jp/schedule/shelter/368579
+ \nhttps://shimokita-live.com/events/2027-01-31-shelter-f6240d/
+URL:https://shimokita-live.com/events/2027-01-31-shelter-f6240d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-shelter-49c819@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270131T180000
+DTEND;TZID=Asia/Tokyo:20270131T213000
+SUMMARY:NOT SO HARD WORK “You can’t fix stupid” -Final Series-（SH
+ ELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：NOT SO HARD WORK\nチ
+ ケット：https://www.loft-prj.co.jp/schedule/shelter/369377\nhttps://
+ shimokita-live.com/events/2027-01-31-shelter-49c819/
+URL:https://shimokita-live.com/events/2027-01-31-shelter-49c819/
+END:VEVENT
+END:VCALENDAR

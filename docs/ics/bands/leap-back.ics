@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leap backの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-21-waver-a1016c@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270121T182000
+DTEND;TZID=Asia/Tokyo:20270121T215000
+SUMMARY:『feedback loop』（WAVER）
+LOCATION:下北沢WAVER 東京都世田谷区北沢2-14-13 B1F
+DESCRIPTION:開場 18:20／開演 18:40\n出演：The Moratorium、ノイ
+ ジーブレイン、Urban escape、Leap back\nチケット：https://wa
+ verwaver.net/2026/12/10/2027%e5%b9%b401%e6%9c%8821%e6%97%a5%e6%9c%a8/\nh
+ ttps://shimokita-live.com/events/2027-01-21-waver-a1016c/
+URL:https://shimokita-live.com/events/2027-01-21-waver-a1016c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-waver-4c6214@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:WAVER 1/28公演（WAVER）
+LOCATION:下北沢WAVER 東京都世田谷区北沢2-14-13 B1F
+DESCRIPTION:出演：レトロマシンガンラバーズ、パぁ(band s
+ et)、Leap back、Nemesilly、8.2seconds\nチケット：https://waverwa
+ ver.net/2026/12/10/2027%e5%b9%b401%e6%9c%8828%e6%97%a5%e6%9c%a8/\nhttps:
+ //shimokita-live.com/events/2027-01-28-waver-4c6214/
+URL:https://shimokita-live.com/events/2027-01-28-waver-4c6214/
+END:VEVENT
+END:VCALENDAR

@@ -137,6 +137,22 @@ nav a:hover{color:var(--redk)}
   <div id="finder" aria-live="polite"></div>
 </div></section>
 
+<style>
+#week{padding-block:clamp(32px,5vw,56px);border-bottom:2px solid var(--line)}
+#week .sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+#week h2{font-size:clamp(24px,3.6vw,34px)}
+.wkg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.wkc{display:grid;gap:6px;align-content:start;padding:16px 18px;border:2px solid var(--line);border-radius:16px;background:var(--card);box-shadow:5px 5px 0 var(--line)}
+.wkc .lb{justify-self:start;background:var(--red);color:#fff;border-radius:999px;padding:1px 12px;font-size:13px;font-weight:900}
+.wkc h3{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:18px;line-height:1.35;margin:0}
+.wkc p{margin:0;font-size:14px;color:var(--sub)}
+.wkc .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+</style>
+<section id="week" hidden><div class="wrap">
+  <div class="sh"><h2>今週のおすすめ3本</h2><span class="note" id="weekNote"></span></div>
+  <div class="wkg" id="weekGrid"></div>
+</div></section>
+
 
 <style>
 #guide{padding-block:clamp(40px,6vw,72px);border-bottom:2px solid var(--line)}
@@ -215,6 +231,11 @@ nav a:hover{color:var(--redk)}
 .filters select,.filters input[type=search]{min-height:44px;padding:6px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .chk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);font-weight:700;font-size:14px}
 .chk input{width:18px;height:18px;accent-color:var(--red)}
+.quick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px;scrollbar-width:thin}
+.quick button{flex:0 0 auto;min-height:44px;padding:6px 16px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-weight:900;font-size:15px}
+.quick button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.quick .rs{font-weight:700;font-size:14px;color:var(--sub);border-style:dashed}
+@media(max-width:560px){.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters select,.filters .chk{width:100%;min-width:0}.filters input[type=search]{grid-column:1/-1}.chk{font-size:13px;padding:0 10px}}
 .ev{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 0;border-top:2px solid var(--line)}
 .date{text-align:center;line-height:1}
 .date b{display:block;font-family:"Dela Gothic One";font-size:34px;font-weight:400}
@@ -242,15 +263,20 @@ nav a:hover{color:var(--redk)}
 </style>
 <section id="schedule"><div class="wrap">
   <div class="sh"><h2>ライブスケジュール</h2><span class="note" id="evCount"></span></div>
+  <div class="quick" role="group" aria-label="よく使う条件">
+    <button type="button" data-q="tonight">今夜行ける</button><button type="button" data-q="weekend">今週末</button><button type="button" data-q="easy">はじめてOK</button><button type="button" data-q="cheap">〜2,000円</button><button type="button" data-q="wkn">平日の夜</button><button type="button" data-q="last">終電までに終わる</button><button type="button" data-q="reset" class="rs">条件をリセット</button>
+  </div>
   <div class="filters">
     <select id="fDate" aria-label="日程"><option value="all">すべての日程</option></select>
     <select id="fVenue" aria-label="会場"><option value="all">すべての会場</option></select>
     <select id="fBudget" aria-label="予算"><option value="99999">予算指定なし</option><option value="2000">前売〜2,000円</option><option value="2500">前売〜2,500円</option><option value="3000">前売〜3,000円</option><option value="4000">前売〜4,000円</option></select>
     <select id="fFmt" aria-label="形式"><option value="all">すべての形式</option><option value="taiban">対バン</option><option value="one">ワンマン</option><option value="fes">大人数・サーキット</option></select>
+    <select id="fTime" aria-label="曜日・時間帯"><option value="all">曜日・時間帯</option><option value="wkn">平日の夜（18時以降）</option><option value="hday">土日の昼（16時より前）</option><option value="hnight">土日の夜</option><option value="last">終電までに終わる（目安）</option></select>
     <input id="fText" type="search" placeholder="バンド名・イベント名で検索" aria-label="検索">
     <label class="chk"><input type="checkbox" id="fFav">お気に入りのみ</label>
     <label class="chk"><input type="checkbox" id="fNew">新着のみ</label>
     <label class="chk"><input type="checkbox" id="fHot">人気のみ</label>
+    <label class="chk"><input type="checkbox" id="fEasy">はじめてOKのみ</label>
   </div>
   <div id="evList"></div>
   <button class="btn o" id="moreEv" hidden>もっと見る</button>
@@ -292,6 +318,16 @@ nav a:hover{color:var(--redk)}
 .bdg{display:inline-block;font-size:11px;font-weight:900;border-radius:5px;padding:0 6px;margin-right:6px;vertical-align:3px;letter-spacing:.04em;line-height:1.7}
 .bdg.nw{background:var(--blue);color:#fff}
 .bdg.hot{background:var(--red);color:#fff}
+.bdg.ez{background:#1f8a4c;color:#fff}
+.prep{display:grid;gap:6px;margin:6px 0 0;padding:0;list-style:none}
+.prep li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
+.prep li b{flex:1 1 9em}
+.prep a{font-size:14px;font-weight:700;color:var(--ink)}
+.ytw{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:2px solid var(--line);background:#000}
+.ytw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mshare{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 6px}
+.mshare b{font-size:14px;margin-right:4px}
+.mshare a,.mshare button{min-height:40px;border:2px solid #fff;background:none;border-radius:999px;padding:4px 14px;font-weight:700;color:#fff;text-decoration:none;display:inline-flex;align-items:center;font-size:14px}
 .btn.sm{min-height:40px;padding:4px 12px;font-size:14px}
 .btn.line{background:#06c755;border-color:#06c755;color:#fff}
 .btn.xx{background:#000;border-color:#000;color:#fff}
@@ -509,7 +545,8 @@ const R={
  month:[today,new Date(today.getFullYear(),today.getMonth()+1,0),"今月中",`〜${today.getMonth()+1}/${new Date(today.getFullYear(),today.getMonth()+1,0).getDate()}`],
  nextmonth:[new Date(today.getFullYear(),today.getMonth()+1,1),new Date(today.getFullYear(),today.getMonth()+2,0),"来月",`${new Date(today.getFullYear(),today.getMonth()+1,1).getMonth()+1}月`]
 };
-function inRange(e,r){if(r==="any"||r==="all")return true;const x=R[r];if(x)return e.date>=x[0]&&e.date<=x[1];return e.d===r}
+const nowH=()=>{const n=new Date();return n.getHours()+n.getMinutes()/60};
+function inRange(e,r){if(r==="any"||r==="all")return true;if(r==="tonight"){if(e.date.getTime()!==today.getTime()||e.so)return false;const h=startH(e);return h==null||h>=nowH()-1}const x=R[r];if(x)return e.date>=x[0]&&e.date<=x[1];return e.d===r}
 
 const ds=e=>`${e.date.getMonth()+1}/${e.date.getDate()}(${wd[e.date.getDay()]})`;
 const priceTxt=e=>e.so?"SOLD OUT":e.a===0?"無料":e.a!=null?"前売 "+yen(e.a):"料金は会場サイト";
@@ -518,7 +555,7 @@ const isFavEv=e=>favV.includes(e.v)||e.bands.some(n=>favB.includes(n));
 
 // ---- 診断 ----
 let st={step:0,a:{},done:false};
-let GEN={},TAGS={},INF={},SRC={},co=new Map();
+let GEN={},TAGS={},INF={},SRC={},co=new Map(),BSL={},VIDS={},TWK=null;
 const drinkOf=e=>/2D|2ドリンク|2Drink|\+2/i.test(e.n||"")?1400:/No Drink|ドリンク不要/.test(e.n||"")?0:700;
 const STU=/(学割|学生|STUDENT|U-?\s?2[0-5]|U-?20)[^¥\d]{0,12}¥?\s*([\d,]+|無料|FREE)?/i;
 function stuPrice(e){const m=(e.n||"").match(STU);if(!m)return null;if(!m[2])return e.a;if(/無料|FREE/i.test(m[2]))return 0;return +m[2].replace(/,/g,"")}
@@ -551,7 +588,7 @@ function score(e,a){
   if(stu&&stuPrice(e)!=null){s+=8;why.push("学割あり")}
   // 慣れ
   const n=e.bands.length;
-  if(a.exp==="first"){if(n>=2&&n<=5)s+=10;if(e.fmt==="fes"||late)s-=10;if(h!=null&&h<=19.5)s+=4;if(e.a!=null&&e.a<=3000)s+=4}
+  if(a.exp==="first"){if(e.easy){s+=6;why.push("はじめてOK")}if(n>=2&&n<=5)s+=10;if(e.fmt==="fes"||late)s-=10;if(h!=null&&h<=19.5)s+=4;if(e.a!=null&&e.a<=3000)s+=4}
   if(a.exp==="often"){if(e.fmt==="fes"||late)s+=6;if(n>=4)s+=4}
   if(a.exp==="some"&&n>=2&&n<=6)s+=4;
   // ジャンル（タグのあるバンドのみ）
@@ -607,27 +644,39 @@ $("finder").addEventListener("click",e=>{
   if(e.target.closest("#moreRec")){st.more=(st.more||10)+10;renderFinder();return}
   if(e.target.closest("#applyF")){const a=st.a;
     $("fDate").value=a.date==="any"||a.date==="two"?"all":a.date;$("fVenue").value=a.venue==="any"||a.venue==="fav"?"all":a.venue;$("fFav").checked=a.venue==="fav";
-    $("fBudget").value="99999";$("fFmt").value="all";$("fText").value=a.band||"";shown=20;renderEvents();$("schedule").scrollIntoView()}
+    $("fBudget").value="99999";$("fFmt").value="all";$("fTime").value={wkn:"wkn",hday:"hday",hnight:"hnight"}[a.time]||"all";$("fEasy").checked=false;$("fText").value=a.band||"";shown=20;renderEvents();$("schedule").scrollIntoView()}
 });
 $("finder").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="qBand"){e.preventDefault();st.a.band=e.target.value.trim();next()}});
 
 // ---- スケジュール ----
 let shown=20;
 function filtered(){
-  const d=$("fDate").value,v=$("fVenue").value,bu=+$("fBudget").value,f=$("fFmt").value,q=$("fText").value.trim().toLowerCase(),fav=$("fFav").checked,nw=$("fNew").checked,hot=$("fHot").checked;
-  return EV.filter(e=>inRange(e,d)&&(v==="all"||e.v===v)&&(bu>=99999||(e.a!=null&&e.a<=bu))&&(f==="all"||e.fmt===f)&&(!fav||isFavEv(e))&&(!nw||isNew(e))&&(!hot||(e.hot&&!e.so))&&(!q||(e.t+" "+e.bands.join(" ")).toLowerCase().includes(q)));
+  const d=$("fDate").value,v=$("fVenue").value,bu=+$("fBudget").value,f=$("fFmt").value,q=$("fText").value.trim().toLowerCase(),fav=$("fFav").checked,nw=$("fNew").checked,hot=$("fHot").checked,tm=$("fTime").value,ez=$("fEasy").checked;
+  return EV.filter(e=>inRange(e,d)&&timeOk(e,tm)&&(!ez||e.easy)&&(v==="all"||e.v===v)&&(bu>=99999||(e.a!=null&&e.a<=bu))&&(f==="all"||e.fmt===f)&&(!fav||isFavEv(e))&&(!nw||isNew(e))&&(!hot||(e.hot&&!e.so))&&(!q||(e.t+" "+e.bands.join(" ")).toLowerCase().includes(q)));
 }
+function timeOk(e,t){if(t==="all")return true;const h=startH(e);if(t==="last")return e.lastOk===true;if(h==null)return false;if(t==="wkn")return !isWeekend(e)&&h>=18;if(t==="hday")return isWeekend(e)&&h<16;if(t==="hnight")return isWeekend(e)&&h>=16;return true}
+// ---- よく使う条件（ワンタップ） ----
+const QK={tonight:()=>$("fDate").value==="tonight",weekend:()=>$("fDate").value==="weekend",easy:()=>$("fEasy").checked,cheap:()=>$("fBudget").value==="2000",wkn:()=>$("fTime").value==="wkn",last:()=>$("fTime").value==="last"};
+function syncQuick(){document.querySelectorAll(".quick [data-q]").forEach(b=>{if(QK[b.dataset.q])b.setAttribute("aria-pressed",QK[b.dataset.q]())})}
+function resetFilters(){$("fDate").value="all";$("fVenue").value="all";$("fBudget").value="99999";$("fFmt").value="all";$("fTime").value="all";$("fText").value="";["fFav","fNew","fHot","fEasy"].forEach(i=>$(i).checked=false)}
+document.querySelector(".quick").addEventListener("click",ev=>{const b=ev.target.closest("[data-q]");if(!b)return;const k=b.dataset.q,on=QK[k]&&QK[k]();
+  if(k==="reset")resetFilters();
+  else if(k==="tonight"||k==="weekend")$("fDate").value=on?"all":k;
+  else if(k==="easy")$("fEasy").checked=!on;
+  else if(k==="cheap")$("fBudget").value=on?"99999":"2000";
+  else if(k==="wkn"||k==="last")$("fTime").value=on?"all":k;
+  shown=20;renderEvents()});
 function evRow(e){
   const w=e.date.getDay(),vn=venueById[e.v],max=8,on=want.includes(e.id);
   return `<div class="ev"><div class="date"><span>${e.date.getMonth()+1}月</span><b>${e.date.getDate()}</b><span class="${w%6===0?"we":""}">${wd[w]}曜</span></div><div><h3>${badges(e)}${esc(e.t)}${e.so?'<span class="flag">SOLD OUT</span>':""}</h3><div class="meta"><span class="vtag${favV.includes(e.v)?" f":""}">${esc(vn.name)}</span>${timeTxt(e)}・${fmtName[e.fmt]}</div><div class="lineup">${e.bands.slice(0,max).map(n=>`<button data-band="${esc(n)}" class="${favB.includes(n)?"f":""}">${favB.includes(n)?"♥ ":""}${esc(n)}</button>`).join("")}${e.bands.length>max?`<span class="more">ほか${e.bands.length-max}組</span>`:e.x?'<span class="more">and more…</span>':""}${!e.bands.length?'<span class="more">出演者多数（会場サイト参照）</span>':""}</div></div><div class="price"><div><b>${priceTxt(e)}</b>${e.dr!=null&&!e.so?"当日 "+yen(e.dr):""}${e.n?`<div class="note">${esc(e.n)}</div>`:""}</div><div class="row"><button class="heart${on?" on":""}" data-want="${e.id}" aria-pressed="${on}" aria-label="行きたいリスト">${on?"♥":"♡"}</button><button class="btn r" data-tix="${e.id}">チケット</button></div></div></div>`;
 }
 function renderEvents(){
-  const list=filtered();
+  syncQuick();const list=filtered();
   $("evCount").textContent=`${list.length}件の公演`;
-  $("evList").innerHTML=list.length?list.slice(0,shown).map(evRow).join(""):`<div class="empty">条件に合う公演が見つかりませんでした。条件をゆるめてみてください。</div>`;
+  $("evList").innerHTML=list.length?list.slice(0,shown).map(evRow).join(""):`<div class="empty">条件に合う公演が見つかりませんでした。${$("fDate").value==="tonight"?"今夜これから始まる公演は掲載していないようです。「今週末」も見てみてください。":"条件をゆるめてみてください。"}</div>`;
   const m=$("moreEv");m.hidden=list.length<=shown;m.textContent=`もっと見る（残り${list.length-shown}件）`;
 }
-["fDate","fVenue","fBudget","fFmt","fFav","fNew","fHot"].forEach(id=>$(id).addEventListener("change",()=>{shown=20;renderEvents()}));
+["fDate","fVenue","fBudget","fFmt","fTime","fFav","fNew","fHot","fEasy"].forEach(id=>$(id).addEventListener("change",()=>{shown=20;renderEvents()}));
 $("fText").addEventListener("input",()=>{shown=20;renderEvents()});
 $("moreEv").addEventListener("click",()=>{shown+=20;renderEvents()});
 
@@ -647,7 +696,7 @@ function renderVenues(){
   const cnt=v=>EV.filter(e=>e.v===v.id).length,maxV=Math.max(1,...V.map(cnt));
   renderMap();
   const list=[...V].sort((a,b)=>favV.includes(b.id)-favV.includes(a.id)||(pinNo[a.id]||99)-(pinNo[b.id]||99));
-  $("venueGrid").innerHTML=list.map(v=>{const n=cnt(v),f=favV.includes(v.id),nx=EV.find(e=>e.v===v.id);return `<div class="vc${f?" f":""}" data-vid="${v.id}"><div class="hd"><h3>${pinNo[v.id]?`<span class="pno">${pinNo[v.id]}</span>`:""}${esc(v.name)}</h3><button class="heart${f?" on":""}" data-favv="${v.id}" aria-pressed="${f}" aria-label="${esc(v.name)}をお気に入り">${f?"♥":"♡"}</button></div>${v.addr?`<p class="ad">${esc(v.addr)}</p>${vfacts(v)}${v.note?`<p>${esc(v.note)}</p>`:""}`:""}<p>掲載中の公演 ${n}本${nx?`・次回 ${ds(nx)}`:""}</p><div class="bar"><i style="width:${n/maxV*100}%"></i></div><div class="row"><button class="btn o" data-venue="${v.id}">公演を見る</button><a class="btn o" href="${esc(v.url)}" target="_blank" rel="noopener">公式スケジュール ↗</a>${v.addr?`<a class="btn o" href="${esc(gmap(v))}" target="_blank" rel="noopener">Googleマップ ↗</a><a class="btn o" href="${esc(groute(v))}" target="_blank" rel="noopener">駅からの道順 ↗</a>`:""}</div></div>`}).join("");
+  $("venueGrid").innerHTML=list.map(v=>{const n=cnt(v),f=favV.includes(v.id),nx=EV.find(e=>e.v===v.id);return `<div class="vc${f?" f":""}" data-vid="${v.id}"><div class="hd"><h3>${pinNo[v.id]?`<span class="pno">${pinNo[v.id]}</span>`:""}${esc(v.name)}</h3><button class="heart${f?" on":""}" data-favv="${v.id}" aria-pressed="${f}" aria-label="${esc(v.name)}をお気に入り">${f?"♥":"♡"}</button></div>${v.addr?`<p class="ad">${esc(v.addr)}</p>${vfacts(v)}${v.note?`<p>${esc(v.note)}</p>`:""}`:""}<p>掲載中の公演 ${n}本${nx?`・次回 ${ds(nx)}`:""}</p><div class="bar"><i style="width:${n/maxV*100}%"></i></div><div class="row"><button class="btn o" data-venue="${v.id}">公演を見る</button><a class="btn o" href="${esc(v.url)}" target="_blank" rel="noopener">公式スケジュール ↗</a>${v.addr?`<a class="btn o" href="${esc(gmap(v))}" target="_blank" rel="noopener">Googleマップ ↗</a><a class="btn o" href="${esc(groute(v))}" target="_blank" rel="noopener">駅からの道順 ↗</a>`:""}${SITE.static?`<a class="btn o" href="/venues/${esc(v.id)}/">会場のページ</a>`:""}</div>${SITE.static?`<div class="row" style="margin-top:6px">${subLinks("/ics/venues/"+v.id+".ics","公演")}</div>`:""}</div>`}).join("");
 }
 
 // ---- マイリスト ----
@@ -660,7 +709,8 @@ function renderMy(){
   let h="";
   if(tab==="want"){
     const L=want.map(id=>evById[id]).sort((a,b)=>a.date-b.date);
-    h=L.length?L.map(e=>`<div class="mi"><div><b>${ds(e)} ${esc(e.t)}</b><span class="sub">${esc(venueById[e.v].name)}・${timeTxt(e)}・${priceTxt(e)}${e.date<today?"（終了）":""}</span></div><div class="row">${e.date>=today?calLinks(e,"mi"):""}<a href="${esc(e.tk)}" target="_blank" rel="noopener">チケット ↗</a><button data-want="${e.id}">外す</button></div></div>`).join(""):`<p>まだありません。公演の ♡ から追加できます。</p>`;
+    const su=wantShareUrl(),stx="行きたいライブのリストです（シモキタ ライブナビ）";
+    h=(su?`<div class="mshare"><b>このリストを友だちに送る</b><a href="https://social-plugins.line.me/lineit/share?url=${enc(su)}&text=${enc(stx+"\n"+su)}" target="_blank" rel="noopener">LINEで送る</a><a href="https://x.com/intent/post?text=${enc(stx)}&url=${enc(su)}" target="_blank" rel="noopener">Xでポスト</a><button data-copy="${esc(stx+"\n"+su)}">URLをコピー</button></div>`:"")+(L.length?L.map(e=>`<div class="mi"><div><b>${ds(e)} ${esc(e.t)}</b><span class="sub">${esc(venueById[e.v].name)}・${timeTxt(e)}・${priceTxt(e)}${e.date<today?"（終了）":""}</span></div><div class="row">${e.date>=today?calLinks(e,"mi"):""}<a href="${esc(e.tk)}" target="_blank" rel="noopener">チケット ↗</a><button data-want="${e.id}">外す</button></div></div>`).join(""):`<p>まだありません。公演の ♡ から追加できます。</p>`);
   }else if(tab==="bands"){
     h=favB.length?favB.map(n=>{const s=(bandMap.get(n)||[]);return `<div class="mi"><div><b>${esc(n)}</b>${s.length?`<ul>${s.slice(0,4).map(e=>`<li><button data-tix="${e.id}">${ds(e)} ${esc(venueById[e.v].name)}・${esc(e.t)}</button></li>`).join("")}</ul>`:'<span class="sub">いま掲載中の出演予定はありません</span>'}</div><div class="row"><button data-band="${esc(n)}">詳細</button><button data-favb="${esc(n)}">外す</button></div></div>`}).join(""):`<p>まだありません。バンドの詳細画面の「♡ お気に入り」から追加できます。</p>`;
   }else if(tab==="hist"){
@@ -677,20 +727,44 @@ document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.cl
 const dlg=$("dlg");
 function openBand(name){
   const shows=bandMap.get(name)||[],f=favB.includes(name);
-  dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="dh">${art(name)}<div><h2>${esc(name)}</h2><div class="note">${TAGS[name]?esc(TAGS[name].map(g=>GEN[g]).join("・"))+(SRC[name]?`（${esc(SRC[name])}より）`:""):INF[name]?`${esc(GEN[INF[name].g])}（推定${INF[name].c<0.6?"・参考程度":""}：${INF[name].via.length?esc(INF[name].via.join("、"))+"と対バン":"過去6か月の対バン傾向より"}）`:"ジャンル未登録"}・下北沢での出演予定 ${shows.length}本</div><button class="btn o fav${f?" on":""}" data-favb="${esc(name)}" aria-pressed="${f}">${f?"♥ お気に入り中":"♡ お気に入りに追加"}</button></div></div><div class="db"><h3>音源・映像</h3><div class="links"><a class="yt" href="https://www.youtube.com/results?search_query=${enc(name+" バンド")}" target="_blank" rel="noopener" style="background:linear-gradient(135deg,hsl(${hue(name)} 70% 35%),#111)"><span class="pl"></span><small>YouTubeで「${esc(name)}」を探す</small></a><div class="tracks"><a href="https://open.spotify.com/search/${enc(name)}" target="_blank" rel="noopener"><span>Spotify</span><span>↗</span></a><a href="https://music.apple.com/jp/search?term=${enc(name)}" target="_blank" rel="noopener"><span>Apple Music</span><span>↗</span></a><a href="https://x.com/search?q=${enc(name)}" target="_blank" rel="noopener"><span>X（最新情報）</span><span>↗</span></a>${SITE.amazonTag?`<a href="https://www.amazon.co.jp/s?k=${enc(name)}&i=music&tag=${enc(SITE.amazonTag)}" target="_blank" rel="noopener sponsored"><span>CD・グッズを探す（Amazon・PR）</span><span>↗</span></a>`:""}</div></div><p class="note">公式リンクは未登録のため、各サービスの検索結果が開きます。同名の別アーティストに注意してください。</p><h3>出演予定</h3>${shows.length?shows.map(e=>`<div class="dshow"><div><b>${ds(e)}</b> ${esc(venueById[e.v].name)}<br><span class="note">${esc(e.t)}・${priceTxt(e)}</span></div><button class="btn r" data-tix="${e.id}">チケット</button></div>`).join(""):'<p class="note">いま掲載中の出演予定はありません。</p>'}</div>`;
+  dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="dh">${art(name)}<div><h2>${esc(name)}</h2><div class="note">${TAGS[name]?esc(TAGS[name].map(g=>GEN[g]).join("・"))+(SRC[name]?`（${esc(SRC[name])}より）`:""):INF[name]?`${esc(GEN[INF[name].g])}（推定${INF[name].c<0.6?"・参考程度":""}：${INF[name].via.length?esc(INF[name].via.join("、"))+"と対バン":"過去6か月の対バン傾向より"}）`:"ジャンル未登録"}・下北沢での出演予定 ${shows.length}本</div><button class="btn o fav${f?" on":""}" data-favb="${esc(name)}" aria-pressed="${f}">${f?"♥ お気に入り中":"♡ お気に入りに追加"}</button></div></div><div class="db">${bandUrl(name)||SITE.static?`<div class="row" style="margin-bottom:12px">${bandUrl(name)?`<a class="btn o sm" href="${esc(bandUrl(name))}">バンドのページを開く</a>`:""}${BSL[name]?subLinks("/ics/bands/"+BSL[name]+".ics","出演予定"):""}</div>`:""}${VIDS[name]?ytEmbed([VIDS[name]],name):""}<h3>音源・映像</h3><div class="links"><a class="yt" href="https://www.youtube.com/results?search_query=${enc(name+" バンド")}" target="_blank" rel="noopener" style="background:linear-gradient(135deg,hsl(${hue(name)} 70% 35%),#111)"><span class="pl"></span><small>YouTubeで「${esc(name)}」を探す</small></a><div class="tracks"><a href="https://open.spotify.com/search/${enc(name)}" target="_blank" rel="noopener"><span>Spotify</span><span>↗</span></a><a href="https://music.apple.com/jp/search?term=${enc(name)}" target="_blank" rel="noopener"><span>Apple Music</span><span>↗</span></a><a href="https://x.com/search?q=${enc(name)}" target="_blank" rel="noopener"><span>X（最新情報）</span><span>↗</span></a>${SITE.amazonTag?`<a href="https://www.amazon.co.jp/s?k=${enc(name)}&i=music&tag=${enc(SITE.amazonTag)}" target="_blank" rel="noopener sponsored"><span>CD・グッズを探す（Amazon・PR）</span><span>↗</span></a>`:""}</div></div><p class="note">公式リンクは未登録のため、各サービスの検索結果が開きます。同名の別アーティストに注意してください。</p><h3>出演予定</h3>${shows.length?shows.map(e=>`<div class="dshow"><div><b>${ds(e)}</b> ${esc(venueById[e.v].name)}<br><span class="note">${esc(e.t)}・${priceTxt(e)}</span></div><button class="btn r" data-tix="${e.id}">チケット</button></div>`).join(""):'<p class="note">いま掲載中の出演予定はありません。</p>'}</div>`;
   if(!dlg.open)dlg.showModal();
 }
 function openTix(id){
   const e=evById[id];if(!e)return;const v=venueById[e.v],saved=want.includes(id),isVenue=e.tk===v.url,fv=favV.includes(e.v);
-  dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>チケット</h2><div class="sum"><b>${esc(e.t)}</b><br>${ds(e)} ${esc(v.name)}・${timeTxt(e)}<br>${e.bands.length?"出演："+esc(e.bands.slice(0,10).join("、"))+(e.bands.length>10?" ほか":""):"出演者多数"}<br>${priceTxt(e)}${e.dr!=null&&!e.so?"／当日 "+yen(e.dr):""}（ドリンク代別）${e.n?"<br>"+esc(e.n):""}</div>${e.so?'<p style="margin:0;font-weight:700;color:var(--redk)">この公演は売り切れです。当日券の有無は会場にお問い合わせください。</p>':""}<div class="row"><a class="btn r" href="${esc(e.tk)}" target="_blank" rel="noopener">${isVenue?"会場サイトでチケット情報を見る":"チケット購入ページへ"} ↗</a>${isVenue?"":`<a class="btn o" href="${esc(v.url)}" target="_blank" rel="noopener">会場の公式スケジュール ↗</a>`}</div><div class="row"><button class="btn o fav${saved?" on":""}" data-want="${id}" aria-pressed="${saved}">${saved?"♥ 行きたいリストに追加済み":"♡ 行きたいリストに追加"}</button><button class="btn o fav${fv?" on":""}" data-favv="${e.v}" aria-pressed="${fv}">${fv?"♥ ":"♡ "}${esc(v.name)}をお気に入り</button></div><div class="sh2"><b>カレンダーに追加</b><div class="row">${calLinks(e,"btn")}</div>${SITE.static?"":`<small class="note">iPhoneの標準カレンダーに出したいときは、iPhoneの「設定」→「カレンダー」→「アカウント」でGoogleアカウントのカレンダーをオンにすると、ここで追加した予定も表示されます。</small>`}${evPage(e)?`<a class="btn o sm" href="/events/${esc(e.slug)}/">この公演のページを開く</a>`:""}</div><div class="sh2"><b>友だちに送る</b><div class="row">${shareLinks(e)}</div></div><p class="note" style="margin:0">購入・予約は外部サイトで行います。最新の販売状況は購入ページでご確認ください。</p></div>`;
+  dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>チケット</h2><div class="sum"><b>${esc(e.t)}</b><br>${ds(e)} ${esc(v.name)}・${timeTxt(e)}<br>${e.bands.length?"出演："+esc(e.bands.slice(0,10).join("、"))+(e.bands.length>10?" ほか":""):"出演者多数"}<br>${priceTxt(e)}${e.dr!=null&&!e.so?"／当日 "+yen(e.dr):""}（ドリンク代別）${e.n?"<br>"+esc(e.n):""}</div>${e.so?'<p style="margin:0;font-weight:700;color:var(--redk)">この公演は売り切れです。当日券の有無は会場にお問い合わせください。</p>':""}<div class="row"><a class="btn r" href="${esc(e.tk)}" target="_blank" rel="noopener">${isVenue?"会場サイトでチケット情報を見る":"チケット購入ページへ"} ↗</a>${isVenue?"":`<a class="btn o" href="${esc(v.url)}" target="_blank" rel="noopener">会場の公式スケジュール ↗</a>`}</div><div class="row"><button class="btn o fav${saved?" on":""}" data-want="${id}" aria-pressed="${saved}">${saved?"♥ 行きたいリストに追加済み":"♡ 行きたいリストに追加"}</button><button class="btn o fav${fv?" on":""}" data-favv="${e.v}" aria-pressed="${fv}">${fv?"♥ ":"♡ "}${esc(v.name)}をお気に入り</button></div><div class="sh2"><b>カレンダーに追加</b><div class="row">${calLinks(e,"btn")}</div>${SITE.static?"":`<small class="note">iPhoneの標準カレンダーに出したいときは、iPhoneの「設定」→「カレンダー」→「アカウント」でGoogleアカウントのカレンダーをオンにすると、ここで追加した予定も表示されます。</small>`}${evPage(e)?`<a class="btn o sm" href="/events/${esc(e.slug)}/">この公演のページを開く</a>`:""}</div>${e.bands.length?`<div class="sh2"><b>出演者を予習する</b><div class="row"><button class="btn o sm" data-prep="${esc(e.id)}">${e.bands.length}組の音源をまとめて見る</button></div></div>`:""}${e.easy?`<p class="note" style="margin:0"><span class="bdg ez">はじめてOK</span>${esc(e.easy.join("・"))}</p>`:""}<div class="sh2"><b>友だちに送る</b><div class="row">${shareLinks(e)}</div></div><p class="note" style="margin:0">購入・予約は外部サイトで行います。最新の販売状況は購入ページでご確認ください。</p></div>`;
   if(!dlg.open)dlg.showModal();
   dlg.dataset.cur="t:"+id;
 }
 
+// ---- バンドページ・カレンダー購読・予習 ----
+const bandUrl=n=>SITE.static&&BSL[n]?"/bands/"+BSL[n]+"/":"";
+const ytS=n=>"https://www.youtube.com/results?search_query="+enc(n+" バンド");
+function subLinks(path,label){if(!SITE.static)return "";const w="webcal://"+location.host+path;return `<a class="btn o sm" href="${esc(w)}">${esc(label)}をiPhoneで購読</a><a class="btn o sm" href="https://calendar.google.com/calendar/render?cid=${enc(w)}" target="_blank" rel="noopener">Googleカレンダーで購読 ↗</a>`}
+function ytEmbed(ids,title){if(!ids.length)return "";return `<div class="ytw"><iframe src="https://www.youtube-nocookie.com/embed/${ids[0]}${ids.length>1?"?playlist="+ids.slice(1).join(","):""}" title="${esc(title)}（YouTube）" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`}
+function prepList(bands){if(!bands.length)return "";const ids=bands.map(b=>VIDS[b]).filter(Boolean);
+  return `${ytEmbed(ids,"出演者の予習")}${ids.length>1?`<p class="note" style="margin:0">${ids.length}組の動画を続けて再生します</p>`:""}<ul class="prep">${bands.map(b=>`<li><b><button class="lk" data-band="${esc(b)}">${esc(b)}</button></b><a href="${esc(ytS(b))}" target="_blank" rel="noopener">YouTube ↗</a><a href="https://open.spotify.com/search/${enc(b)}" target="_blank" rel="noopener">Spotify ↗</a></li>`).join("")}</ul>`}
+// ---- 今週のおすすめ ----
+function renderWeek(){
+  const bySlug=Object.fromEntries(EV.map(e=>[e.slug,e]));
+  const items=(TWK&&TWK.picks||[]).map(p=>({...p,e:bySlug[p.slug]})).filter(x=>x.e&&x.e.date>=today);
+  $("week").hidden=!items.length;if(!items.length)return;
+  $("weekNote").innerHTML=`毎週月曜に更新${SITE.static?'・<a href="/this-week/">今週の全公演を見る</a>':""}`;
+  $("weekGrid").innerHTML=items.map(({e,label,why})=>`<article class="wkc"><span class="lb">${esc(label)}</span><h3>${esc(e.t)}</h3><p>${ds(e)} ${esc(venueById[e.v].name)}・${e.s||e.o?esc((e.s?"START ":"OPEN ")+(e.s||e.o)):""}・${priceTxt(e)}</p><p>${esc(e.bands.slice(0,4).join("、"))}${e.bands.length>4?" ほか":""}</p><p>${esc(why)}</p><div class="row"><button class="btn r sm" data-tix="${esc(e.id)}">詳しく見る</button><button class="btn o sm" data-prep="${esc(e.id)}">出演者を予習</button></div></article>`).join("")}
+// ---- 行きたいリストを友だちに送る（URLに公演の番号をのせる） ----
+const shortId=e=>e.slug?e.slug.slice(-6):"";
+function wantShareUrl(){const ids=want.map(id=>evById[id]).filter(e=>e&&e.date>=today&&e.slug).map(shortId);if(!ids.length)return "";return (SITE.baseUrl||location.origin)+"/?w="+ids.join(",")}
+function openShared(){let w="";try{w=new URLSearchParams(location.search).get("w")||""}catch(_){}if(!w)return;
+  const set=new Set(w.split(",").filter(x=>/^[0-9a-f]{6}$/.test(x)).slice(0,40)),L=ALL.filter(e=>e.slug&&set.has(shortId(e))).sort((a,b)=>a.date-b.date);
+  const fut=L.filter(e=>e.date>=today);
+  dlg.dataset.cur="";dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>友だちの行きたいリスト</h2>${L.length?`<p class="note" style="margin:0">送ってもらった公演です（${L.length}件${L.length>fut.length?"・終了した公演を含む":""}）。</p>${L.map(e=>`<div class="dshow"><div><b>${ds(e)}</b> ${esc(venueById[e.v].name)}<br><span class="note">${esc(e.t)}・${priceTxt(e)}${e.date<today?"（終了）":""}</span></div>${e.date>=today?`<button class="btn o sm" data-tix="${esc(e.id)}">見る</button>`:""}</div>`).join("")}${fut.length?`<div class="row"><button class="btn r" id="addShared">${fut.length}件を自分の行きたいリストに追加</button></div>`:""}`:'<p>公演が見つかりませんでした。掲載が終わった可能性があります。</p>'}</div>`;
+  dlg.dataset.shared=fut.map(e=>e.id).join("\n");if(!dlg.open)dlg.showModal()}
+document.addEventListener("click",ev=>{if(ev.target.closest("#addShared")){const ids=(dlg.dataset.shared||"").split("\n").filter(Boolean);ids.forEach(id=>{if(!want.includes(id))want.push(id)});save("shimo-want2",want);refresh();dlg.close();try{history.replaceState(null,"",location.pathname+"#my")}catch(_){}$("my").scrollIntoView();tab="want";renderMy()}
+  const pr=ev.target.closest("[data-prep]");if(pr){const e=evById[pr.dataset.prep];if(!e)return;dlg.dataset.cur="";dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>出演者を予習する</h2><p class="note" style="margin:0">${ds(e)} ${esc(venueById[e.v].name)}・${esc(e.t)}</p>${prepList(e.bands)}<p class="note" style="margin:0">公式リンクが未登録のバンドは、検索結果が開きます。同じ名前の別アーティストに注意してください。</p><div class="row"><button class="btn r" data-tix="${esc(e.id)}">チケット・詳細</button></div></div>`;if(!dlg.open)dlg.showModal()}});
 let STN=null;
 // ---- 新着・人気 ----
 function isNew(e){if(!e.added)return false;const a=pd(e.added);return (today-a)/864e5<=7}
-function badges(e){let h="";if(isNew(e))h+='<span class="bdg nw" title="この1週間で掲載した公演">NEW</span>';if(e.hot&&!e.so)h+=`<span class="bdg hot" title="${esc(e.hotBy.length?e.hotBy.join("・")+"など、下北沢でよく出演しているバンドが出演":"下北沢でよく出演しているバンドが出演")}">人気</span>`;return h}
+function badges(e){let h="";if(e.easy)h+=`<span class="bdg ez" title="${esc(e.easy.join("・"))}">はじめてOK</span>`;if(isNew(e))h+='<span class="bdg nw" title="この1週間で掲載した公演">NEW</span>';if(e.hot&&!e.so)h+=`<span class="bdg hot" title="${esc(e.hotBy.length?e.hotBy.join("・")+"など、下北沢でよく出演しているバンドが出演":"下北沢でよく出演しているバンドが出演")}">人気</span>`;return h}
 // ---- カレンダー ----
 function gcal(e){const v=venueById[e.v],t=e.o||e.s,Y=+e.d.slice(0,4),Mo=+e.d.slice(5,7)-1,Dd=+e.d.slice(8,10),f=x=>x.toISOString().replace(/[-:]/g,"").slice(0,15);let dates;
   if(t){const [H,M]=t.split(":").map(Number),st=new Date(Date.UTC(Y,Mo,Dd,H,M||0));dates=f(st)+"/"+f(new Date(st.getTime()+3.5*36e5))}
@@ -779,7 +853,7 @@ document.addEventListener("click",e=>{
   const pn=e.target.closest("[data-pin]");if(pn){focusVenue(pn.dataset.pin);return}
   const b=e.target.closest("[data-band]");if(b){dlg.dataset.cur="";openBand(b.dataset.band);return}
   const t=e.target.closest("[data-tix]");if(t){openTix(t.dataset.tix);return}
-  const v=e.target.closest("[data-venue]");if(v){if(dlg.open)dlg.close();$("fVenue").value=v.dataset.venue;$("fDate").value="all";$("fBudget").value="99999";$("fFmt").value="all";$("fText").value="";$("fFav").checked=false;$("fNew").checked=false;$("fHot").checked=false;shown=20;renderEvents();$("schedule").scrollIntoView()}
+  const v=e.target.closest("[data-venue]");if(v){if(dlg.open)dlg.close();resetFilters();$("fVenue").value=v.dataset.venue;shown=20;renderEvents();$("schedule").scrollIntoView()}
 });
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
 document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.closest("g[data-pin]");if(pn&&(e.key==="Enter"||e.key===" ")){e.preventDefault();focusVenue(pn.dataset.pin)}});
@@ -805,7 +879,7 @@ $("lform").addEventListener("submit",ev=>{
 function setup(data){
   updated=data.updated||"";SITE=data.site||{};STN=data.station||null;V=data.venues;venueById=Object.fromEntries(V.map(v=>[v.id,v]));
   ALL=data.events.map(x=>{
-    const e={d:x.date,v:x.venue,t:x.title,o:x.open,s:x.start,a:x.adv,dr:x.door,n:x.note,tk:x.ticket,f:x.format,bands:x.lineup||[],x:x.more,so:x.soldOut,added:x.added,hot:x.hot,hotBy:x.hotBy||[],slug:x.slug};
+    const e={d:x.date,v:x.venue,t:x.title,o:x.open,s:x.start,a:x.adv,dr:x.door,n:x.note,tk:x.ticket,f:x.format,bands:x.lineup||[],x:x.more,so:x.soldOut,added:x.added,hot:x.hot,hotBy:x.hotBy||[],slug:x.slug,easy:x.easy||null,lastOk:x.lastOk};
     e.id=[x.date,x.venue,x.title].join("|");e.date=pd(x.date);
     e.fmt=e.f||(e.bands.length===0||e.bands.length>=7?"fes":e.bands.length===1?"one":"taiban");
     const t=e.s||e.o;e.day=!!t&&parseInt(t)<16;
@@ -813,7 +887,7 @@ function setup(data){
   EV=ALL.filter(e=>e.date>=today).sort((a,b)=>a.date-b.date||((a.s||a.o||"99")>(b.s||b.o||"99")?1:-1));
   evById=Object.fromEntries(ALL.map(e=>[e.id,e]));
   bandMap=new Map();EV.forEach(e=>e.bands.forEach(n=>{if(!bandMap.has(n))bandMap.set(n,[]);bandMap.get(n).push(e)}));
-  GEN=data.genres||{};TAGS=data.bandTags||{};INF=data.bandTagsInferred||{};SRC=data.bandSrc||{};co=new Map();ALL.forEach(e=>e.bands.forEach(b=>{if(!co.has(b))co.set(b,new Set());e.bands.forEach(c=>c!==b&&co.get(b).add(c))}));allBands=[...co.keys()].sort((a,b)=>a.localeCompare(b,'ja'));
+  BSL=data.bandSlug||{};VIDS=data.bandVideos||{};TWK=data.thisWeek||null;GEN=data.genres||{};TAGS=data.bandTags||{};INF=data.bandTagsInferred||{};SRC=data.bandSrc||{};co=new Map();ALL.forEach(e=>e.bands.forEach(b=>{if(!co.has(b))co.set(b,new Set());e.bands.forEach(c=>c!==b&&co.get(b).add(c))}));allBands=[...co.keys()].sort((a,b)=>a.localeCompare(b,'ja'));
   bandNames=[...bandMap.keys()].sort((a,b)=>a.localeCompare(b,"ja"));
   const last=EV.length?EV[EV.length-1].date:null;
   $("stats").innerHTML=[[EV.length,"公演"],[bandMap.size,"組"],[V.length,"会場"]].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join("");
@@ -821,17 +895,17 @@ function setup(data){
   $("src").textContent=`最終更新 ${up?`${up.getFullYear()}/${up.getMonth()+1}/${up.getDate()}`:"-"}・各会場の公式スケジュールより${last?`（〜${last.getMonth()+1}/${last.getDate()}掲載中）`:""}`;
   $("footSrc").textContent=$("src").textContent+"。";
   $("bandCount").textContent=`${bandNames.length}組・名前を押すと音源と出演予定`;
-  const fd=$("fDate");fd.innerHTML=`<option value="all">すべての日程</option>`+["today","tomorrow","weekend","nextweek","month","nextmonth"].map(k=>`<option value="${k}">${R[k][2]}（${R[k][3]}）</option>`).join("")+[...new Set(EV.map(e=>e.d))].map(d=>{const e=EV.find(x=>x.d===d);return `<option value="${d}">${ds(e)}</option>`}).join("");
+  const fd=$("fDate");fd.innerHTML=`<option value="all">すべての日程</option><option value="tonight">今夜（これから始まる）</option>`+["today","tomorrow","weekend","nextweek","month","nextmonth"].map(k=>`<option value="${k}">${R[k][2]}（${R[k][3]}）</option>`).join("")+[...new Set(EV.map(e=>e.d))].map(d=>{const e=EV.find(x=>x.d===d);return `<option value="${d}">${ds(e)}</option>`}).join("");
   $("fVenue").innerHTML=`<option value="all">すべての会場</option>`+V.map(v=>`<option value="${v.id}">${esc(v.name)}</option>`).join("");
 }
-const FS=["fDate","fVenue","fBudget","fFmt","fText"];
+const FS=["fDate","fVenue","fBudget","fFmt","fText","fTime"];
 const h=window.claude?.hot;
 h?.snapshot(()=>({st,tab,f:FS.map(i=>$(i).value),fav:$("fFav").checked}));
 function start(d){
   fetch("events.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
     setup(data);
     if(d?.st)st=d.st;if(d?.tab)tab=d.tab;if(d?.f)FS.forEach((i,n)=>{if(d.f[n]!=null)$(i).value=d.f[n]});if(d?.fav)$("fFav").checked=true;
-    renderFinder();renderEvents();renderBands();renderVenues();renderMy();renderCreator();renderPickup();renderListing();
+    renderFinder();renderEvents();renderBands();renderVenues();renderMy();renderCreator();renderPickup();renderWeek();renderListing();openShared();
   }).catch(()=>{$("src").textContent="スケジュールを読み込めませんでした。時間をおいて再読み込みしてください。";$("finder").innerHTML="<h3>読み込みに失敗しました</h3>"});
 }
 h?.ready?h.ready(start):start(h?.data??{});

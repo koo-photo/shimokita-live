@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pororocaの下北沢ライブ（シモキタ ライブナビ
+ ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-holic-22af55@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day4（LIVEHOLI
+ C）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:出演：Pororoca、Akago hims、Phantom Style、イロムク
+ \nhttps://shimokita-live.com/events/2026-12-31-holic-22af55/
+URL:https://shimokita-live.com/events/2026-12-31-holic-22af55/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mona-7ecc2d@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T150000
+DTEND;TZID=Asia/Tokyo:20261231T183000
+SUMMARY:mona records 年末イベント2026 ～大晦日スペシャル
+ ～（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 15:00／開演 15:30\n出演：にょっき、たす
+ く、テングフィーバー&シマダフィーバー、山岡トモ
+ タケ、Pororoca\nhttps://shimokita-live.com/events/2026-12-31-mona-7ec
+ c2d/
+URL:https://shimokita-live.com/events/2026-12-31-mona-7ecc2d/
+END:VEVENT
+END:VCALENDAR

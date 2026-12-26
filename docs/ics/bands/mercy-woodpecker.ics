@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mercy Woodpeckerの下北沢ライブ（シモキタ ライ
+ ブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-07-mosaic-92f3cd@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T183000
+DTEND;TZID=Asia/Tokyo:20270107T220000
+SUMMARY:Mercy Woodpecker × レイラ pre 「ニコイチ！」（MOSAiC
+ ）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：Mercy Woodpecker、レ
+ イラ\nチケット：https://livepocket.jp/e/l6y58\nhttps://shimokita-
+ live.com/events/2027-01-07-mosaic-92f3cd/
+URL:https://shimokita-live.com/events/2027-01-07-mosaic-92f3cd/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-shelter-5993da@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270118T180000
+DTEND;TZID=Asia/Tokyo:20270118T213000
+SUMMARY:プルスタンス presents “ONE STEP”（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：プルスタンス、Me
+ rcy Woodpecker\nチケット：https://www.loft-prj.co.jp/schedule/shelt
+ er/367741\nhttps://shimokita-live.com/events/2027-01-18-shelter-5993da/
+URL:https://shimokita-live.com/events/2027-01-18-shelter-5993da/
+END:VEVENT
+END:VCALENDAR

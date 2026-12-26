@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OCHA∞MEの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-livehaus-cadf72@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T140000
+DTEND;TZID=Asia/Tokyo:20261231T173000
+SUMMARY:GOODBYE 2026 / HALLO 2027（LIVE HAUS）
+LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
+ 1F
+DESCRIPTION:開場 14:00／開演 14:00\n出演：小西康陽、ロボ
+ 宙 & VIDEOTAPEMUSIC、It's My Pleasure、TUCKER、でぶコーネリア
+ スEX、MEGA X、THREE RING CIRCUS、OCHA∞ME、エンヤコーラー
+ ズ feat. おきゃなぴー\nチケット：https://livehaus.jp/event/2
+ 0261231-f6ff18/\nhttps://shimokita-live.com/events/2026-12-31-livehaus-c
+ adf72/
+URL:https://shimokita-live.com/events/2026-12-31-livehaus-cadf72/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-livehaus-f51dd2@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270124T123000
+DTEND;TZID=Asia/Tokyo:20270124T160000
+SUMMARY:OCHA∞ME 旅立つ気持ちに花束をワンマンライブ（L
+ IVE HAUS）
+LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
+ 1F
+DESCRIPTION:開場 12:30／開演 13:00\n出演：OCHA∞ME\nチケット
+ ：https://docs.google.com/forms/d/e/1FAIpQLSdKwNkF5hoJAFdMKcv81F-HkEybJ
+ fppDz7xBnvUFJc4CmSsSQ/viewform\nhttps://shimokita-live.com/events/2027-0
+ 1-24-livehaus-f51dd2/
+URL:https://shimokita-live.com/events/2027-01-24-livehaus-f51dd2/
+END:VEVENT
+END:VCALENDAR

@@ -7,6 +7,8 @@
 - [ライブスケジュール（これからの全公演）](https://shimokita-live.com/schedule/)
 - [2026年12月のライブ](https://shimokita-live.com/schedule/2026-12/)
 - [2027年1月のライブ](https://shimokita-live.com/schedule/2027-01/)
+- [今週のおすすめライブ（3本）](https://shimokita-live.com/this-week/)：毎週月曜更新
+- [出演バンド一覧](https://shimokita-live.com/bands/)：バンドごとの出演予定・よく対バンしているバンド
 - [下北沢のライブハウス一覧](https://shimokita-live.com/venues/)：住所・駅からの徒歩分・キャパ・ロッカー
 - [はじめてのライブハウスガイド](https://shimokita-live.com/guide/)：ドリンク代、取り置きの頼み方、よくある質問
 - [運営者情報](https://shimokita-live.com/about/)

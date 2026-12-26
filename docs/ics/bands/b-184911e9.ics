@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:アイジロ。の下北沢ライブ（シモキタ ライ
+ ブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-holic-504c02@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day3（LIVEHOLI
+ C）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:出演：プルスタンス、未完成のプライリスト
+ 、零9世代、みじんこらっく、アイジロ。\nhttps://shimoki
+ ta-live.com/events/2026-12-30-holic-504c02/
+URL:https://shimokita-live.com/events/2026-12-30-holic-504c02/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-chikamichi-7f13b5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:『Jinsei ni Namida Ari』CHIKAMICHI COUNTDOWN ~2026→2027~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：アイジロ。、おかえり、かんぺきな星
+ 、シベリアンハスキー、セツナフレンド、フランジウ
+ ラル、奔走狂走局、ヨルノピクニック\nhttps://shimokita-l
+ ive.com/events/2026-12-30-chikamichi-7f13b5/
+URL:https://shimokita-live.com/events/2026-12-30-chikamichi-7f13b5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-flowers-56022f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T100000
+DTEND;TZID=Asia/Tokyo:20261230T133000
+SUMMARY:ENDSCAPE×Cue presents.『Flowers LOFT COUNT DOWN SPECIAL〜Good 
+ bye 2026〜』（Flowers Loft）
+LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
+ A FRONT B1
+DESCRIPTION:開場 10:00／開演 10:20\n出演：チセツナガラ、
+ ハイドアウト、Shawoo、Slimy Morning、アイジロ。、ウマ
+ シカて、月追う彼方、パキルカ、ミナトロジカ、ミル
+ ミールズ、メトロワ、ヨルノピクニック、Esteban、Navy 
+ HERETIC、night roomers\nチケット：https://www.loft-prj.co.jp/sched
+ ule/flowersloft/368854\nhttps://shimokita-live.com/events/2026-12-30-flo
+ wers-56022f/
+URL:https://shimokita-live.com/events/2026-12-30-flowers-56022f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-chikamichi-f6178a@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:里見晃太郎pre.『Jinsei ni Namida Ari』~伊豆大島へ~（
+ 近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：night roomers、ヨルノピクニック、アイジ
+ ロ。、シベリアンハスキー、海月にさされたら、irienc
+ hy\nチケット：https://chikamichi-otemae.com/chikamichi/4230/\nhttps
+ ://shimokita-live.com/events/2027-01-30-chikamichi-f6178a/
+URL:https://shimokita-live.com/events/2027-01-30-chikamichi-f6178a/
+END:VEVENT
+END:VCALENDAR

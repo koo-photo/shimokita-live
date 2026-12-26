@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢mona recordsのライブ（シモキタ ライブ
+ ナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-mona-379f67@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T183000
+DTEND;TZID=Asia/Tokyo:20261226T220000
+SUMMARY:『BUKMARK忘年会』（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 18:30\n出演：スーパーライト
+ 、旭荘201、mellow fellow、Los gatos\nhttps://shimokita-live.com/eve
+ nts/2026-12-26-mona-379f67/
+URL:https://shimokita-live.com/events/2026-12-26-mona-379f67/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-mona-45b424@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T173000
+DTEND;TZID=Asia/Tokyo:20261228T210000
+SUMMARY:『MÅNGATA mona records年末イベント2026』（mona records
+ ）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 17:30／開演 17:30\n出演：fazeer era（band set
+ ）、東京タブレッツ娘、金魚太郎、まつりのはなを買
+ いに行く、Wang-Wang（旺旺）、どっちつかズ、猿臂 -Empi
+ -\nhttps://shimokita-live.com/events/2026-12-28-mona-45b424/
+URL:https://shimokita-live.com/events/2026-12-28-mona-45b424/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-mona-ac7c8e@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261229T180000
+DTEND;TZID=Asia/Tokyo:20261229T213000
+SUMMARY:ゆう＆ツタヤさん pre.『モナレコードに祝杯 #63
+ 』（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：Superfriends、音沙
+ 汰、フジイリク\nhttps://shimokita-live.com/events/2026-12-29-mona
+ -ac7c8e/
+URL:https://shimokita-live.com/events/2026-12-29-mona-ac7c8e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-mona-bfea25@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T160000
+DTEND;TZID=Asia/Tokyo:20261230T193000
+SUMMARY:mona records 年末イベント2026 ～今年もお世話にな
+ りました～（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 16:00／開演 16:30\n出演：杏結、サンサロ
+ サンセット、齊藤隼之介、スズキケント、正岡子規、
+ まんぷくっ、茶封筒、小山空良\nhttps://shimokita-live.com/e
+ vents/2026-12-30-mona-bfea25/
+URL:https://shimokita-live.com/events/2026-12-30-mona-bfea25/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mona-7ecc2d@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T150000
+DTEND;TZID=Asia/Tokyo:20261231T183000
+SUMMARY:mona records 年末イベント2026 ～大晦日スペシャル
+ ～（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 15:00／開演 15:30\n出演：にょっき、たす
+ く、テングフィーバー&シマダフィーバー、山岡トモ
+ タケ、Pororoca\nhttps://shimokita-live.com/events/2026-12-31-mona-7ec
+ c2d/
+URL:https://shimokita-live.com/events/2026-12-31-mona-7ecc2d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-mona-8378b3@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270108T180000
+DTEND;TZID=Asia/Tokyo:20270108T213000
+SUMMARY:『LOW'S BAR 〜miyano tetsuro BIRTHDAY edition〜』（mona reco
+ rds）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:00／開演 18:00\n出演：宮野哲郎 with カ
+ ノユウジ&松井リカ、SUZZY(OLEDICKFOGGY)、THE FOREVERS、樋口
+ 三四郎、CoolRuins\nチケット：https://www.mona-records.com/lives
+ pace/27397/\nhttps://shimokita-live.com/events/2027-01-08-mona-8378b3/
+URL:https://shimokita-live.com/events/2027-01-08-mona-8378b3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-mona-d218a6@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T180000
+DTEND;TZID=Asia/Tokyo:20270110T213000
+SUMMARY:mona records×ULTRA-VYBE pre.“VYBE FORWARD LIVE SHOW”（mona 
+ records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：藍空と月、appi、n
+ erdneko、voyager、Wednesday Wonderland.\nチケット：https://www.mo
+ na-records.com/livespace/27017/\nhttps://shimokita-live.com/events/2027-
+ 01-10-mona-d218a6/
+URL:https://shimokita-live.com/events/2027-01-10-mona-d218a6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-mona-2953f7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T190000
+DTEND;TZID=Asia/Tokyo:20270115T223000
+SUMMARY:コーヒーハウス・モナレコーズ（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 19:00／開演 19:00\n出演：小西康陽、前園
+ 直樹(冗談伯爵)\nチケット：https://www.mona-records.com/livesp
+ ace/27299/\nhttps://shimokita-live.com/events/2027-01-15-mona-2953f7/
+URL:https://shimokita-live.com/events/2027-01-15-mona-2953f7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-mona-212049@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T120000
+DTEND;TZID=Asia/Tokyo:20270116T153000
+SUMMARY:『振り返ればそこに道がある。 〜丸岡雅弘バン
+ ド演奏会〜』（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：丸岡雅弘、itsukami
+ moza、結構生活\nチケット：https://www.mona-records.com/livespa
+ ce/27168/\nhttps://shimokita-live.com/events/2027-01-16-mona-212049/
+URL:https://shimokita-live.com/events/2027-01-16-mona-212049/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-mona-3aa933@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T183000
+DTEND;TZID=Asia/Tokyo:20270116T220000
+SUMMARY:Mellow Fellow presents『I Gotta! Feelin' Vol.39』-Brandnew Toky
+ o Rhythm & Blues Style-（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 18:30\n出演：mellow fellow\nチケ
+ ット：https://www.mona-records.com/livespace/27378/\nhttps://shimokit
+ a-live.com/events/2027-01-16-mona-3aa933/
+URL:https://shimokita-live.com/events/2027-01-16-mona-3aa933/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-mona-277058@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270117T120000
+DTEND;TZID=Asia/Tokyo:20270117T153000
+SUMMARY:カミングアップ vol.62（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：Nagie Lane、Toshi and 
+ his magic band(弾き語り)、nagisavïesaband\nチケット：https://
+ www.mona-records.com/livespace/27447/\nhttps://shimokita-live.com/events
+ /2027-01-17-mona-277058/
+URL:https://shimokita-live.com/events/2027-01-17-mona-277058/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-mona-2e45a5@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270117T183000
+DTEND;TZID=Asia/Tokyo:20270117T220000
+SUMMARY:～modern room～『The Sound Gallery Vol.37』（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 18:30\n出演：睡眠船、正山陽
+ 子BAND、かべあつめ\nチケット：https://www.mona-records.com/l
+ ivespace/27414/\nhttps://shimokita-live.com/events/2027-01-17-mona-2e45a
+ 5/
+URL:https://shimokita-live.com/events/2027-01-17-mona-2e45a5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-mona-c8abbb@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270119T183000
+DTEND;TZID=Asia/Tokyo:20270119T220000
+SUMMARY:TOKYO PLAYGROUND nano#4（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：花想い、DISCO!!、
+ エブリデイトキメキ、ダウン・バイ・ロー\nチケット
+ ：https://www.mona-records.com/livespace/27364/\nhttps://shimokita-live
+ .com/events/2027-01-19-mona-c8abbb/
+URL:https://shimokita-live.com/events/2027-01-19-mona-c8abbb/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-mona-fe5e7f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270128T183000
+DTEND;TZID=Asia/Tokyo:20270128T220000
+SUMMARY:“Good Beer\, Good Vibes”『Grow Up! Vol.10』（mona records
+ ）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 18:30／開演 18:30\n出演：中村ジョー、raddi
+ ewoo、Rae Spoon、Shimada ＆ Zuma\nチケット：https://www.mona-rec
+ ords.com/livespace/27442/\nhttps://shimokita-live.com/events/2027-01-28-
+ mona-fe5e7f/
+URL:https://shimokita-live.com/events/2027-01-28-mona-fe5e7f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-mona-30ad75@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270131T114500
+DTEND;TZID=Asia/Tokyo:20270131T151500
+SUMMARY:NOITON SHOW -THE FIRST MISSION-（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 11:45／開演 12:00\n出演：NOITON、bulbs of passi
+ on、LIVING ASTRO（Solo）、舌出して死んだふり\nチケット
+ ：https://www.mona-records.com/livespace/27286/\nhttps://shimokita-live
+ .com/events/2027-01-31-mona-30ad75/
+URL:https://shimokita-live.com/events/2027-01-31-mona-30ad75/
+END:VEVENT
+END:VCALENDAR

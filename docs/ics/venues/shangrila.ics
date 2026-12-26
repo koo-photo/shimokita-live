@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:下北沢シャングリラのライブ（シモキタ ラ
+ イブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-shangrila-cf4b05@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T161500
+DTEND;TZID=Asia/Tokyo:20261226T194500
+SUMMARY:nano.RIPE リクエストワンマンライブ「ガルナのと
+ う」（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 16:15／開演 17:00\n出演：nano.RIPE\nhttps://shim
+ okita-live.com/events/2026-12-26-shangrila-cf4b05/
+URL:https://shimokita-live.com/events/2026-12-26-shangrila-cf4b05/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-shangrila-bf00d7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T130000
+DTEND;TZID=Asia/Tokyo:20261227T163000
+SUMMARY:山本琉愛生誕祭（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 13:00／開演 13:30\n出演：ネクスタリア\nhtt
+ ps://shimokita-live.com/events/2026-12-27-shangrila-bf00d7/
+URL:https://shimokita-live.com/events/2026-12-27-shangrila-bf00d7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-shangrila-d29e20@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T180000
+DTEND;TZID=Asia/Tokyo:20261227T213000
+SUMMARY:ウザ好き！ Debut LIVE「LOVE OVERFLOW」（シャングリ
+ ラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ウザ好き！\nhttps:
+ //shimokita-live.com/events/2026-12-27-shangrila-d29e20/
+URL:https://shimokita-live.com/events/2026-12-27-shangrila-d29e20/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-shangrila-0d5ea1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261228T114000
+DTEND;TZID=Asia/Tokyo:20261228T151000
+SUMMARY:INFINITY LIVE presents『ASTROTRONIC – GRAND FINALE 2026 #1 –
+ 』（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 11:40／開演 12:00\n出演：BELLRING少女ハート
+ 、MAPA、LiVS、Chalca、雨模様のソラリス、ARCANA PROJECT、
+ さよならステイチューン、絶対少女、8°世界が変われ
+ ば、、LUCY、TOKYOてふてふ、alma、ゆるめるモ！、GREAT MO
+ NKEYS、キュニコ\nhttps://shimokita-live.com/events/2026-12-28-shang
+ rila-0d5ea1/
+URL:https://shimokita-live.com/events/2026-12-28-shangrila-0d5ea1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-shangrila-ba0802@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261229T181500
+DTEND;TZID=Asia/Tokyo:20261229T214500
+SUMMARY:ふぁんたすてぃっく！Step68〜年末SP！〜（シャン
+ グリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:15／開演 18:45\n出演：FUN×FUN\nhttps://shimo
+ kita-live.com/events/2026-12-29-shangrila-ba0802/
+URL:https://shimokita-live.com/events/2026-12-29-shangrila-ba0802/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-shangrila-464621@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261230T140000
+DTEND;TZID=Asia/Tokyo:20261230T173000
+SUMMARY:きゃんどるぱーてぃー！vol.39（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 14:00／開演 14:30\n出演：すきゃんどーる\n
+ https://shimokita-live.com/events/2026-12-30-shangrila-464621/
+URL:https://shimokita-live.com/events/2026-12-30-shangrila-464621/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-shangrila-f1d9c1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T110000
+DTEND;TZID=Asia/Tokyo:20261231T143000
+SUMMARY:『NEW AGE WEEKEND 2026』FINAL COUNTDOWN（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 11:00／開演 11:30\n出演：雨模様のソラリ
+ ス、SOMOSOMO、KIKO、KACHIDOKI、パピプペポは難しい、may in
+  film、猫の眼に宇宙、ROY、Limited GIIRFRIEND、メルクマー
+ ルメルマール、PUREMOROH、kijō no kūron、棘-おどろ-、会
+ 心ノ一撃、YOUR ADVISORY BOARD、グデイ、Noreco\nhttps://shimoki
+ ta-live.com/events/2026-12-31-shangrila-f1d9c1/
+URL:https://shimokita-live.com/events/2026-12-31-shangrila-f1d9c1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-shangrila-56c946@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261231T230000
+DTEND;TZID=Asia/Tokyo:20270101T023000
+SUMMARY:二丁目の魁カミングアウト 年越しライブ『魁カ
+ ウントダウン2026-2027』（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 23:00／開演 23:45\n出演：二丁目の魁カミ
+ ングアウト\nhttps://shimokita-live.com/events/2026-12-31-shangrila-
+ 56c946/
+URL:https://shimokita-live.com/events/2026-12-31-shangrila-56c946/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-shangrila-9dab3d@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270104T140000
+DTEND;TZID=Asia/Tokyo:20270104T173000
+SUMMARY:きゃんどるぱーてぃー！vol.40（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 14:00／開演 14:30\n出演：すきゃんどーる\n
+ チケット：https://livepocket.jp/e/sdoll2027010401\nhttps://shimokit
+ a-live.com/events/2027-01-04-shangrila-9dab3d/
+URL:https://shimokita-live.com/events/2027-01-04-shangrila-9dab3d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-shangrila-13657a@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270105T140000
+DTEND;TZID=Asia/Tokyo:20270105T173000
+SUMMARY:やみおちっvol.31（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 14:00／開演 14:30\n出演：diabell\nチケット
+ ：https://livepocket.jp/e/diabell_0105_1\nhttps://shimokita-live.com/ev
+ ents/2027-01-05-shangrila-13657a/
+URL:https://shimokita-live.com/events/2027-01-05-shangrila-13657a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-shangrila-b9db1f@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T180000
+DTEND;TZID=Asia/Tokyo:20270106T213000
+SUMMARY:BABYTANTS presents. Road to LIQUIDROOM「マジックアワーイ
+ ズライブ vo.5」（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：BABYTANTS、ゆるめ
+ るモ！、ELEVYZ、RED-i、NINGENKYOU、GREAT MONKEYS\nチケット：
+ https://livepocket.jp/e/n3lhs\nhttps://shimokita-live.com/events/2027-01
+ -06-shangrila-b9db1f/
+URL:https://shimokita-live.com/events/2027-01-06-shangrila-b9db1f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-shangrila-66e155@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270107T140000
+DTEND;TZID=Asia/Tokyo:20270107T173000
+SUMMARY:†GOTHIC CHURCH†（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 14:00／開演 14:30\n出演：DeXeultio\nチケット
+ ：https://livepocket.jp/e/konchan-omedeto-20270107-1\nhttps://shimokita
+ -live.com/events/2027-01-07-shangrila-66e155/
+URL:https://shimokita-live.com/events/2027-01-07-shangrila-66e155/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-shangrila-e33012@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270108T181500
+DTEND;TZID=Asia/Tokyo:20270108T214500
+SUMMARY:万里一空 -special edition-（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:15／開演 19:00\n出演：NELKE、WOMCADOLE\nチ
+ ケット：https://livepocket.jp/e/e_hll\nhttps://shimokita-live.com/ev
+ ents/2027-01-08-shangrila-e33012/
+URL:https://shimokita-live.com/events/2027-01-08-shangrila-e33012/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-shangrila-e508ef@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T180000
+DTEND;TZID=Asia/Tokyo:20270110T213000
+SUMMARY:SUZUNE活動15周年記念 Birthday One-Man Live「Keep the Promi
+ se」（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:00／開演 19:00\n出演：SUZUNE\nチケット：
+ https://suzunedayo.theshop.jp/items/156643860\nhttps://shimokita-live.co
+ m/events/2027-01-10-shangrila-e508ef/
+URL:https://shimokita-live.com/events/2027-01-10-shangrila-e508ef/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-shangrila-9f26be@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270111T110000
+DTEND;TZID=Asia/Tokyo:20270111T143000
+SUMMARY:ROAD TO ZEPP SHINJUKU 強くてにゅーげーむ主催『強定
+ 』VOL.5 ～ ZEPP SHINJUKU挑戦者特別編 ～（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 11:00／開演 11:30\n出演：強くてにゅーげ
+ ーむ、アップアップガールズ（2）、GANGDEMIC、レッス
+ ントゥミー、大宮I☆DOLL\nチケット：https://ticketdive.com/
+ event/roadtozeppshinjuku111\nhttps://shimokita-live.com/events/2027-01-1
+ 1-shangrila-9f26be/
+URL:https://shimokita-live.com/events/2027-01-11-shangrila-9f26be/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-shangrila-82fba1@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270114T140000
+DTEND;TZID=Asia/Tokyo:20270114T173000
+SUMMARY:ホロパレ!! vol.22（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 14:00／開演 14:30\n出演：ホローホログラ
+ ム\nチケット：https://livepocket.jp/e/holopare270114_1\nhttps://sh
+ imokita-live.com/events/2027-01-14-shangrila-82fba1/
+URL:https://shimokita-live.com/events/2027-01-14-shangrila-82fba1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-shangrila-da3179@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270116T183000
+DTEND;TZID=Asia/Tokyo:20270116T220000
+SUMMARY:myojou Winter Vol.03（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：myojou\nチケット：
+ https://ticketdive.com/event/myojouWinter3\nhttps://shimokita-live.com/e
+ vents/2027-01-16-shangrila-da3179/
+URL:https://shimokita-live.com/events/2027-01-16-shangrila-da3179/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-shangrila-728e74@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270122T181500
+DTEND;TZID=Asia/Tokyo:20270122T214500
+SUMMARY:HITORI-ATELIER 2027 FIRST MEETING（シャングリラ）
+LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
+ ia B1
+DESCRIPTION:開場 18:15／開演 19:00\n出演：ヒトリエ\nチケッ
+ ト：https://www.shan-gri-la.jp/tokyo/2027/01/\nhttps://shimokita-live.
+ com/events/2027-01-22-shangrila-728e74/
+URL:https://shimokita-live.com/events/2027-01-22-shangrila-728e74/
+END:VEVENT
+END:VCALENDAR

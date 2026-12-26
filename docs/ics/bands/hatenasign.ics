@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:hatenasignの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-27-era-b6c0d7@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270127T183000
+DTEND;TZID=Asia/Tokyo:20270127T220000
+SUMMARY:ERA pre. "kaze ni naru"（ERA）
+LOCATION:下北沢ERA 東京都世田谷区北沢2-34-5 プリマヴェ
+ ール下北沢4F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：アサ、水母蛸、ju
+ nior mark、hatenasign、Lostry\nチケット：https://s-era.jp/reserve
+ /?id=56587&date=2027%2F01%2F27%28WED%29\nhttps://shimokita-live.com/even
+ ts/2027-01-27-era-b6c0d7/
+URL:https://shimokita-live.com/events/2027-01-27-era-b6c0d7/
+END:VEVENT
+END:VCALENDAR

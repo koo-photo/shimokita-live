@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Whoopsの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-29-shelter-0672ee@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270129T190000
+DTEND;TZID=Asia/Tokyo:20270129T223000
+SUMMARY:Qoonelu 「思い立ったが吉日、とりあえずお茶でも
+ 飲みなさんなツアー」 TOUR FINAL 『おあとがよろしいよ
+ うで編FINAL!』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:30\n出演：Qoonelu、カドマチ
+ 、The Whoops\nチケット：https://www.loft-prj.co.jp/schedule/shelte
+ r/368596\nhttps://shimokita-live.com/events/2027-01-29-shelter-0672ee/
+URL:https://shimokita-live.com/events/2027-01-29-shelter-0672ee/
+END:VEVENT
+END:VCALENDAR

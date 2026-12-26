@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:花酔いの下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-27-daisy-1e0254@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261227T183000
+DTEND;TZID=Asia/Tokyo:20261227T220000
+SUMMARY:花酔い×下北沢DaisyBar pre. 花酔い季刊 vol.5（DaisyBa
+ r）
+LOCATION:下北沢DaisyBar 東京都世田谷区北沢2-2-3 エルサン
+ ト北沢B1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：花酔い、Rip van cat
+ s\nhttps://shimokita-live.com/events/2026-12-27-daisy-1e0254/
+URL:https://shimokita-live.com/events/2026-12-27-daisy-1e0254/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-flowers-3ca1a0@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270106T170000
+DTEND;TZID=Asia/Tokyo:20270106T203000
+SUMMARY:Cozy vol.4（Flowers Loft）
+LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
+ A FRONT B1
+DESCRIPTION:開場 17:00／開演 17:15\n出演：花酔い、仮屋ナ
+ オト、ずく(band)\nチケット：https://www.loft-prj.co.jp/schedul
+ e/flowersloft/370391\nhttps://shimokita-live.com/events/2027-01-06-flowe
+ rs-3ca1a0/
+URL:https://shimokita-live.com/events/2027-01-06-flowers-3ca1a0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-daisy-dce560@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T180000
+DTEND;TZID=Asia/Tokyo:20270115T213000
+SUMMARY:『phos』 vol.1（DaisyBar）
+LOCATION:下北沢DaisyBar 東京都世田谷区北沢2-2-3 エルサン
+ ト北沢B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：タナトス、CARAMEL 
+ CANDiD、ほわほわ、花酔い、ひかる(the Stan’s)\nチケッ
+ ト：https://livepocket.jp/e/qb8hw\nhttps://shimokita-live.com/events/2
+ 027-01-15-daisy-dce560/
+URL:https://shimokita-live.com/events/2027-01-15-daisy-dce560/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:あいか:クラブの下北沢ライブ（シモキタ ラ
+ イブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-08-chikamichi-ff1217@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:BIG MOUSE GLORY pre. 連続自主企画第一弾「躁鬱爆散GI
+ G!」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：BIG MOUSE GLORY、ガロ、あいか:クラブ、極
+ 東飯店\nチケット：https://chikamichi-otemae.com/chikamichi/4209/
+ \nhttps://shimokita-live.com/events/2027-01-08-chikamichi-ff1217/
+URL:https://shimokita-live.com/events/2027-01-08-chikamichi-ff1217/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-flowers-7373fa@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T180000
+DTEND;TZID=Asia/Tokyo:20270115T213000
+SUMMARY:Sound Splash vol.8（Flowers Loft）
+LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
+ A FRONT B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：あいか:クラブ、
+ セツナフレンド\nチケット：https://www.loft-prj.co.jp/schedul
+ e/flowersloft/371287\nhttps://shimokita-live.com/events/2027-01-15-flowe
+ rs-7373fa/
+URL:https://shimokita-live.com/events/2027-01-15-flowers-7373fa/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-chikamichi-740406@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:変態エンジン&下北沢近道 共催自主企画「ボーイ
+ ・ミーツ・変態」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：変態エンジン、ベイビーフーノー、帰
+ 翠域、あいか:クラブ\nチケット：https://chikamichi-otemae.c
+ om/chikamichi/4205/\nhttps://shimokita-live.com/events/2027-01-21-chikam
+ ichi-740406/
+URL:https://shimokita-live.com/events/2027-01-21-chikamichi-740406/
+END:VEVENT
+END:VCALENDAR

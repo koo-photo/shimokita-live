@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:鬱晩夏の下北沢ライブ（シモキタ ライブナ
+ ビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-13-flowers-88ecac@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270113T180000
+DTEND;TZID=Asia/Tokyo:20270113T213000
+SUMMARY:Cue-ｷｭｰ-vol.13（Flowers Loft）
+LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
+ A FRONT B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：鬱晩夏、ココラ
+ シカ、NEPPA\nチケット：https://www.loft-prj.co.jp/schedule/flowe
+ rsloft/369851\nhttps://shimokita-live.com/events/2027-01-13-flowers-88ec
+ ac/
+URL:https://shimokita-live.com/events/2027-01-13-flowers-88ecac/
+END:VEVENT
+END:VCALENDAR

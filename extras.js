@@ -54,9 +54,62 @@ for (const e of j.events) {
   if (e.soldOut || s >= cut) { e.hot = true; if (!e.soldOut) e.hotBy = e.lineup.filter(b => (freq[b] || 0) >= cut).slice(0, 2); }
 }
 
-// （.ics はClaudeのアプリ内で開けないため生成しない。Googleカレンダーのリンクのみ）
+// ---- 初心者にやさしい公演・終電の目安 ----
+const VID = Object.fromEntries(j.venues.map(v => [v.id, v]));
+const hOf = e => { const t = e.start || e.open; if (!t) return null; const [H, M] = t.split(':').map(Number); return H + (M || 0) / 60 + (e.start ? 0 : 0.5); };
+const LATE = /オール|ALL ?NIGHT|オールナイト|深夜|ミッドナイト/i;
+for (const e of j.events) {
+  const h = hOf(e), n = e.lineup.length, v = VID[e.venue] || {}, why = [];
+  const late = (h != null && h >= 21) || LATE.test(e.title + ' ' + (e.note || ''));
+  // 終演の目安：開演＋1組40分程度（最短1.5時間・最長4時間）。23時までに終わりそうなら「終電までに終わる」
+  if (h != null && !LATE.test(e.title)) { const len = Math.min(4, Math.max(1.5, (n || 5) * 0.67)); e.lastOk = h + len <= 23; }
+  if (e.soldOut || late || h == null) continue;
+  const nOk = n >= 2 && n <= 4, tOk = h >= 12 && h <= 19.75;
+  const seat = /着席|椅子/.test(v.capNote || ''), small = v.cap && v.cap <= 200, cheap = e.adv != null && e.adv <= 3000;
+  if (!nOk || !tOk || !(cheap || small || seat)) continue;
+  why.push(`出演${n}組で長すぎない`);
+  why.push(h < 16 ? '昼から始まる' : `${e.start || e.open}${e.start ? '開演' : '開場'}で帰りやすい`);
+  if (cheap) why.push(e.adv === 0 ? '入場無料' : '前売3,000円以下');
+  if (seat) why.push('座って観られる席あり'); else if (small) why.push(`キャパ約${v.cap}人の小さめの会場`);
+  e.easy = why;
+}
+
+// ---- バンドページ用のURL名（英数字の名前はそのまま、それ以外は短いハッシュ） ----
+const bandSlug = {}, usedSlug = new Set();
+const allBands = [...new Set(j.events.flatMap(e => e.lineup))].sort((a, b) => a.localeCompare(b, 'ja'));
+for (const b of allBands) {
+  const h = crypto.createHash('sha1').update(b).digest('hex').slice(0, 8);
+  let s = /^[\x20-\x7e]+$/.test(b) ? b.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) : '';
+  if (s.length < 2 || usedSlug.has(s)) s = (s ? s + '-' : 'b-') + h;
+  usedSlug.add(s); bandSlug[b] = s;
+}
+j.bandSlug = bandSlug;
+
+// ---- 予習用の動画（research/videos.tsv: バンド名\tYouTubeの動画ID\t出典） ----
+const vids = {};
+if (fs.existsSync(D + '/research/videos.tsv')) for (const l of fs.readFileSync(D + '/research/videos.tsv', 'utf8').split('\n')) { const [n, id] = l.split('\t'); if (n && /^[\w-]{11}$/.test((id || '').trim())) vids[n.trim()] = id.trim(); }
+j.bandVideos = vids;
+
+// ---- 今週のおすすめ3本（ビルド日から7日間） ----
+{
+  const to = new Date(Date.parse(today + 'T00:00:00Z') + 6 * 864e5).toISOString().slice(0, 10);
+  const wk = j.events.filter(e => e.date >= today && e.date <= to && !e.soldOut && e.lineup.length).sort((a, b) => (a.date + (a.start || '')).localeCompare(b.date + (b.start || '')));
+  const dow = d => new Date(d + 'T00:00:00Z').getUTCDay(), weekend = e => dow(e.date) === 0 || dow(e.date) === 6;
+  const picks = [], used = new Set(), usedV = new Set();
+  const take = (list, label, why) => { const e = list.find(x => !used.has(x.slug) && !usedV.has(x.venue)) || list.find(x => !used.has(x.slug)); if (!e) return; used.add(e.slug); usedV.add(e.venue); picks.push({ slug: e.slug, label, why: why(e) }); };
+  const by = f => wk.slice().sort((a, b) => f(b) - f(a));
+  take(by(e => (e.easy ? 10 + e.easy.length : 0) + (weekend(e) ? 2 : 0) + (e.hot ? 1 : 0)).filter(e => e.easy), 'はじめての人に', e => e.easy.slice(0, 3).join('・'));
+  take(by(e => (e.hot ? 10 : 0) + (e.hotBy || []).length * 2 + (weekend(e) ? 1 : 0)).filter(e => e.hot), '人気のバンドが出る', e => (e.hotBy && e.hotBy.length ? e.hotBy.join('・') + 'など、' : '') + '下北沢でよく出演しているバンドが出演');
+  const wkNight = wk.filter(e => !weekend(e) && hOf(e) >= 18 && e.lastOk);
+  const price = e => e.adv != null ? (e.adv === 0 ? '入場無料' : `前売¥${e.adv.toLocaleString('ja-JP')}`) : '';
+  if (wkNight.some(e => !used.has(e.slug))) take(wkNight.slice().sort((a, b) => ((b.added === today) * 3 + (b.adv != null && b.adv <= 2500) * 2 + (b.lineup.length <= 4)) - ((a.added === today) * 3 + (a.adv != null && a.adv <= 2500) * 2 + (a.lineup.length <= 4))), '平日の帰りにふらっと', e => [`${e.start || e.open}${e.start ? '開演' : '開場'}・終電までに終わりそう`, price(e)].filter(Boolean).join('・'));
+  else take(by(e => (e.added === today ? 3 : 0) + (e.hot ? 2 : 0) + (e.easy ? 1 : 0)), '今週の注目', e => [e.lineup.slice(0, 3).join('・') + 'が出演', price(e)].filter(Boolean).join('・'));
+  j.thisWeek = { from: today, to, picks };
+}
+
+// （.ics は static.js が独自ドメイン用に書き出す。Claudeのアプリ内では開けない）
 const nIcs=0;
 // ---- サイト設定の追加分 ----
 j.site.url = j.site.url || 'https://claude.ai/artifact/R3NTRNJMXfq9PKqM8S7qMH';
 fs.writeFileSync(J, JSON.stringify(j, null, 1));
-console.log('extras: venues', Object.keys(VI).length, 'hot', j.events.filter(e => e.hot && e.date >= today).length, '/', scores.length, 'cut', cut, 'new', j.events.filter(e => e.added === today).length, 'ics', nIcs);
+console.log('extras: venues', Object.keys(VI).length, 'hot', j.events.filter(e => e.hot && e.date >= today).length, '/', scores.length, 'cut', cut, 'new', j.events.filter(e => e.added === today).length, 'easy', j.events.filter(e => e.easy && e.date >= today).length, 'lastOk', j.events.filter(e => e.lastOk && e.date >= today).length, 'bands', allBands.length, 'videos', Object.keys(vids).length, 'thisWeek', j.thisWeek.picks.map(p => p.label + ':' + p.slug).join(' / '));

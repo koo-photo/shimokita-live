@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ヤマジカズヒデの下北沢ライブ（シモキタ 
+ ライブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-31-que-ecb4bc@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:穴井仁吉 68th Birthday Live Momo Yama Ana Q Sakana Keita + Ha
+ nada（CLUB Que）
+LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
+ ンビルB2
+DESCRIPTION:出演：百々和宏、ヤマジカズヒデ、穴井仁吉
+ 、クハラカズユキ、細海魚、青木ケイタ、花田裕之\n
+ チケット：https://clubque.net/schedule/16992/\nhttps://shimokita-li
+ ve.com/events/2027-01-31-que-ecb4bc/
+URL:https://shimokita-live.com/events/2027-01-31-que-ecb4bc/
+END:VEVENT
+END:VCALENDAR

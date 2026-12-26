@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theゆうたろうの下北沢ライブ（シモキタ ラ
+ イブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-15-que-8d773b@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270115T183000
+DTEND;TZID=Asia/Tokyo:20270115T220000
+SUMMARY:『井垣宏章』還暦！無限に成長期〜60歳のお誕生
+ 日！&『路地裏のダイヤモンド』リリースパーティー
+ ！（CLUB Que）
+LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
+ ンビルB2
+DESCRIPTION:開場 18:30／開演 19:00\n出演：無限放送47、無限
+ 放送21、羽原裕太郎、マチルダロドリゲス&井垣宏章、
+ 湯川トーベン、Theゆうたろう、工藤和彦\nチケット：h
+ ttps://livepocket.jp/e/que20270115\nhttps://shimokita-live.com/events/20
+ 27-01-15-que-8d773b/
+URL:https://shimokita-live.com/events/2027-01-15-que-8d773b/
+END:VEVENT
+END:VCALENDAR

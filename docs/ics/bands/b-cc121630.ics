@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ライラックヘイジーの下北沢ライブ（シモキ
+ タ ライブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-chikamatsu-8c8d65@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20261226T133000
+DTEND;TZID=Asia/Tokyo:20261226T170000
+SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.1（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:開場 13:30／開演 14:00\n出演：ライラックヘイ
+ ジー、kogare、みじんこらっく、.99、Emanone、Edetale、エ
+ ンプティルーム\nhttps://shimokita-live.com/events/2026-12-26-chik
+ amatsu-8c8d65/
+URL:https://shimokita-live.com/events/2026-12-26-chikamatsu-8c8d65/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-chikamatsu-00cced@shimokita-live-navi
+DTSTAMP:20261226T060657Z
+DTSTART;TZID=Asia/Tokyo:20270110T183000
+DTEND;TZID=Asia/Tokyo:20270110T220000
+SUMMARY:サヨナカ 2nd EP「afterglow」リリースツアー『消え
+ ないものを抱えて』東京編（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：サヨナカ、ヤサ
+ シクアレ、ライラックヘイジー、ミッドナイトシープ
+ \nチケット：https://chikamatsu-nite.com/schedule/2027/01/10-id3710.
+ php\nhttps://shimokita-live.com/events/2027-01-10-chikamatsu-00cced/
+URL:https://shimokita-live.com/events/2027-01-10-chikamatsu-00cced/
+END:VEVENT
+END:VCALENDAR
