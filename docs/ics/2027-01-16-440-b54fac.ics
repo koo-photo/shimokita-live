@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-16-440-b54fac@shimokita-live-navi
+DTSTAMP:20261226T050852Z
+DTSTART;TZID=Asia/Tokyo:20270116T120000
+DTEND;TZID=Asia/Tokyo:20270116T153000
+SUMMARY:ミューズとブランチ Vol.188 新春 2man LIVE!! マギー
+ ☆フランソワ × 中尾諭介（440）
+LOCATION:下北沢440 東京都世田谷区代沢5-29-15 SYビル1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：マギー☆フラン
+ ソワ、中尾諭介\nチケット：http://midaregamigeinousha.web.fc2
+ .com/museandbrunch/home.html\nhttps://shimokita-live.com/events/2027-01-
+ 16-440-b54fac/
+URL:https://shimokita-live.com/events/2027-01-16-440-b54fac/
+END:VEVENT
+END:VCALENDAR

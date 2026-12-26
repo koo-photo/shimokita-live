@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-26-chikamatsu-89ddc3@shimokita-live-navi
+DTSTAMP:20261226T050852Z
+DTSTART;TZID=Asia/Tokyo:20270126T171500
+DTEND;TZID=Asia/Tokyo:20270126T204500
+SUMMARY:『CHIKAMATSU SAMPLER 2027』収録アーティスト選考ライ
+ ブ（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:開場 17:15／開演 17:45\n出演：弱社男性、WONDER W
+ ALL、ラストラリー、REVEMERE、ナナケタ、BOSTERI\nチケッ
+ ト：https://chikamatsu-nite.com/schedule/2027/01/26-id3703.php\nhttps:
+ //shimokita-live.com/events/2027-01-26-chikamatsu-89ddc3/
+URL:https://shimokita-live.com/events/2027-01-26-chikamatsu-89ddc3/
+END:VEVENT
+END:VCALENDAR

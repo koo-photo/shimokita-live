@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-15-chikamatsu-e5ec02@shimokita-live-navi
+DTSTAMP:20261226T050852Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:星間軌道 自主企画（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:出演：星間軌道\nチケット：https://chikamatsu-nite
+ .com/schedule/2027/01/15-id3623.php\nhttps://shimokita-live.com/events/2
+ 027-01-15-chikamatsu-e5ec02/
+URL:https://shimokita-live.com/events/2027-01-15-chikamatsu-e5ec02/
+END:VEVENT
+END:VCALENDAR

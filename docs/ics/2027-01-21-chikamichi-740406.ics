@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-21-chikamichi-740406@shimokita-live-navi
+DTSTAMP:20261226T050852Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:変態エンジン&下北沢近道 共催自主企画「ボーイ
+ ・ミーツ・変態」（近道）
+LOCATION:下北沢近道 東京都世田谷区北沢3-31-15（地下）
+DESCRIPTION:出演：変態エンジン、ベイビーフーノー、帰
+ 翠域、あいか:クラブ\nチケット：https://chikamichi-otemae.c
+ om/chikamichi/4205/\nhttps://shimokita-live.com/events/2027-01-21-chikam
+ ichi-740406/
+URL:https://shimokita-live.com/events/2027-01-21-chikamichi-740406/
+END:VEVENT
+END:VCALENDAR

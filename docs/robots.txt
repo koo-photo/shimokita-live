@@ -1,0 +1,5 @@
+# 検索エンジン・AI検索のクローラーを含め、すべて許可しています
+User-agent: *
+Allow: /
+
+Sitemap: https://shimokita-live.com/sitemap.xml

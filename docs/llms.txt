@@ -1,0 +1,39 @@
+# シモキタ ライブナビ
+
+> 東京・下北沢のライブハウス20会場のインディーズライブ情報サイト。各会場の公式スケジュールを毎週確認して、公演日・時間・料金・出演者・チケットページをまとめている。運営：カメラマンこうへい（https://koo-photo.jimdosite.com）。最終更新：2026-12-26。
+
+## 主なページ
+
+- [ライブスケジュール（これからの全公演）](https://shimokita-live.com/schedule/)
+- [2026年12月のライブ](https://shimokita-live.com/schedule/2026-12/)
+- [2027年1月のライブ](https://shimokita-live.com/schedule/2027-01/)
+- [下北沢のライブハウス一覧](https://shimokita-live.com/venues/)：住所・駅からの徒歩分・キャパ・ロッカー
+- [はじめてのライブハウスガイド](https://shimokita-live.com/guide/)：ドリンク代、取り置きの頼み方、よくある質問
+- [運営者情報](https://shimokita-live.com/about/)
+
+## ライブハウス
+
+- [下北沢SHELTER](https://shimokita-live.com/venues/shelter/)：東京都世田谷区北沢2-6-10 仙田ビルB1、キャパ約250人
+- [下北沢CLUB Que](https://shimokita-live.com/venues/que/)：東京都世田谷区北沢2-5-2 ビッグベンビルB2、キャパ約280人
+- [下北沢BASEMENTBAR](https://shimokita-live.com/venues/basement/)：東京都世田谷区代沢5-18-1 カラバッシュビルB1、キャパ約250人
+- [下北沢THREE](https://shimokita-live.com/venues/three/)：東京都世田谷区代沢5-18-1 カラバッシュビルB1、キャパ約170人
+- [下北沢440](https://shimokita-live.com/venues/440/)：東京都世田谷区代沢5-29-15 SYビル1F、キャパ約80人
+- [下北沢DaisyBar](https://shimokita-live.com/venues/daisy/)：東京都世田谷区北沢2-2-3 エルサント北沢B1、キャパ約140人
+- [下北沢ERA](https://shimokita-live.com/venues/era/)：東京都世田谷区北沢2-34-5 プリマヴェール下北沢4F、キャパ約200人
+- [下北沢MOSAiC](https://shimokita-live.com/venues/mosaic/)：東京都世田谷区北沢2-2-14 モアイ茶沢1F・B1、キャパ約170人
+- [下北沢WAVER](https://shimokita-live.com/venues/waver/)：東京都世田谷区北沢2-14-13 B1F、キャパ約130人
+- [下北沢ReG](https://shimokita-live.com/venues/reg/)：東京都世田谷区代沢5-30-10 アール下北沢B1F、キャパ約230人
+- [下北沢Flowers Loft](https://shimokita-live.com/venues/flowers/)：東京都世田谷区北沢2-24-5 SHIMOKITA FRONT B1、キャパ約250人
+- [下北沢シャングリラ](https://shimokita-live.com/venues/shangrila/)：東京都世田谷区北沢2-4-5 mosia B1、キャパ約600人
+- [下北沢CLUB251](https://shimokita-live.com/venues/251/)：東京都世田谷区代沢5-29-15 SYビルB1、キャパ約300人
+- [下北沢LIVEHOLIC](https://shimokita-live.com/venues/holic/)：東京都世田谷区北沢2-6-5 ルイビル5F、キャパ約180人
+- [下北沢ろくでもない夜](https://shimokita-live.com/venues/rokudemonai/)：東京都世田谷区北沢2-6-5 ルイビル3F、キャパ約120人
+- [下北沢近道](https://shimokita-live.com/venues/chikamichi/)：東京都世田谷区北沢3-31-15（地下）、キャパ約200人
+- [下北沢おてまえ](https://shimokita-live.com/venues/otemae/)：東京都世田谷区北沢3-31-15（1F）、キャパ約30人
+- [下北沢近松](https://shimokita-live.com/venues/chikamatsu/)：東京都世田谷区北沢2-14-16 北沢プラザB1F、キャパ約150人
+- [下北沢mona records](https://shimokita-live.com/venues/mona/)：東京都世田谷区北沢2-13-5 伊奈ビル2F・3F、キャパ約100人
+- [下北沢LIVE HAUS](https://shimokita-live.com/venues/livehaus/)：東京都世田谷区北沢2-14-2 JOW3ビルB1F、キャパ約90人
+
+## データ
+
+- [公演データ（JSON）](https://shimokita-live.com/events.json)

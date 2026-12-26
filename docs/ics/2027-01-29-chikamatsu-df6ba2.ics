@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-29-chikamatsu-df6ba2@shimokita-live-navi
+DTSTAMP:20261226T050852Z
+DTSTART;TZID=Asia/Tokyo:20270129T183000
+DTEND;TZID=Asia/Tokyo:20270129T220000
+SUMMARY:ザ・あどばん Pre.『Beyond Home』〜京都・東京・大
+ 阪ツアーライブ〜（近松）
+LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
+ ザB1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ザ・あどばん\nチ
+ ケット：https://eplus.jp/theaddban/\nhttps://shimokita-live.com/even
+ ts/2027-01-29-chikamatsu-df6ba2/
+URL:https://shimokita-live.com/events/2027-01-29-chikamatsu-df6ba2/
+END:VEVENT
+END:VCALENDAR
