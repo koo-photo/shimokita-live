@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shimokita-live.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="シモキタ ライブナビ"><meta property="og:title" content="シモキタ ライブナビ｜下北沢のインディーズライブ・ライブハウスのスケジュール"><meta property="og:description" content="下北沢のライブハウス20会場のライブスケジュールを毎週更新。日程・予算・ジャンルからおすすめのライブを診断し、出演バンドの音源やチケットページにすぐ行けます。はじめてのライブハウスガイドつき。"><meta property="og:url" content="https://shimokita-live.com/"><meta property="og:image" content="https://shimokita-live.com/og.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"シモキタ ライブナビ","url":"https://shimokita-live.com/","inLanguage":"ja","description":"下北沢のライブハウス20会場のライブスケジュールを毎週更新。日程・予算・ジャンルからおすすめのライブを診断し、出演バンドの音源やチケットページにすぐ行けます。はじめてのライブハウスガイドつき。","publisher":{"@type":"Person","name":"カメラマンこうへい","url":"https://koo-photo.jimdosite.com","sameAs":["https://x.com/_koo_photo_","https://www.instagram.com/_koo_photo_/"]}}</script>
+<style>body>section:not(#pick):not(#top):not(#week):not(#next){display:none!important}#finder{display:none!important}#top .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:14em}</style>
 <meta name="claude:search" content="下北沢のライブハウス19会場のライブスケジュールをまとめたサイト。質問に答えると日程・予算・時間帯・会場に合う公演とバンドを提案し、出演者の音源・YouTube検索とチケットページへのリンクを表示する。行きたい公演、お気に入りアーティスト、お気に入りライブハウスを保存できる。ライブフライヤー風の赤と黒のデザイン。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sawarabi+Gothic&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
@@ -33,6 +34,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 </head>
 <body>
+<script>(function(){var d=document.documentElement.dataset.page;if(d&&d!=="home")return;var m={finder:"/shindan/",top:"/",schedule:"/schedule/",bands:"/bands/",venues:"/venues/",my:"/my/",listing:"/listing/",guide:"/guide/",tori:"/guide/#tori",creator:"/about/"},h=location.hash.slice(1);if(d==="home"&&m[h]&&m[h]!=="/")location.replace(m[h]+(h==="tori"?"":location.search))})();</script>
 
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--line)}
@@ -45,11 +47,12 @@ nav a:hover{color:var(--redk)}
 #myCount{background:var(--red);color:#fff;border-radius:999px;padding:0 8px;font-size:13px;margin-left:4px}
 </style>
 <header><div class="wrap">
-  <a class="logo" href="#top">シモキタ<b>ライブナビ</b></a>
+  <a class="logo" href="/">シモキタ<b>ライブナビ</b></a>
   <nav aria-label="メイン">
-    <a href="#finder">診断</a><a href="#guide">はじめての方へ</a><a href="#schedule">スケジュール</a><a href="#bands">バンド</a><a href="#venues">会場・地図</a><a href="#my">マイリスト<span id="myCount">0</span></a><a href="#listing">掲載依頼</a>
+    <a href="/schedule/" data-nav="schedule">スケジュール</a><a href="/shindan/" data-nav="shindan">診断</a><a href="/bands/" data-nav="bands">バンド</a><a href="/venues/" data-nav="venues">ライブハウス</a><a href="/guide/" data-nav="guide">はじめての方へ</a><a href="/my/" data-nav="my">マイリスト<span id="myCount">0</span></a>
   </nav>
 </div></header>
+
 
 <style>
 #pick{background:var(--ink);color:var(--bg);padding-block:clamp(24px,4vw,40px);border-bottom:2px solid var(--line)}
@@ -134,7 +137,7 @@ nav a:hover{color:var(--redk)}
   <div class="hero">
     <h1>インディーズのライブ、<br>行ってみたい人へ。</h1>
     <p>どのバンドを観ればいい？チケットってどう取るの？──下北沢のライブハウスのスケジュールをひとつにまとめて、質問に答えるだけであなたに合うライブを提案します。</p>
-    <div class="hcta"><a class="btn" href="#finder" style="background:#fff;color:#2b2a33;border-color:#fff">質問に答えて探す</a><a class="btn o" href="#guide" style="color:#fff;border-color:#fff">はじめてのライブハウスガイド</a></div>
+    <div class="hcta"><a class="btn" href="/shindan/" style="background:#fff;color:#2b2a33;border-color:#fff">質問に答えて探す</a><a class="btn o" href="/guide/" style="color:#fff;border-color:#fff">はじめてのライブハウスガイド</a></div>
     <div class="stats" id="stats"></div>
     <div class="src" id="src">スケジュールを読み込んでいます…</div>
   </div>
@@ -155,6 +158,32 @@ nav a:hover{color:var(--redk)}
 <section id="week" hidden><div class="wrap">
   <div class="sh"><h2>今週のおすすめ3本</h2><span class="note" id="weekNote"></span></div>
   <div class="wkg" id="weekGrid"></div>
+</div></section>
+
+<style>
+#next{padding-block:clamp(32px,5vw,56px);border-bottom:2px solid var(--line)}
+#next .sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#next h2{font-size:clamp(24px,3.6vw,34px)}
+.nxl{display:grid;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.nxl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card)}
+.nxl .tm{font-family:"Sawarabi Gothic";font-weight:700;font-size:15px;min-width:4.2em}
+.nxl b{display:block;font-weight:700;line-height:1.35}
+.nxl span.v{font-size:13px;color:var(--sub)}
+.entry{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.entry a{display:block;padding:18px;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none}
+.entry b{display:block;font-family:"Sawarabi Gothic";font-weight:700;font-size:19px;margin-bottom:4px}
+.entry span{font-size:14px;color:var(--sub)}
+.entry a:first-child{background:var(--red);border-color:var(--red);color:#fff}.entry a:first-child span{color:#fff}
+</style>
+<section id="next"><div class="wrap">
+  <div class="sh"><h2 id="nextTitle">今日のライブ</h2><a class="btn o sm" href="/schedule/">スケジュールをすべて見る</a></div>
+  <ul class="nxl" id="nextList"></ul>
+  <div class="entry">
+    <a href="/shindan/"><b>おすすめ診断</b><span>8つの質問で、あなたに合うライブを提案</span></a>
+    <a href="/schedule/"><b>スケジュール</b><span>今夜・今週末・予算・ジャンルで探す</span></a>
+    <a href="/guide/"><b>はじめての方へ</b><span>チケットの取り方・取り置き・よくある質問</span></a>
+    <a href="/venues/"><b>ライブハウス</b><span>地図・キャパ・ロッカー・駅からの道順</span></a>
+  </div>
 </div></section>
 
 
@@ -485,7 +514,35 @@ footer .wrap{display:grid;gap:6px}
   </div>
   <div id="support"></div>
 </div></section>
-<footer><div class="wrap"><span>シモキタ ライブナビ — 製作：<a href="#creator">カメラマンこうへい（@_koo_photo_）</a></span><span id="footSrc"></span><span>中止・変更・売り切れの最新情報は必ず会場の公式サイトでご確認ください。ホールレンタル・学生サークル公演・詳細未定の公演は掲載していません。</span></div></footer>
+<nav class="seo-links" aria-label="ページ一覧" style="max-width:1100px;margin:0 auto;padding:0 20px 40px;font-size:14px"><p style="margin:0 0 6px;font-weight:700">ページ一覧</p><p style="margin:0;display:flex;flex-wrap:wrap;gap:6px 14px"><a href="/schedule/">ライブスケジュール</a><a href="/schedule/2026-12/">12月のライブ</a><a href="/schedule/2027-01/">1月のライブ</a><a href="/this-week/">今週のおすすめライブ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">ライブハウス一覧</a><a href="/venues/shelter/">下北沢SHELTER</a><a href="/venues/que/">下北沢CLUB Que</a><a href="/venues/basement/">下北沢BASEMENTBAR</a><a href="/venues/three/">下北沢THREE</a><a href="/venues/440/">下北沢440</a><a href="/venues/daisy/">下北沢DaisyBar</a><a href="/venues/era/">下北沢ERA</a><a href="/venues/mosaic/">下北沢MOSAiC</a><a href="/venues/waver/">下北沢WAVER</a><a href="/venues/reg/">下北沢ReG</a><a href="/venues/flowers/">下北沢Flowers Loft</a><a href="/venues/shangrila/">下北沢シャングリラ</a><a href="/venues/251/">下北沢CLUB251</a><a href="/venues/holic/">下北沢LIVEHOLIC</a><a href="/venues/rokudemonai/">下北沢ろくでもない夜</a><a href="/venues/chikamichi/">下北沢近道</a><a href="/venues/otemae/">下北沢おてまえ</a><a href="/venues/chikamatsu/">下北沢近松</a><a href="/venues/mona/">下北沢mona records</a><a href="/venues/livehaus/">下北沢LIVE HAUS</a><a href="/guide/">はじめてのライブハウス</a><a href="/about/">運営者情報</a></p></nav>
+<footer><div class="wrap"><span>シモキタ ライブナビ — 製作：<a href="/about/">カメラマンこうへい（@_koo_photo_）</a></span><span class="flinks"><a href="/this-week/">今週のおすすめ</a><a href="/listing/">掲載・ピックアップのご相談</a><a href="/about/">製作者について</a></span><span id="footSrc"></span><span>中止・変更・売り切れの最新情報は必ず会場の公式サイトでご確認ください。ホールレンタル・学生サークル公演・詳細未定の公演は掲載していません。</span></div></footer>
+
+<nav class="tabbar" aria-label="よく使うページ"><a href="/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</a><a href="/schedule/" data-nav="schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>スケジュール</a><a href="/shindan/" data-nav="shindan"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>診断</a><a href="/my/" data-nav="my"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>マイリスト<span class="tbc" id="tbCount"></span></a></nav>
+<style>
+.tabbar{display:none}
+@media(max-width:760px){
+.tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:2px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+.tabbar a{position:relative;display:grid;justify-items:center;gap:2px;padding:6px 0;min-height:52px;font-size:11px;font-weight:700;color:var(--sub);text-decoration:none}
+.tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabbar a[aria-current=page]{color:var(--redk)}
+.tabbar .tbc:not(:empty){position:absolute;top:2px;left:calc(50% + 6px);background:var(--red);color:#fff;border-radius:999px;font-size:10px;padding:0 5px;line-height:16px}
+body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+header nav a[aria-current=page]{color:var(--redk)}
+footer .flinks{display:flex;flex-wrap:wrap;gap:4px 14px}
+.phead{padding-block:clamp(24px,4vw,40px) clamp(8px,2vw,16px)}
+.phead .crumb{font-size:13px;color:var(--sub);margin:0 0 8px}.phead .crumb a{color:var(--sub);padding:0;font-weight:400;font-size:13px}
+.phead h1{font-size:clamp(26px,4.4vw,40px);line-height:1.25}
+.phead p.lead{margin:10px 0 0;color:var(--sub);max-width:46em}
+.xtra{padding-block:clamp(24px,4vw,48px)}
+.xtra h2{font-size:clamp(20px,3vw,26px);margin:0 0 12px}
+.xtra .blinks{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 18px;padding:0;list-style:none}
+.xtra .blinks a{display:inline-block;padding:6px 12px;border:2px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;background:var(--card)}
+.xtra .blinks small{color:var(--sub);font-weight:400;margin-left:4px}
+.xtra .kana{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.xtra .kana a{padding:4px 10px;border:2px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+.xtra h3{font-size:18px;margin:18px 0 8px}
+.xtra dl.facts{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0 0 16px}.xtra dl.facts dt{font-weight:700}.xtra dl.facts dd{margin:0}
+</style>
 
 <style>
 dialog{border:2px solid var(--line);border-radius:18px;padding:0;max-width:720px;width:calc(100% - 24px);background:var(--card);color:var(--ink);max-height:calc(100vh - 32px)}
@@ -515,6 +572,15 @@ dialog::backdrop{background:rgba(20,16,12,.6)}
 <dialog id="dlg"></dialog>
 
 <script>
+const PG=document.documentElement.dataset.page||"home";
+const FKEYS=["fDate","fVenue","fBudget","fFmt","fText","fTime"],CKEYS=["fFav","fNew","fHot","fEasy"];
+function goSchedule(){const o={};FKEYS.forEach(k=>{const el=document.getElementById(k);if(el)o[k]=el.value});CKEYS.forEach(k=>{const el=document.getElementById(k);if(el)o[k]=el.checked});try{sessionStorage.setItem("shimo-go",JSON.stringify(o))}catch(_){}location.href="/schedule/"}
+function restoreCross(){
+  if(PG==="schedule"){let o=null;try{o=JSON.parse(sessionStorage.getItem("shimo-go")||"null");sessionStorage.removeItem("shimo-go")}catch(_){}
+    if(o){FKEYS.forEach(k=>{const el=document.getElementById(k);if(el&&o[k]!=null&&[...(el.options||[{value:o[k]}])].some(x=>x.value===o[k]))el.value=o[k]});CKEYS.forEach(k=>{const el=document.getElementById(k);if(el&&o[k]!=null)el.checked=o[k]});shown=20;renderEvents()}}
+  if(PG==="shindan"){let i=null;try{i=sessionStorage.getItem("shimo-rehist");sessionStorage.removeItem("shimo-rehist")}catch(_){}const x=i!=null&&hist[+i];if(x){st={step:Q().length-1,a:{...x.a},done:true};saveHist();renderFinder()}}
+  document.querySelectorAll('[data-nav="'+PG+'"]').forEach(a=>a.setAttribute("aria-current","page"));
+}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -649,7 +715,7 @@ $("finder").addEventListener("click",e=>{
   if(e.target.closest("#moreRec")){st.more=(st.more||10)+10;renderFinder();return}
   if(e.target.closest("#applyF")){const a=st.a;
     $("fDate").value=a.date==="any"||a.date==="two"?"all":a.date;$("fVenue").value=a.venue==="any"||a.venue==="fav"?"all":a.venue;$("fFav").checked=a.venue==="fav";
-    $("fBudget").value="99999";$("fFmt").value="all";$("fTime").value={wkn:"wkn",hday:"hday",hnight:"hnight"}[a.time]||"all";$("fEasy").checked=false;$("fText").value=a.band||"";shown=20;renderEvents();$("schedule").scrollIntoView()}
+    $("fBudget").value="99999";$("fFmt").value="all";$("fTime").value={wkn:"wkn",hday:"hday",hnight:"hnight"}[a.time]||"all";$("fEasy").checked=false;$("fText").value=a.band||"";if(PG!=="schedule"){goSchedule();return}shown=20;renderEvents();$("schedule").scrollIntoView()}
 });
 $("finder").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="qBand"){e.preventDefault();st.a.band=e.target.value.trim();next()}});
 
@@ -708,7 +774,7 @@ function renderVenues(){
 let tab="want";
 function renderMy(){
   want=want.filter(id=>evById[id]);
-  $("myCount").textContent=want.length+favB.length+favV.length;
+  $("myCount").textContent=want.length+favB.length+favV.length;const tb=$("tbCount");if(tb)tb.textContent=want.length||"";
   $("cWant").textContent=want.length;$("cBands").textContent=favB.length;$("cVenues").textContent=favV.length;$("cHist").textContent=hist.length;
   document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab));
   let h="";
@@ -749,6 +815,13 @@ function subLinks(path,label){if(!SITE.static)return "";const w="webcal://"+loca
 function ytEmbed(ids,title){if(!ids.length)return "";return `<div class="ytw"><iframe src="https://www.youtube-nocookie.com/embed/${ids[0]}${ids.length>1?"?playlist="+ids.slice(1).join(","):""}" title="${esc(title)}（YouTube）" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`}
 function prepList(bands){if(!bands.length)return "";const ids=bands.map(b=>VIDS[b]).filter(Boolean);
   return `${ytEmbed(ids,"出演者の予習")}${ids.length>1?`<p class="note" style="margin:0">${ids.length}組の動画を続けて再生します</p>`:""}<ul class="prep">${bands.map(b=>`<li><b><button class="lk" data-band="${esc(b)}">${esc(b)}</button></b><a href="${esc(ytS(b))}" target="_blank" rel="noopener">YouTube ↗</a><a href="https://open.spotify.com/search/${enc(b)}" target="_blank" rel="noopener">Spotify ↗</a></li>`).join("")}</ul>`}
+// ---- トップ：今日（なければ次の日）のライブ ----
+function renderNext(){const ul=$("nextList");if(!ul)return;
+  let day=EV.filter(e=>e.date.getTime()===today.getTime()&&!e.so&&(startH(e)==null||startH(e)>=nowH()-1)),title="今日これからのライブ";
+  if(!day.length){const nx=EV.find(e=>e.date>today);if(nx){day=EV.filter(e=>e.date.getTime()===nx.date.getTime());const tm=new Date(today);tm.setDate(tm.getDate()+1);title=nx.date.getTime()===tm.getTime()?"明日のライブ":`${nx.date.getMonth()+1}/${nx.date.getDate()}のライブ`}}
+  day=day.slice().sort((a,b)=>(startH(a)??99)-(startH(b)??99));
+  $("nextTitle").textContent=title+(day.length?`（${day.length}公演）`:"");
+  ul.innerHTML=day.length?day.slice(0,6).map(e=>`<li><span class="tm">${esc(e.s||e.o||"—")}</span><div><b>${e.easy?'<span class="bdg ez">はじめてOK</span>':""}${esc(e.t)}</b><span class="v">${esc(venueById[e.v].name)}・${priceTxt(e)}</span></div><button class="btn o sm" data-tix="${esc(e.id)}">詳しく</button></li>`).join("")+(day.length>6?`<li style="grid-template-columns:1fr"><a href="/schedule/">ほか${day.length-6}公演をスケジュールで見る</a></li>`:""):"<li>掲載中の公演がありません。</li>"}
 // ---- 今週のおすすめ ----
 function renderWeek(){
   const bySlug=Object.fromEntries(EV.map(e=>[e.slug,e]));
@@ -764,7 +837,7 @@ function openShared(){let w="";try{w=new URLSearchParams(location.search).get("w
   const fut=L.filter(e=>e.date>=today);
   dlg.dataset.cur="";dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>友だちの行きたいリスト</h2>${L.length?`<p class="note" style="margin:0">送ってもらった公演です（${L.length}件${L.length>fut.length?"・終了した公演を含む":""}）。</p>${L.map(e=>`<div class="dshow"><div><b>${ds(e)}</b> ${esc(venueById[e.v].name)}<br><span class="note">${esc(e.t)}・${priceTxt(e)}${e.date<today?"（終了）":""}</span></div>${e.date>=today?`<button class="btn o sm" data-tix="${esc(e.id)}">見る</button>`:""}</div>`).join("")}${fut.length?`<div class="row"><button class="btn r" id="addShared">${fut.length}件を自分の行きたいリストに追加</button></div>`:""}`:'<p>公演が見つかりませんでした。掲載が終わった可能性があります。</p>'}</div>`;
   dlg.dataset.shared=fut.map(e=>e.id).join("\n");if(!dlg.open)dlg.showModal()}
-document.addEventListener("click",ev=>{if(ev.target.closest("#addShared")){const ids=(dlg.dataset.shared||"").split("\n").filter(Boolean);ids.forEach(id=>{if(!want.includes(id))want.push(id)});save("shimo-want2",want);refresh();dlg.close();try{history.replaceState(null,"",location.pathname+"#my")}catch(_){}$("my").scrollIntoView();tab="want";renderMy()}
+document.addEventListener("click",ev=>{if(ev.target.closest("#addShared")){const ids=(dlg.dataset.shared||"").split("\n").filter(Boolean);ids.forEach(id=>{if(!want.includes(id))want.push(id)});save("shimo-want2",want);refresh();dlg.close();if(PG!=="my"){location.href="/my/";return}try{history.replaceState(null,"",location.pathname)}catch(_){}tab="want";renderMy()}
   const pr=ev.target.closest("[data-prep]");if(pr){const e=evById[pr.dataset.prep];if(!e)return;dlg.dataset.cur="";dlg.innerHTML=`<button class="x" data-close aria-label="閉じる">×</button><div class="tk"><h2>出演者を予習する</h2><p class="note" style="margin:0">${ds(e)} ${esc(venueById[e.v].name)}・${esc(e.t)}</p>${prepList(e.bands)}<p class="note" style="margin:0">公式リンクが未登録のバンドは、検索結果が開きます。同じ名前の別アーティストに注意してください。</p><div class="row"><button class="btn r" data-tix="${esc(e.id)}">チケット・詳細</button></div></div>`;if(!dlg.open)dlg.showModal()}});
 let STN=null;
 // ---- 新着・人気 ----
@@ -852,13 +925,13 @@ document.addEventListener("click",e=>{
   const w=e.target.closest("[data-want]");if(w){want=toggle(want,w.dataset.want);save("shimo-want2",want);refresh();if(dlg.open&&w.closest("dialog"))openTix(w.dataset.want);return}
   const fb=e.target.closest("[data-favb]");if(fb){const n=fb.dataset.favb;favB=toggle(favB,n);save("shimo-fav-bands",favB);refresh();if(dlg.open&&fb.closest("dialog"))openBand(n);return}
   const fv=e.target.closest("[data-favv]");if(fv){favV=toggle(favV,fv.dataset.favv);save("shimo-fav-venues",favV);refresh();if(dlg.open&&fv.closest("dialog")&&dlg.dataset.cur)openTix(dlg.dataset.cur.slice(2));return}
-  const rh=e.target.closest("[data-rehist]");if(rh){const x=hist[+rh.dataset.rehist];if(x){st={step:Q().length-1,a:{...x.a},done:true};saveHist();renderFinder();$("top").scrollIntoView()}return}
+  const rh=e.target.closest("[data-rehist]");if(rh){const x=hist[+rh.dataset.rehist];if(x){if(PG!=="shindan"){try{sessionStorage.setItem("shimo-rehist",rh.dataset.rehist)}catch(_){}location.href="/shindan/";return}st={step:Q().length-1,a:{...x.a},done:true};saveHist();renderFinder();$("top").scrollIntoView()}return}
   const dh=e.target.closest("[data-delhist]");if(dh){hist=dh.dataset.delhist==="all"?[]:hist.filter((_,i)=>i!==+dh.dataset.delhist);save("shimo-history",hist);renderMy();return}
   const cp=e.target.closest("[data-copy]");if(cp){copyText(cp.dataset.copy,cp);return}
   const pn=e.target.closest("[data-pin]");if(pn){focusVenue(pn.dataset.pin);return}
   const b=e.target.closest("[data-band]");if(b){dlg.dataset.cur="";openBand(b.dataset.band);return}
   const t=e.target.closest("[data-tix]");if(t){openTix(t.dataset.tix);return}
-  const v=e.target.closest("[data-venue]");if(v){if(dlg.open)dlg.close();resetFilters();$("fVenue").value=v.dataset.venue;shown=20;renderEvents();$("schedule").scrollIntoView()}
+  const v=e.target.closest("[data-venue]");if(v){if(dlg.open)dlg.close();resetFilters();$("fVenue").value=v.dataset.venue;if(PG!=="schedule"){goSchedule();return}shown=20;renderEvents();$("schedule").scrollIntoView()}
 });
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
 document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.closest("g[data-pin]");if(pn&&(e.key==="Enter"||e.key===" ")){e.preventDefault();focusVenue(pn.dataset.pin)}});
@@ -922,10 +995,10 @@ const FS=["fDate","fVenue","fBudget","fFmt","fText","fTime"];
 const h=window.claude?.hot;
 h?.snapshot(()=>({st,tab,f:FS.map(i=>$(i).value),fav:$("fFav").checked}));
 function start(d){
-  fetch("events.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+  fetch(document.documentElement.dataset.page?"/events.json":"events.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
     setup(data);
     if(d?.st)st=d.st;if(d?.tab)tab=d.tab;if(d?.f)FS.forEach((i,n)=>{if(d.f[n]!=null)$(i).value=d.f[n]});if(d?.fav)$("fFav").checked=true;
-    renderFinder();renderEvents();renderBands();renderVenues();renderMy();renderCreator();renderPickup();renderWeek();renderListing();openShared();
+    renderFinder();renderEvents();renderBands();renderVenues();renderMy();renderCreator();renderPickup();renderWeek();renderListing();renderNext();restoreCross();openShared();
     // データを表示し終えてから、URLの#の位置（例：#listing）へ移動し直す（読み込み中にページが伸びてずれるため）
     const goHash=()=>{const id=decodeURIComponent(location.hash.slice(1));const t=id&&document.getElementById(id);if(t)t.scrollIntoView({behavior:"instant",block:"start"})};
     if(location.hash&&!d?.st){requestAnimationFrame(goHash);setTimeout(goHash,400);(document.fonts?.ready||Promise.resolve()).then(()=>setTimeout(goHash,50))}
@@ -934,6 +1007,5 @@ function start(d){
 h?.ready?h.ready(start):start(h?.data??{});
 }
 </script>
-<nav class="seo-links" aria-label="ページ一覧" style="max-width:1100px;margin:0 auto;padding:0 20px 40px;font-size:14px"><p style="margin:0 0 6px;font-weight:700">ページ一覧</p><p style="margin:0;display:flex;flex-wrap:wrap;gap:6px 14px"><a href="/schedule/">ライブスケジュール</a><a href="/schedule/2026-12/">12月のライブ</a><a href="/schedule/2027-01/">1月のライブ</a><a href="/this-week/">今週のおすすめライブ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">ライブハウス一覧</a><a href="/venues/shelter/">下北沢SHELTER</a><a href="/venues/que/">下北沢CLUB Que</a><a href="/venues/basement/">下北沢BASEMENTBAR</a><a href="/venues/three/">下北沢THREE</a><a href="/venues/440/">下北沢440</a><a href="/venues/daisy/">下北沢DaisyBar</a><a href="/venues/era/">下北沢ERA</a><a href="/venues/mosaic/">下北沢MOSAiC</a><a href="/venues/waver/">下北沢WAVER</a><a href="/venues/reg/">下北沢ReG</a><a href="/venues/flowers/">下北沢Flowers Loft</a><a href="/venues/shangrila/">下北沢シャングリラ</a><a href="/venues/251/">下北沢CLUB251</a><a href="/venues/holic/">下北沢LIVEHOLIC</a><a href="/venues/rokudemonai/">下北沢ろくでもない夜</a><a href="/venues/chikamichi/">下北沢近道</a><a href="/venues/otemae/">下北沢おてまえ</a><a href="/venues/chikamatsu/">下北沢近松</a><a href="/venues/mona/">下北沢mona records</a><a href="/venues/livehaus/">下北沢LIVE HAUS</a><a href="/guide/">はじめてのライブハウス</a><a href="/about/">運営者情報</a></p></nav>
 </body>
 </html>

@@ -113,6 +113,21 @@ nav a:hover{color:var(--redk)}
 .wkc .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 
 
+#next{padding-block:clamp(32px,5vw,56px);border-bottom:2px solid var(--line)}
+#next .sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#next h2{font-size:clamp(24px,3.6vw,34px)}
+.nxl{display:grid;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.nxl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card)}
+.nxl .tm{font-family:"Sawarabi Gothic";font-weight:700;font-size:15px;min-width:4.2em}
+.nxl b{display:block;font-weight:700;line-height:1.35}
+.nxl span.v{font-size:13px;color:var(--sub)}
+.entry{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.entry a{display:block;padding:18px;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none}
+.entry b{display:block;font-family:"Sawarabi Gothic";font-weight:700;font-size:19px;margin-bottom:4px}
+.entry span{font-size:14px;color:var(--sub)}
+.entry a:first-child{background:var(--red);border-color:var(--red);color:#fff}.entry a:first-child span{color:#fff}
+
+
 #guide{padding-block:clamp(40px,6vw,72px);border-bottom:2px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:st}
 .step{border:2px solid var(--line);border-radius:14px;padding:16px;background:var(--card);counter-increment:st}
@@ -294,6 +309,31 @@ footer .wrap{display:grid;gap:6px}
 .svc h3{font-family:"Sawarabi Gothic";font-weight:700;font-size:18px}
 .svc ul{margin:8px 0 14px;padding-left:20px}
 .svc .row{display:flex;gap:8px;flex-wrap:wrap}
+
+
+.tabbar{display:none}
+@media(max-width:760px){
+.tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:2px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+.tabbar a{position:relative;display:grid;justify-items:center;gap:2px;padding:6px 0;min-height:52px;font-size:11px;font-weight:700;color:var(--sub);text-decoration:none}
+.tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabbar a[aria-current=page]{color:var(--redk)}
+.tabbar .tbc:not(:empty){position:absolute;top:2px;left:calc(50% + 6px);background:var(--red);color:#fff;border-radius:999px;font-size:10px;padding:0 5px;line-height:16px}
+body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+header nav a[aria-current=page]{color:var(--redk)}
+footer .flinks{display:flex;flex-wrap:wrap;gap:4px 14px}
+.phead{padding-block:clamp(24px,4vw,40px) clamp(8px,2vw,16px)}
+.phead .crumb{font-size:13px;color:var(--sub);margin:0 0 8px}.phead .crumb a{color:var(--sub);padding:0;font-weight:400;font-size:13px}
+.phead h1{font-size:clamp(26px,4.4vw,40px);line-height:1.25}
+.phead p.lead{margin:10px 0 0;color:var(--sub);max-width:46em}
+.xtra{padding-block:clamp(24px,4vw,48px)}
+.xtra h2{font-size:clamp(20px,3vw,26px);margin:0 0 12px}
+.xtra .blinks{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 18px;padding:0;list-style:none}
+.xtra .blinks a{display:inline-block;padding:6px 12px;border:2px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;background:var(--card)}
+.xtra .blinks small{color:var(--sub);font-weight:400;margin-left:4px}
+.xtra .kana{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.xtra .kana a{padding:4px 10px;border:2px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+.xtra h3{font-size:18px;margin:18px 0 8px}
+.xtra dl.facts{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0 0 16px}.xtra dl.facts dt{font-weight:700}.xtra dl.facts dd{margin:0}
 
 
 dialog{border:2px solid var(--line);border-radius:18px;padding:0;max-width:720px;width:calc(100% - 24px);background:var(--card);color:var(--ink);max-height:calc(100vh - 32px)}

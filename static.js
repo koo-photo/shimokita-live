@@ -98,8 +98,9 @@ h2{font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:clamp(19px
 .wk b{display:block;font-family:"Sawarabi Gothic",sans-serif;font-weight:700;font-size:19px;line-height:1.35;margin-bottom:6px}
 .wk span{display:block;color:var(--sub);font-size:14px}
 `;
-const header = `<header class="sh-top"><div class="sw"><a class="lg" href="/">${SITE}</a><nav aria-label="メイン"><a href="/this-week/">今週のおすすめ</a><a href="/schedule/">スケジュール</a><a href="/bands/">バンド</a><a href="/venues/">ライブハウス</a><a href="/guide/">はじめての方へ</a><a href="/#finder">おすすめ診断</a></nav></div></header>`;
-const footer = `<footer class="sf"><div class="sw"><nav aria-label="サイト内リンク"><a href="/">トップ</a><a href="/schedule/">ライブスケジュール</a><a href="/this-week/">今週のおすすめ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">下北沢のライブハウス一覧</a><a href="/guide/">はじめてのライブハウス</a><a href="/about/">運営者情報</a><a href="/#listing">掲載依頼</a></nav><p>運営：${esc(j.site.creator.name)}（<a href="${esc(j.site.creator.x)}" rel="noopener">X</a>・<a href="${esc(j.site.creator.instagram)}" rel="noopener">Instagram</a>）／情報は各会場の公式スケジュールをもとに毎週更新しています（最終更新 ${esc(j.updated)}）。最新の情報は会場・主催者の発表をご確認ください。</p></div></footer>`;
+const header = `<header class="sh-top"><div class="sw"><a class="lg" href="/">${SITE}</a><nav aria-label="メイン"><a href="/schedule/">スケジュール</a><a href="/shindan/">診断</a><a href="/bands/">バンド</a><a href="/venues/">ライブハウス</a><a href="/guide/">はじめての方へ</a><a href="/my/">マイリスト</a></nav></div></header>`;
+const footer = `<footer class="sf"><div class="sw"><nav aria-label="サイト内リンク"><a href="/">トップ</a><a href="/schedule/">ライブスケジュール</a><a href="/this-week/">今週のおすすめ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">下北沢のライブハウス一覧</a><a href="/guide/">はじめてのライブハウス</a><a href="/shindan/">おすすめ診断</a><a href="/listing/">掲載・ピックアップのご相談</a><a href="/about/">製作者について</a></nav><p>運営：${esc(j.site.creator.name)}（<a href="${esc(j.site.creator.x)}" rel="noopener">X</a>・<a href="${esc(j.site.creator.instagram)}" rel="noopener">Instagram</a>）／情報は各会場の公式スケジュールをもとに毎週更新しています（最終更新 ${esc(j.updated)}）。最新の情報は会場・主催者の発表をご確認ください。</p></div></footer>`;
+const TABBAR = (app.match(/<nav class="tabbar"[\s\S]*?<\/nav>/) || [''])[0];
 const page = ({ title, desc, p, body, ld = [], type = 'website', noindex = false }) => `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -127,6 +128,7 @@ ${header}
 ${body}
 </main>
 ${footer}
+${TABBAR}
 </body>
 </html>
 `;
@@ -183,7 +185,7 @@ ${e.soldOut ? '<dt>販売状況</dt><dd>売り切れ</dd>' : ''}
 ${!past && e.easy ? `<dt>はじめてOK</dt><dd>${esc(e.easy.join('・'))}</dd>` : ''}
 ${!past && e.lastOk != null ? `<dt>終電</dt><dd>${e.lastOk ? '終電までに終わりそう' : '終演が遅くなりそう'}<br><span class="note">開演時間と出演組数からの目安です</span></dd>` : ''}
 </dl>
-<div class="btns">${e.ticket && !past ? `<a class="btn r" href="${esc(e.ticket)}" rel="noopener">チケット・予約ページへ</a>` : ''}${!past ? `<a class="btn" href="${esc(gcal(e))}" rel="noopener">Googleカレンダーに追加</a><a class="btn" href="/ics/${e.slug}.ics">iPhoneのカレンダーに追加</a>` : ''}<a class="btn" href="/#finder">ほかのおすすめを探す</a></div>
+<div class="btns">${e.ticket && !past ? `<a class="btn r" href="${esc(e.ticket)}" rel="noopener">チケット・予約ページへ</a>` : ''}${!past ? `<a class="btn" href="${esc(gcal(e))}" rel="noopener">Googleカレンダーに追加</a><a class="btn" href="/ics/${e.slug}.ics">iPhoneのカレンダーに追加</a>` : ''}<a class="btn" href="/shindan/">ほかのおすすめを探す</a></div>
 <p class="note">はじめてライブハウスに行く方は「<a href="/guide/">はじめてのライブハウス</a>」へ。ドリンク代・取り置きの頼み方などをまとめています。</p>
 ${!past ? prepHTML(e.lineup) : ''}
 ${same.length ? `<h2>同じ日の下北沢のライブ</h2><ul class="evl">${same.map(evRow).join('')}</ul>` : ''}
@@ -211,7 +213,6 @@ ${list.length ? `<ul class="evl">${list.map(evRow).join('')}</ul>` : '<p>掲載�
   write(`/ics/venues/${v.id}.ics`, icsCal(list, `${vname(v)}のライブ（シモキタ ライブナビ）`));
   write(p + 'index.html', page({ title: `${vname(v)}のライブスケジュール・アクセス・キャパ｜${SITE}`, desc: `${vname(v)}のライブスケジュール（${list.length}公演）と会場情報。${v.addr ? '住所：' + v.addr + '。' : ''}${v.walk ? '下北沢駅から徒歩約' + v.walk + '分。' : ''}${v.cap ? 'キャパ約' + v.cap + '人。' : ''}`.slice(0, 160), p, body, ld: [{ '@context': 'https://schema.org', ...placeLD(v) }, { '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['ライブハウス一覧', '/venues/'], [vname(v), p]]) }] }));
 }
-write('/venues/index.html', page({ title: `下北沢のライブハウス一覧（${j.venues.length}会場）｜${SITE}`, desc: `下北沢のライブハウス${j.venues.length}会場の住所・駅からの徒歩分・キャパ・ロッカー情報と、各会場のライブスケジュール。`, p: '/venues/', body: `${crumbHTML([['トップ', '/'], ['ライブハウス一覧', '/venues/']])}<h1>下北沢のライブハウス一覧</h1><p class="lead">下北沢駅周辺の${j.venues.length}会場をまとめました。会場を選ぶと、住所・キャパ・ロッカーなどの情報と、これからの公演が見られます。</p><div class="vgrid">${j.venues.slice().sort((a, b) => (a.walk || 99) - (b.walk || 99)).map(v => `<a href="/venues/${v.id}/"><b>${esc(vname(v))}</b><span>徒歩約${v.walk || '?'}分${v.cap ? '・キャパ約' + v.cap + '人' : ''}・掲載${future.filter(e => e.venue === v.id).length}公演</span></a>`).join('')}</div>`, ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: j.venues.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: url(`/venues/${v.id}/`), name: vname(v) })) }, { '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['ライブハウス一覧', '/venues/']]) }] }));
 
 // ---- バンドページ ----
 const bandEv = {}; for (const e of EV) for (const b of e.lineup) (bandEv[b] = bandEv[b] || []).push(e);
@@ -250,7 +251,6 @@ const futBands = Object.keys(BS).filter(b => (bandEv[b] || []).some(e => e.date 
 const groups = {}; for (const b of futBands) (groups[initial(b)] = groups[initial(b)] || []).push(b);
 const gOrder = Object.keys(groups).sort((a, b) => { const k = x => x === 'その他' ? 3 : x === '0-9' ? 1 : /^[A-Z]$/.test(x) ? 0 : 2; return k(a) - k(b) || a.localeCompare(b, 'ja'); });
 const gid = g => 'g-' + (g === '0-9' ? 'num' : g === 'その他' ? 'etc' : /^[A-Z]$/.test(g) ? g : ROWS.findIndex(r => r[0] + '行' === g));
-write('/bands/index.html', page({ title: `下北沢のライブに出演するバンド一覧（${futBands.length}組）｜${SITE}`, desc: `下北沢のライブハウスで、これから出演予定のあるインディーズバンド${futBands.length}組の一覧。バンドを選ぶと、出演予定・よく対バンしているバンド・音源へのリンクが見られます。`, p: '/bands/', body: `${crumbHTML([['トップ', '/'], ['出演バンド一覧', '/bands/']])}<h1>下北沢のライブに出演するバンド一覧</h1><p class="lead">これから下北沢のライブハウスに出演予定のあるバンド${futBands.length}組（${esc(j.updated)}時点）。バンド名を選ぶと、出演予定とよく対バンしているバンドが見られます。</p><nav class="kana" aria-label="頭文字">${gOrder.map(g => `<a href="#${gid(g)}">${esc(g)}</a>`).join('')}</nav>${gOrder.map(g => `<h2 id="${gid(g)}">${esc(g)}</h2><ul class="blinks">${groups[g].sort((a, b) => a.localeCompare(b, 'ja')).map(b => `<li><a href="${bandPath(b)}">${esc(b)}<small>${(bandEv[b] || []).filter(e => e.date >= today).length}</small></a></li>`).join('')}</ul>`).join('')}<p class="note">数字はこれからの出演予定の数です。</p>`, ld: [{ '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['出演バンド一覧', '/bands/']]) }] }));
 
 // ---- 今週のおすすめ ----
 const TW = j.thisWeek || { picks: [] }, bySlug = Object.fromEntries(EV.map(e => [e.slug, e]));
@@ -266,24 +266,15 @@ if (TW.from) {
 // ---- スケジュール（全体・月別） ----
 const months = [...new Set(future.map(e => e.date.slice(0, 7)))];
 const monthNav = cur => `<nav class="months" aria-label="月別">${['', ...months].map(m => `<a href="/schedule/${m ? m + '/' : ''}"${m === cur ? ' aria-current="page"' : ''}>${m ? +m.slice(5) + '月' : 'これから全部'}</a>`).join('')}</nav>`;
-write('/schedule/index.html', page({ title: `下北沢のライブスケジュール（インディーズ）｜${SITE}`, desc: `下北沢のライブハウス${j.venues.length}会場で、これから開催されるインディーズライブ${future.length}公演を日付順にまとめました。毎週更新。`, p: '/schedule/', body: `${crumbHTML([['トップ', '/'], ['ライブスケジュール', '/schedule/']])}<h1>下北沢のライブスケジュール</h1><p class="lead">下北沢のライブハウス${j.venues.length}会場の公演を日付順に並べています（${future.length}公演・${esc(j.updated)}更新）。条件で絞り込むなら<a href="/#schedule">トップのスケジュール</a>や<a href="/#finder">おすすめ診断</a>が便利です。</p>${monthNav('')}${byDay(future)}`, ld: [{ '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['ライブスケジュール', '/schedule/']]) }] }));
 for (const m of months) { const l = future.filter(e => e.date.startsWith(m)), mm = +m.slice(5), yy = m.slice(0, 4); write(`/schedule/${m}/index.html`, page({ title: `下北沢のライブスケジュール ${yy}年${mm}月｜${SITE}`, desc: `${yy}年${mm}月に下北沢のライブハウスで開催されるインディーズライブ${l.length}公演の一覧。`, p: `/schedule/${m}/`, body: `${crumbHTML([['トップ', '/'], ['ライブスケジュール', '/schedule/'], [`${yy}年${mm}月`, `/schedule/${m}/`]])}<h1>下北沢のライブスケジュール ${yy}年${mm}月</h1><p class="lead">${yy}年${mm}月の公演${l.length}件（${esc(j.updated)}時点）。</p>${monthNav(m)}${byDay(l)}`, ld: [{ '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['ライブスケジュール', '/schedule/'], [`${yy}年${mm}月`, `/schedule/${m}/`]]) }] })); }
 
 // ---- はじめての方へ（トップの「はじめての方へ」をそのまま使い、FAQを構造化） ----
 const guideSec = (app.match(/<section id="guide">([\s\S]*?)<\/section>/) || [, ''])[1];
 const faqs = [...guideSec.matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map(m => ({ q: m[1].replace(/<[^>]+>/g, ''), a: m[2].replace(/<[^>]+>/g, '') }));
 const guideCss = (app.match(/<style>\s*\.bdg[\s\S]*?<\/style>/) || [''])[0];
-write('/guide/index.html', page({ title: `はじめてのライブハウスガイド（ドリンク代・取り置き・よくある質問）｜${SITE}`, desc: 'インディーズのライブに初めて行く人向けに、チケットの取り方、ドリンク代、取り置きの頼み方（例文つき）、服装や荷物などのよくある質問をまとめました。', p: '/guide/', body: `${crumbHTML([['トップ', '/'], ['はじめてのライブハウス', '/guide/']])}<div class="gd">${guideSec.replace(/<div class="wrap">/, '').replace(/<\/div>\s*$/, '').replace(/上の診断で/g, '<a href="/#finder">おすすめ診断</a>で')}</div><script>document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=b.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{const o=b.textContent;b.textContent="コピーしました";setTimeout(()=>b.textContent=o,1600)},()=>{})});</script>`, ld: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }, { '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['はじめてのライブハウス', '/guide/']]) }] }));
 
 // ---- 運営者情報 ----
 const c = j.site.creator;
-write('/about/index.html', page({ title: `運営者情報｜${SITE}`, desc: `${SITE}の運営者（${c.name}）と、掲載情報の集め方・更新頻度・お問い合わせ先。`, p: '/about/', body: `${crumbHTML([['トップ', '/'], ['運営者情報', '/about/']])}<h1>運営者情報</h1>
-<p class="lead">${SITE}は、「インディーズのライブに行ってみたいけど、どうやって探せばいいかわからない」人のための、下北沢のライブ情報サイトです。</p>
-<dl class="facts"><dt>運営</dt><dd>${esc(c.name)}（バンドのライブ写真・MV撮影）</dd><dt>SNS</dt><dd><a href="${esc(c.x)}" rel="noopener">X（@${esc(c.handle)}）</a>／<a href="${esc(c.instagram)}" rel="noopener">Instagram</a></dd><dt>Webサイト</dt><dd><a href="${esc(c.web)}" rel="noopener">${esc(c.web)}</a></dd>${j.site.listing && j.site.listing.email ? `<dt>お問い合わせ</dt><dd>${esc(j.site.listing.email)}</dd>` : ''}</dl>
-<h2>掲載情報について</h2>
-<p>下北沢のライブハウス${j.venues.length}会場の公式スケジュールを毎週確認し、公演日・時間・料金・出演者・チケットページを掲載しています。出演者のジャンルは、各アーティストのジャンル登録や共演の傾向をもとにした目安です。会場のキャパ・ロッカーなどはチケットサイトや紹介記事の情報です。</p>
-<p>内容は変更になることがあります。最新の情報は会場・主催者の発表をご確認ください。誤りや掲載の依頼は<a href="/#listing">掲載依頼フォーム</a>からお知らせください。</p>
-<p class="note">最終更新：${esc(j.updated)}</p>`, ld: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: '運営者情報', url: url('/about/'), mainEntity: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram, c.web] } }] }));
 
 // ---- トップ（アプリ本体）に検索向けの情報を足す ----
 const topTitle = `${SITE}｜下北沢のインディーズライブ・ライブハウスのスケジュール`;
@@ -294,18 +285,52 @@ const head = `<title>${esc(topTitle)}</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${esc(topTitle)}"><meta property="og:description" content="${esc(topDesc)}"><meta property="og:url" content="${url('/')}"><meta property="og:image" content="${url('/og.png')}"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
 ${jsonld({ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE, url: url('/'), inLanguage: 'ja', description: topDesc, publisher: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram] } })}`;
 const staticLinks = `<nav class="seo-links" aria-label="ページ一覧" style="max-width:1100px;margin:0 auto;padding:0 20px 40px;font-size:14px"><p style="margin:0 0 6px;font-weight:700">ページ一覧</p><p style="margin:0;display:flex;flex-wrap:wrap;gap:6px 14px"><a href="/schedule/">ライブスケジュール</a>${months.map(m => `<a href="/schedule/${m}/">${+m.slice(5)}月のライブ</a>`).join('')}<a href="/this-week/">今週のおすすめライブ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">ライブハウス一覧</a>${j.venues.map(v => `<a href="/venues/${v.id}/">${esc(vname(v))}</a>`).join('')}<a href="/guide/">はじめてのライブハウス</a><a href="/about/">運営者情報</a></p></nav>`;
-let top = app.replace(/<title>[\s\S]*?<\/title>/, head).replace('</body>', staticLinks + '\n</body>');
-write('/index.html', top);
+// ---- アプリのページ（共通テンプレートから、ページごとに見せるブロックを切り替える） ----
+const appPage = ({ pg, p, title, desc, h1, lead, trail, show, css = '', extra = '', ld = [], noindex = false, home = false }) => {
+  const hd = `<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url(p)}">
+${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url(p)}"><meta property="og:image" content="${url('/og.png')}"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+${ld.map(jsonld).join('\n')}
+<style>body>section${show.map(id => `:not(#${id})`).join('')}{display:none!important}${home ? '' : 'body>section:not(#xtra)>.wrap>.sh:first-child>h2,body>section:not(#xtra)>.wrap>h2:first-child{display:none}body>section:not(#xtra):not(#top){padding-top:clamp(8px,2vw,16px)}'}${css}</style>`;
+  const ph = home ? '' : `<div class="phead"><div class="wrap"><nav class="crumb" aria-label="パンくずリスト"><a href="/">トップ</a>${(trail || []).map(([n, q]) => ` ＞ <a href="${q}">${esc(n)}</a>`).join('')} ＞ <span aria-current="page">${esc(h1)}</span></nav><h1>${esc(h1)}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></div>`;
+  return app.replace('<html lang="ja">', `<html lang="ja" data-page="${pg}">`).replace(/<title>[\s\S]*?<\/title>/, hd)
+    .replace('</header>', '</header>\n' + ph)
+    .replace('<footer>', (extra ? `<section id="xtra" class="xtra"><div class="wrap">${extra}</div></section>\n` : '') + '<footer>');
+};
+const bcLD = (list) => ({ '@context': 'https://schema.org', ...crumbs(list) });
+// トップ
+write('/index.html', appPage({ pg: 'home', p: '/', home: true, title: topTitle, desc: topDesc, show: ['pick', 'top', 'week', 'next'], css: '#finder{display:none!important}#top .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:14em}', extra: '', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE, url: url('/'), inLanguage: 'ja', description: topDesc, publisher: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram] } }] }).replace('<footer>', staticLinks + '\n<footer>'));
+// スケジュール
+write('/schedule/index.html', appPage({ pg: 'schedule', p: '/schedule/', title: `下北沢のライブスケジュール（インディーズ）｜${SITE}`, desc: `下北沢のライブハウス${j.venues.length}会場で、これから開催されるインディーズライブ${future.length}公演。今夜・今週末・予算・時間帯・ジャンルで絞り込めます。毎週更新。`, h1: '下北沢のライブスケジュール', lead: `ライブハウス${j.venues.length}会場の${future.length}公演（${esc(j.updated)}更新）。上のボタンや条件で絞り込めます。`, show: ['schedule', 'xtra'], extra: `<h2>月別のスケジュール</h2>${monthNav('')}`, ld: [bcLD([['トップ', '/'], ['ライブスケジュール', '/schedule/']])] }));
+// 診断
+write('/shindan/index.html', appPage({ pg: 'shindan', p: '/shindan/', title: `おすすめライブ診断（8つの質問）｜${SITE}`, desc: `日程・予算・時間帯・会場・ジャンル・ライブ経験などの質問に答えると、下北沢のライブから今のあなたに合う公演を提案します。インディーズのライブがはじめての人にも。`, h1: 'おすすめライブ診断', lead: '8つの質問に答えると、これからの下北沢のライブから合う公演を提案します。結果はマイリストの「診断履歴」に残ります。', show: ['top'], css: '#top .hero{display:none}#top{padding-top:0}', ld: [bcLD([['トップ', '/'], ['おすすめライブ診断', '/shindan/']])] }));
+// バンド
+const bandIdx = `<h2>これから出演するバンド（${futBands.length}組）</h2><nav class="kana" aria-label="頭文字">${gOrder.map(g => `<a href="#${gid(g)}">${esc(g)}</a>`).join('')}</nav>${gOrder.map(g => `<h3 id="${gid(g)}">${esc(g)}</h3><ul class="blinks">${groups[g].sort((a, b) => a.localeCompare(b, 'ja')).map(b => `<li><a href="${bandPath(b)}">${esc(b)}<small>${(bandEv[b] || []).filter(e => e.date >= today).length}</small></a></li>`).join('')}</ul>`).join('')}<p class="note">数字はこれからの出演予定の数です。バンド名を選ぶと、出演予定・よく対バンしているバンド・音源へのリンクが見られます。</p>`;
+write('/bands/index.html', appPage({ pg: 'bands', p: '/bands/', title: `下北沢のライブに出演するバンド一覧（${futBands.length}組）｜${SITE}`, desc: `下北沢のライブハウスで、これから出演予定のあるインディーズバンド${futBands.length}組。ジャンルや名前で探して、出演予定・よく対バンしているバンド・音源へのリンクを見られます。`, h1: '出演バンドから探す', lead: `これから下北沢に出演するバンド${futBands.length}組。ジャンルや名前で絞り込めます。`, show: ['bands', 'xtra'], extra: bandIdx, ld: [bcLD([['トップ', '/'], ['出演バンド一覧', '/bands/']])] }));
+// ライブハウス
+write('/venues/index.html', appPage({ pg: 'venues', p: '/venues/', title: `下北沢のライブハウス一覧・地図（${j.venues.length}会場）｜${SITE}`, desc: `下北沢のライブハウス${j.venues.length}会場の地図・住所・キャパ・コインロッカー・駅からの道順と、これからのライブスケジュール。`, h1: '下北沢のライブハウス', lead: `${j.venues.length}会場の地図と、キャパ・ロッカー・駅からの道順。会場名を選ぶと、その会場のスケジュールが見られます。`, show: ['venues', 'xtra'], extra: `<h2>会場ごとのページ</h2><ul class="blinks">${j.venues.map(v => `<li><a href="/venues/${v.id}/">${esc(vname(v))}<small>${future.filter(e => e.venue === v.id).length}</small></a></li>`).join('')}</ul>`, ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '下北沢のライブハウス', itemListElement: j.venues.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: url(`/venues/${v.id}/`), name: vname(v) })) }, bcLD([['トップ', '/'], ['ライブハウス一覧', '/venues/']])] }));
+// はじめての方へ
+write('/guide/index.html', appPage({ pg: 'guide', p: '/guide/', title: `はじめてのライブハウスガイド（ドリンク代・取り置き・よくある質問）｜${SITE}`, desc: 'インディーズのライブに初めて行く人向けに、チケットの取り方、ドリンク代、取り置きの頼み方（例文つき）、服装や荷物などのよくある質問をまとめました。', h1: 'はじめてのライブハウス', lead: 'チケットの取り方から当日の流れ、取り置きの頼み方、よくある質問まで。', show: ['guide'], ld: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }, bcLD([['トップ', '/'], ['はじめてのライブハウス', '/guide/']])] }));
+// マイリスト（個人のページなので検索には載せない）
+write('/my/index.html', appPage({ pg: 'my', p: '/my/', noindex: true, title: `マイリスト｜${SITE}`, desc: '行きたい公演、お気に入りのアーティストとライブハウス、診断の履歴。', h1: 'マイリスト', lead: '行きたい公演、お気に入りのアーティストとライブハウス、診断の履歴を保存できます（このブラウザにだけ保存されます）。', show: ['my'], css: '#my .lead{display:none}' }));
+// 掲載依頼
+write('/listing/index.html', appPage({ pg: 'listing', p: '/listing/', title: `掲載・ピックアップのご相談｜${SITE}`, desc: `下北沢の公演のスケジュール掲載（無料）・情報の修正・ピックアップ枠のご相談はこちら。フォームで文面をつくって、Gmail・メール・DMで送れます。`, h1: '掲載・ピックアップのご相談', lead: 'バンド・主催者・ライブハウスの方へ。スケジュール掲載は無料です。', show: ['listing'], ld: [bcLD([['トップ', '/'], ['掲載・ピックアップのご相談', '/listing/']])] }));
+// 製作者について
+const aboutExtra = `<h2>このサイトについて</h2><p>${SITE}は、「インディーズのライブに行ってみたいけど、どうやって探せばいいかわからない」人のための、下北沢のライブ情報サイトです。</p><dl class="facts"><dt>運営</dt><dd>${esc(c.name)}（バンドのライブ写真・MV撮影）</dd><dt>SNS</dt><dd><a href="${esc(c.x)}" rel="noopener">X（@${esc(c.handle)}）</a>／<a href="${esc(c.instagram)}" rel="noopener">Instagram</a></dd><dt>Webサイト</dt><dd><a href="${esc(c.web)}" rel="noopener">${esc(c.web)}</a></dd>${j.site.listing && j.site.listing.email ? `<dt>お問い合わせ</dt><dd>${esc(j.site.listing.email)}</dd>` : ''}</dl><h3>掲載情報について</h3><p>下北沢のライブハウス${j.venues.length}会場の公式スケジュールを毎週確認し、公演日・時間・料金・出演者・チケットページを掲載しています。出演者のジャンルは、各アーティストのジャンル登録や共演の傾向をもとにした目安です。会場のキャパ・ロッカーなどはチケットサイトや紹介記事の情報です。</p><p>内容は変更になることがあります。最新の情報は会場・主催者の発表をご確認ください。誤りや掲載の依頼は<a href="/listing/">掲載・ピックアップのご相談</a>からお知らせください。</p><p class="note">最終更新：${esc(j.updated)}</p>`;
+write('/about/index.html', appPage({ pg: 'about', p: '/about/', title: `製作者について・運営者情報｜${SITE}`, desc: `${SITE}を作っている${c.name}の紹介と、掲載情報の集め方・更新頻度・お問い合わせ先。`, h1: '製作者について', lead: '', show: ['creator', 'xtra'], extra: aboutExtra, ld: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: '製作者について', url: url('/about/'), mainEntity: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram, c.web] } }, bcLD([['トップ', '/'], ['製作者について', '/about/']])] }));
 const jj = JSON.parse(JSON.stringify(j)); jj.site.static = true; jj.site.baseUrl = BASE;
 write('/events.json', JSON.stringify(jj));
 
 // ---- sitemap / robots / llms.txt ----
-const sm = [['/', j.updated], ['/schedule/', j.updated], ...months.map(m => [`/schedule/${m}/`, j.updated]), ['/venues/', j.updated], ...j.venues.map(v => [`/venues/${v.id}/`, j.updated]), ['/guide/', j.updated], ['/about/', j.updated], ...(TW.from ? [['/this-week/', j.updated]] : []), ['/bands/', j.updated], ...futBands.map(b => [bandPath(b), j.updated]), ...EV.filter(e => e.date >= new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10)).map(e => [`/events/${e.slug}/`, e.added || j.updated])];
+const sm = [['/', j.updated], ['/schedule/', j.updated], ...months.map(m => [`/schedule/${m}/`, j.updated]), ['/venues/', j.updated], ...j.venues.map(v => [`/venues/${v.id}/`, j.updated]), ['/guide/', j.updated], ['/about/', j.updated], ['/shindan/', j.updated], ['/listing/', j.updated], ...(TW.from ? [['/this-week/', j.updated]] : []), ['/bands/', j.updated], ...futBands.map(b => [bandPath(b), j.updated]), ...EV.filter(e => e.date >= new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10)).map(e => [`/events/${e.slug}/`, e.added || j.updated])];
 write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm.map(([p, d]) => `<url><loc>${url(p)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('/robots.txt', `# 検索エンジン・AI検索のクローラーを含め、すべて許可しています\nUser-agent: *\nAllow: /\n\nSitemap: ${url('/sitemap.xml')}\n`);
 write('/llms.txt', `# ${SITE}\n\n> 東京・下北沢のライブハウス${j.venues.length}会場のインディーズライブ情報サイト。各会場の公式スケジュールを毎週確認して、公演日・時間・料金・出演者・チケットページをまとめている。運営：${c.name}（${c.web}）。最終更新：${j.updated}。\n\n## 主なページ\n\n- [ライブスケジュール（これからの全公演）](${url('/schedule/')})\n${months.map(m => `- [${m.slice(0, 4)}年${+m.slice(5)}月のライブ](${url(`/schedule/${m}/`)})`).join('\n')}\n- [今週のおすすめライブ（3本）](${url('/this-week/')})：毎週月曜更新
 - [出演バンド一覧](${url('/bands/')})：バンドごとの出演予定・よく対バンしているバンド
-- [下北沢のライブハウス一覧](${url('/venues/')})：住所・駅からの徒歩分・キャパ・ロッカー\n- [はじめてのライブハウスガイド](${url('/guide/')})：ドリンク代、取り置きの頼み方、よくある質問\n- [運営者情報](${url('/about/')})\n\n## ライブハウス\n\n${j.venues.map(v => `- [${vname(v)}](${url(`/venues/${v.id}/`)})${v.addr ? `：${v.addr}` : ''}${v.cap ? `、キャパ約${v.cap}人` : ''}`).join('\n')}\n\n## データ\n\n- [公演データ（JSON）](${url('/events.json')})\n`);
+- [下北沢のライブハウス一覧](${url('/venues/')})：住所・駅からの徒歩分・キャパ・ロッカー\n- [はじめてのライブハウスガイド](${url('/guide/')})：ドリンク代、取り置きの頼み方、よくある質問\n- [おすすめライブ診断](${url('/shindan/')})：8つの質問から合う公演を提案
+- [掲載・ピックアップのご相談](${url('/listing/')})
+- [製作者について](${url('/about/')})\n\n## ライブハウス\n\n${j.venues.map(v => `- [${vname(v)}](${url(`/venues/${v.id}/`)})${v.addr ? `：${v.addr}` : ''}${v.cap ? `、キャパ約${v.cap}人` : ''}`).join('\n')}\n\n## データ\n\n- [公演データ（JSON）](${url('/events.json')})\n`);
 write('/.nojekyll', ''); fs.copyFileSync(D + '/og.png', OUT + '/og.png');
 if (process.env.BASE_URL) write('/CNAME', new URL(BASE).host + '\n');
 console.log('static:', BASE, 'events', nEv, 'venues', j.venues.length, 'months', months.length, 'faqs', faqs.length, 'bands', nBand, 'bandIndex', futBands.length, 'sitemap', sm.length);

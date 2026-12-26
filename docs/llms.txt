@@ -11,7 +11,9 @@
 - [出演バンド一覧](https://shimokita-live.com/bands/)：バンドごとの出演予定・よく対バンしているバンド
 - [下北沢のライブハウス一覧](https://shimokita-live.com/venues/)：住所・駅からの徒歩分・キャパ・ロッカー
 - [はじめてのライブハウスガイド](https://shimokita-live.com/guide/)：ドリンク代、取り置きの頼み方、よくある質問
-- [運営者情報](https://shimokita-live.com/about/)
+- [おすすめライブ診断](https://shimokita-live.com/shindan/)：8つの質問から合う公演を提案
+- [掲載・ピックアップのご相談](https://shimokita-live.com/listing/)
+- [製作者について](https://shimokita-live.com/about/)
 
 ## ライブハウス
 
