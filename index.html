@@ -863,14 +863,11 @@ document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.clos
 // スマホはGmailアプリ、PCはブラウザ版のGmailを開く
 const UA=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1),AND=/Android/.test(UA),MOB=IOS||AND;
 let GM={web:"",app:""};
-function openGmail(ev){if(!MOB||!GM.app)return;ev.preventDefault();
-  let left=false;const onHide=()=>{if(document.hidden)left=true};document.addEventListener("visibilitychange",onHide);
-  location.href=GM.app;
-  // アプリが入っていないときはブラウザ版を開く
-  setTimeout(()=>{document.removeEventListener("visibilitychange",onHide);if(!left&&!document.hidden)location.href=GM.web},1600)}
+// PC：新しいタブで開く。開けない環境（アプリ内ブラウザなど）では同じタブで開く
+function openGmail(ev){if(MOB)return;ev.preventDefault();let w=null;try{w=window.open(GM.web,"_blank");if(w)w.opener=null}catch(_){}if(!w)location.assign(GM.web)}
 function renderListing(){
   const L=SITE.listing||{},c=SITE.creator||{};
-  if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+"（Gmailが開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください）";$("lout").appendChild(pe)}
+  if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+(MOB?"（Gmailアプリが入っていないときや開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください。iPhoneで「“Gmail”で開きますか？」と出たら「開く」を押してください）":"（Gmailが開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください）");$("lout").appendChild(pe)}
   $("lVenue").innerHTML=V.map(v=>`<option>${esc(v.name)}</option>`).join("")+"<option>その他（下北沢）</option>";
   $("lsend").innerHTML=[L.email?`<a class="btn r" id="lgmail" href="#" target="_blank" rel="noopener">${MOB?"Gmailアプリで送る":"Gmail（ブラウザ）で送る"} ↗</a><a class="btn o" id="lmail" href="#">メールアプリで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
 }
@@ -884,7 +881,7 @@ $("lform").addEventListener("submit",ev=>{
   if(m)m.href="mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt);
   GM.web="https://mail.google.com/mail/?view=cm&fs=1&to="+enc(to)+"&su="+enc(sub)+"&body="+enc(txt);
   GM.app=IOS?"googlegmail:///co?to="+enc(to)+"&subject="+enc(sub)+"&body="+enc(txt):AND?"intent:mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt)+"#Intent;action=android.intent.action.SENDTO;package=com.google.android.gm;S.browser_fallback_url="+enc(GM.web)+";end":"";
-  if(gm){gm.href=GM.web;if(!gm.dataset.on){gm.addEventListener("click",openGmail);gm.dataset.on="1"}}
+  if(gm){gm.href=MOB?GM.app:GM.web;if(MOB)gm.removeAttribute("target");if(!gm.dataset.on){gm.addEventListener("click",openGmail);gm.dataset.on="1"}}
   $("lout").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 // ---- データ読み込み（events.json を差し替えるだけで更新できる） ----
