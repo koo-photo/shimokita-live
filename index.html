@@ -860,11 +860,19 @@ document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.clos
 
 
 // ---- 掲載依頼フォーム（送信はDM・メールで。サイトには保存しない） ----
+// スマホはGmailアプリ、PCはブラウザ版のGmailを開く
+const UA=navigator.userAgent||"",IOS=/iPhone|iPad|iPod/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1),AND=/Android/.test(UA),MOB=IOS||AND;
+let GM={web:"",app:""};
+function openGmail(ev){if(!MOB||!GM.app)return;ev.preventDefault();
+  let left=false;const onHide=()=>{if(document.hidden)left=true};document.addEventListener("visibilitychange",onHide);
+  location.href=GM.app;
+  // アプリが入っていないときはブラウザ版を開く
+  setTimeout(()=>{document.removeEventListener("visibilitychange",onHide);if(!left&&!document.hidden)location.href=GM.web},1600)}
 function renderListing(){
   const L=SITE.listing||{},c=SITE.creator||{};
   if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+"（Gmailが開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください）";$("lout").appendChild(pe)}
   $("lVenue").innerHTML=V.map(v=>`<option>${esc(v.name)}</option>`).join("")+"<option>その他（下北沢）</option>";
-  $("lsend").innerHTML=[L.email?`<a class="btn r" id="lgmail" href="#" target="_blank" rel="noopener">Gmailで送る ↗</a><a class="btn o" id="lmail" href="#">メールアプリで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
+  $("lsend").innerHTML=[L.email?`<a class="btn r" id="lgmail" href="#" target="_blank" rel="noopener">${MOB?"Gmailアプリで送る":"Gmail（ブラウザ）で送る"} ↗</a><a class="btn o" id="lmail" href="#">メールアプリで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
 }
 $("lform").addEventListener("submit",ev=>{
   ev.preventDefault();const f=ev.target,g=n=>(f.elements[n].value||"").trim(),miss=[["who","お名前・団体名"],["date","公演日"],["title","公演名"],["contact","連絡先"]].filter(([n])=>!g(n));
@@ -874,7 +882,9 @@ $("lform").addEventListener("submit",ev=>{
   $("ltext").value=txt;$("lout").hidden=false;$("lcopy").dataset.copy=txt;
   const sub="【シモキタ ライブナビ】"+kind+"のご相談",to=SITE.listing.email,m=$("lmail"),gm=$("lgmail");
   if(m)m.href="mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt);
-  if(gm)gm.href="https://mail.google.com/mail/?view=cm&fs=1&to="+enc(to)+"&su="+enc(sub)+"&body="+enc(txt);
+  GM.web="https://mail.google.com/mail/?view=cm&fs=1&to="+enc(to)+"&su="+enc(sub)+"&body="+enc(txt);
+  GM.app=IOS?"googlegmail:///co?to="+enc(to)+"&subject="+enc(sub)+"&body="+enc(txt):AND?"intent:mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt)+"#Intent;action=android.intent.action.SENDTO;package=com.google.android.gm;S.browser_fallback_url="+enc(GM.web)+";end":"";
+  if(gm){gm.href=GM.web;if(!gm.dataset.on){gm.addEventListener("click",openGmail);gm.dataset.on="1"}}
   $("lout").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 // ---- データ読み込み（events.json を差し替えるだけで更新できる） ----
