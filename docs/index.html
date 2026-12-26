@@ -866,9 +866,9 @@ document.addEventListener("keydown",e=>{const pn=e.target.closest&&e.target.clos
 // ---- 掲載依頼フォーム（送信はDM・メールで。サイトには保存しない） ----
 function renderListing(){
   const L=SITE.listing||{},c=SITE.creator||{};
-  if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+"（「メールで送る」が開かないときは、文面をコピーしてこの宛先に送ってください）";$("lout").appendChild(pe)}
+  if(L.pickupPrice)$("pickPrice").textContent=L.pickupPrice;if(L.email){const pe=document.createElement("p");pe.className="note";pe.textContent="メールの宛先："+L.email+"（Gmailが開かないときは「メールアプリで送る」か、文面をコピーしてこの宛先に送ってください）";$("lout").appendChild(pe)}
   $("lVenue").innerHTML=V.map(v=>`<option>${esc(v.name)}</option>`).join("")+"<option>その他（下北沢）</option>";
-  $("lsend").innerHTML=[L.email?`<a class="btn r" id="lmail" href="#">メールで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
+  $("lsend").innerHTML=[L.email?`<a class="btn r" id="lgmail" href="#" target="_blank" rel="noopener">Gmailで送る ↗</a><a class="btn o" id="lmail" href="#">メールアプリで送る ↗</a>`:"",`<button type="button" class="btn o" data-copy="" id="lcopy">文面をコピー</button>`,c.instagram?`<a class="btn o" href="https://ig.me/m/${enc(c.handle||"")}" target="_blank" rel="noopener">InstagramのDMを開く ↗</a>`:"",c.x?`<a class="btn o" href="${esc(c.x)}" target="_blank" rel="noopener">Xを開く（DM）↗</a>`:""].join("");
 }
 $("lform").addEventListener("submit",ev=>{
   ev.preventDefault();const f=ev.target,g=n=>(f.elements[n].value||"").trim(),miss=[["who","お名前・団体名"],["date","公演日"],["title","公演名"],["contact","連絡先"]].filter(([n])=>!g(n));
@@ -876,7 +876,9 @@ $("lform").addEventListener("submit",ev=>{
   er.hidden=true;const kind=f.querySelector("[name=kind]:checked").value;
   const txt=[`【シモキタ ライブナビ】${kind}のご相談`,`お名前・団体名：${g("who")}（${g("role")}）`,`公演日：${g("date").replace(/-/g,"/")}`,`会場：${g("venue")}`,`公演名：${g("title")}`,g("time")&&`開場／開演：${g("time")}`,g("price")&&`料金：${g("price")}`,g("acts")&&`出演：${g("acts")}`,g("url")&&`チケット：${g("url")}`,g("text")&&`紹介文：${g("text")}`,`連絡先：${g("contact")}`].filter(Boolean).join("\n");
   $("ltext").value=txt;$("lout").hidden=false;$("lcopy").dataset.copy=txt;
-  const m=$("lmail");if(m)m.href="mailto:"+(SITE.listing.email)+"?subject="+enc("【シモキタ ライブナビ】"+kind+"のご相談")+"&body="+enc(txt);
+  const sub="【シモキタ ライブナビ】"+kind+"のご相談",to=SITE.listing.email,m=$("lmail"),gm=$("lgmail");
+  if(m)m.href="mailto:"+to+"?subject="+enc(sub)+"&body="+enc(txt);
+  if(gm)gm.href="https://mail.google.com/mail/?view=cm&fs=1&to="+enc(to)+"&su="+enc(sub)+"&body="+enc(txt);
   $("lout").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 // ---- データ読み込み（events.json を差し替えるだけで更新できる） ----
