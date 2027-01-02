@@ -31,7 +31,7 @@ j.bandTags=tags;
 j.site={creator:{name:"カメラマンこうへい",handle:"_koo_photo_",instagram:"https://www.instagram.com/_koo_photo_/",x:"https://x.com/_koo_photo_",web:"https://koo-photo.jimdosite.com"},
  pickup:[{event:"2027-01-15|daisy|『phos』 vol.1",label:"製作者の主催企画",text:"ジャンルも活動エリアも違うアーティストを「光」として集める企画、第1回。"},
   {event:"2027-01-27|flowers|超超音波界隈vol.4",text:"平日夜のFlowers Loftで4組。1/15の『phos』にも出るCARAMEL CANDiDが出演。22歳以下は学割2,500円。"}], // 例: {"event":"2026-12-24|shelter|タイトル","text":"紹介文"} または {"band":"バンド名","text":"紹介文"}。表示時に「PR」と明記
- listing:{pickupPrice:"",email:"koo.photo.0116@gmail.com"},gaId:"", // ピックアップ枠の料金表示・依頼を受けるメール（空欄ならDM案内のみ）
+ listing:{pickupPrice:"",email:"koo.photo.0116@gmail.com"},gaId:"G-R6NFQ67VX4", // ピックアップ枠の料金表示・依頼を受けるメール（空欄ならDM案内のみ）
  supportUrl:"", // OFUSE・Buy Me a Coffee などのURL
  amazonTag:"" // Amazonアソシエイトのトラッキングタグ（例: xxxx-22）
 };
