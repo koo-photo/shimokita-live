@@ -17,4 +17,18 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-22-reg-7989d3@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270122T174500
+DTEND;TZID=Asia/Tokyo:20270122T211500
+SUMMARY:SOULBEAT（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:45／開演 18:15\n出演：The Poraliscope、THIS 
+ VERY DAY、水谷駿、ロカンダルコール、Kudos Vein\nチケッ
+ ト：https://giggs.eggs.mu/vAmByjK\nhttps://shimokita-live.com/events/2
+ 027-01-22-reg-7989d3/
+URL:https://shimokita-live.com/events/2027-01-22-reg-7989d3/
+END:VEVENT
 END:VCALENDAR

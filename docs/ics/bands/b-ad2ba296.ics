@@ -18,8 +18,22 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-18-reg-22859c@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270118T183000
+DTEND;TZID=Asia/Tokyo:20270118T220000
+SUMMARY:ラストアキメネス 1st ONEMAN LIVE「言葉の呪縛が溶
+ けるまで」（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ラストアキメネ
+ ス、メルサージ\nチケット：https://giggs.eggs.mu/vwTlvNR\nhtt
+ ps://shimokita-live.com/events/2027-01-18-reg-22859c/
+URL:https://shimokita-live.com/events/2027-01-18-reg-22859c/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29-daisy-331a7e@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270129T183000
 DTEND;TZID=Asia/Tokyo:20270129T220000
 SUMMARY:flashback（DaisyBar）

@@ -2886,6 +2886,10 @@
    ],
    "added": "2026-12-01",
    "slug": "2026-12-24-reg-3cef84",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
    "lastOk": true
   },
   {
@@ -2920,6 +2924,10 @@
    ],
    "added": "2026-12-01",
    "slug": "2026-12-26-reg-b54d84",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
    "lastOk": true
   },
   {
@@ -3110,6 +3118,10 @@
    ],
    "added": "2026-12-01",
    "slug": "2026-12-20-flowers-f424a9",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
    "lastOk": true
   },
   {
@@ -3899,6 +3911,10 @@
    ],
    "added": "2026-12-01",
    "slug": "2026-12-31-251-ad0cc6",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
    "lastOk": false
   },
   {
@@ -12828,6 +12844,897 @@
    ],
    "added": "2027-01-03",
    "slug": "2027-02-14-three-0f0b45"
+  },
+  {
+   "date": "2027-02-10",
+   "venue": "251",
+   "title": "SCAFULL KING 30th anniv.“STILL LOUD”",
+   "open": "18:00",
+   "start": "19:00",
+   "adv": 5500,
+   "note": "+1D¥700",
+   "ticket": "https://eplus.jp/sf/detail/4623790001-P0030001",
+   "lineup": [
+    "SCAFULL KING",
+    "RUDE BONES"
+   ],
+   "soldOut": true,
+   "added": "2027-01-03",
+   "slug": "2027-02-10-251-8a026d",
+   "hot": true,
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-12",
+   "venue": "251",
+   "title": "251 presents Ignition!!! ~ Special Two Man Show ~",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 3500,
+   "door": 4500,
+   "note": "+1D",
+   "ticket": "https://livepocket.jp/e/251270212",
+   "lineup": [
+    "カイジューバイミー",
+    "ロリータ18号"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-12-251-88286f",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-13",
+   "venue": "251",
+   "title": "175SC TOUR『THANK YOU FOR 30 AMAZING YEARS!』supported by FIRST DOMINO",
+   "open": "16:30",
+   "start": "17:00",
+   "adv": 3900,
+   "note": "+1D¥700",
+   "ticket": "https://eplus.jp/sf/detail/4625520001-P0030001",
+   "lineup": [
+    "175R",
+    "SKA SKA CLUB"
+   ],
+   "soldOut": true,
+   "added": "2027-01-03",
+   "slug": "2027-02-13-251-12e21e",
+   "hot": true,
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-01",
+   "venue": "holic",
+   "title": "僕らの後ろに道がある 143",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 1000,
+   "door": 1500,
+   "note": "2D別",
+   "lineup": [
+    "GRANSONIA",
+    "アイロニー",
+    "Zer0pard",
+    "Swag Flaw",
+    "MEvoke"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-01-holic-595190",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-06",
+   "venue": "holic",
+   "title": "現実と幻想の境目",
+   "open": "18:10",
+   "start": "18:30",
+   "adv": 2000,
+   "door": 2500,
+   "note": "D別",
+   "lineup": [
+    "カメレオンnight倶楽部",
+    "トトトト",
+    "Dolente",
+    "Sick the Tale",
+    "Kurashism",
+    "連峰は晴れているか"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-06-holic-493a8e",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-07",
+   "venue": "holic",
+   "title": "Diva",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 2500,
+   "door": 3000,
+   "lineup": [
+    "Honey Funny Candy",
+    "Melissa Barry",
+    "UMIRACCO",
+    "CopperRecoil"
+   ],
+   "more": true,
+   "added": "2027-01-03",
+   "slug": "2027-02-07-holic-f1b92c",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "18:30開演で帰りやすい",
+    "前売3,000円以下",
+    "キャパ約180人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "venue": "holic",
+   "title": "【4F Bar】肉声 -NIKUGOE-",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 2500,
+   "door": 3000,
+   "note": "D別",
+   "lineup": [
+    "木下僚介",
+    "FFEINE",
+    "市川虹響",
+    "わざざ"
+   ],
+   "more": true,
+   "added": "2027-01-03",
+   "slug": "2027-02-09-holic-24476f",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "19:00開演で帰りやすい",
+    "前売3,000円以下",
+    "キャパ約180人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "venue": "holic",
+   "title": "LIVEHOLIC presents. \"恋せよ男子2027\" supported by 激ロック & Skream!",
+   "open": "11:00",
+   "start": "12:00",
+   "adv": 4000,
+   "door": 5000,
+   "note": "D別・昼公演",
+   "lineup": [
+    "IneedS",
+    "Koyoi",
+    "medelu",
+    "Mellows",
+    "NEONHYPE",
+    "NEPPA",
+    "PHALUX",
+    "S",
+    "HE",
+    "Silent Blue",
+    "THE PINK MINDS",
+    "安城夢那",
+    "GAROCKTOKYO"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-11-holic-b1615f",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-12",
+   "venue": "holic",
+   "title": "黒田倫弘 XXX expanded Mix Juce TOKYO",
+   "lineup": [
+    "黒田倫弘",
+    "江草一平",
+    "生熊耕治"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-12-holic-f377ef"
+  },
+  {
+   "date": "2027-02-06",
+   "venue": "mona",
+   "title": "『うたと余白！2』",
+   "open": "11:30",
+   "start": "11:45",
+   "adv": 3000,
+   "door": 3500,
+   "note": "ドリンク代込み・昼公演",
+   "ticket": "https://www.mona-records.com/livespace/27432/",
+   "lineup": [
+    "ゆーきゃん",
+    "井上陽介(Turntable Films",
+    "Subtle Control)",
+    "Kazutoshi Lee(LAIKA DAY DREAM)",
+    "佐野史紀(SOFTTOUCH",
+    "BEDTOWN)"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-06-mona-10643b",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-11",
+   "venue": "mona",
+   "title": "Remember Records Presents.Neighbors vol.2",
+   "adv": 2700,
+   "note": "ドリンク代込み・学生¥2,200",
+   "ticket": "https://www.mona-records.com/livespace/27520/",
+   "lineup": [
+    "BONCHI",
+    "らんまん",
+    "The February",
+    "まんぷくっ",
+    "プラムラム",
+    "はいから東京",
+    "ハイエナカー"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-11-mona-c5c42f"
+  },
+  {
+   "date": "2027-01-30",
+   "venue": "livehaus",
+   "title": "CAUCUS RACE -New album 'Otherwise/Elsewise?' Release Party-",
+   "open": "12:00",
+   "start": "12:30",
+   "adv": 3000,
+   "door": 3300,
+   "note": "昼公演・当日+1D・DJ：U-1",
+   "lineup": [
+    "CAUCUS",
+    "キュビノワ (Qubinoix)"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-30-livehaus-d61c84",
+   "lastOk": true,
+   "easy": [
+    "出演2組で長すぎない",
+    "昼から始まる",
+    "前売3,000円以下",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "venue": "livehaus",
+   "title": "\"WONDER BEER #36\"",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 2500,
+   "door": 3000,
+   "note": "+1D・DJ：FIFI (POOR COW)",
+   "lineup": [
+    "THREE MINUTE MOVIE",
+    "RANGSTEEN"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-30-livehaus-1b806e",
+   "lastOk": true,
+   "easy": [
+    "出演2組で長すぎない",
+    "19:00開演で帰りやすい",
+    "前売3,000円以下",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "venue": "livehaus",
+   "title": "冬の小さな電子まつり",
+   "open": "19:15",
+   "start": "19:15",
+   "door": 2300,
+   "note": "当日のみ・+1D・DJ：マルサスクルー",
+   "ticket": "https://livehaus.jp/event/20270202-aac4c6/",
+   "lineup": [
+    "BAUKHA",
+    "TECHNIC RUNNER",
+    "ナナビット",
+    "やなぎさわまちこ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-02-livehaus-03d8ab",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "19:15開演で帰りやすい",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "venue": "livehaus",
+   "title": "NEW PLAYLIST!!",
+   "open": "11:00",
+   "start": "11:30",
+   "adv": 3000,
+   "door": 3500,
+   "note": "昼公演・学生前売¥2,500・ドリンク別",
+   "ticket": "https://livehaus.jp/event/20270206-67037f/",
+   "lineup": [
+    "アメリカンヴィンテージガール",
+    "オトハコビ",
+    "UNSER",
+    "ワンダフル放送局"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-06-livehaus-a7f693",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-06",
+   "venue": "livehaus",
+   "title": "LA LA LOVE YOU LIVE IN TOKYO 2027",
+   "adv": 5000,
+   "note": "時間未定",
+   "lineup": [
+    "LA LA LOVE YOU",
+    "The Nerdy Jugheads",
+    "upstairs"
+   ],
+   "more": true,
+   "added": "2027-01-03",
+   "slug": "2027-02-06-livehaus-58a093"
+  },
+  {
+   "date": "2027-02-11",
+   "venue": "livehaus",
+   "title": "\"MY FAVORITE SOUL\" ★18th Anniversary★ bpm free Hosted by SWING-O",
+   "open": "19:00",
+   "start": "20:00",
+   "adv": 2500,
+   "note": "ミュージックチャージ¥2,500・ゲストDJ：Shingo Takahashi",
+   "ticket": "https://livehaus.jp/event/20270211-c869b2/",
+   "lineup": [
+    "45trio",
+    "Groove ReView",
+    "SWING-O",
+    "ROCK-Tee"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-11-livehaus-37aafa",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-13",
+   "venue": "livehaus",
+   "title": "イエイエ 15th anniversary party",
+   "open": "17:00",
+   "note": "DJ：イエイエクルー",
+   "ticket": "https://livehaus.jp/event/20270213-23f0df/",
+   "lineup": [
+    "生活の設計",
+    "Magic, Drums & Love"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-13-livehaus-aa84b3",
+   "lastOk": true,
+   "easy": [
+    "出演2組で長すぎない",
+    "17:00開場で帰りやすい",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "venue": "livehaus",
+   "title": "permanent waves vol.3",
+   "open": "12:00",
+   "adv": 2800,
+   "note": "昼公演・+1D・ペアチケット¥5,000",
+   "ticket": "https://livehaus.jp/event/20270214-76f7a5/",
+   "lineup": [
+    "bergamot romance",
+    "Looisbos",
+    "persimmon",
+    "waffles"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-14-livehaus-8d2c24",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "昼から始まる",
+    "前売3,000円以下",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "venue": "livehaus",
+   "title": "『LET'S ROLL!!』〜Super Valentine Special〜",
+   "open": "18:30",
+   "start": "18:30",
+   "adv": 2800,
+   "door": 3300,
+   "note": "U28¥1,800・+1D",
+   "ticket": "https://livehaus.jp/event/20270214-61cad0/",
+   "lineup": [
+    "THE LET'S GO's",
+    "The Clovers",
+    "ジェニ・ジェニ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-14-livehaus-b735df",
+   "lastOk": true,
+   "easy": [
+    "出演3組で長すぎない",
+    "18:30開演で帰りやすい",
+    "前売3,000円以下",
+    "キャパ約90人の小さめの会場"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "venue": "reg",
+   "title": "青春謳歌 2027",
+   "open": "15:15",
+   "start": "15:45",
+   "adv": 2500,
+   "note": "20歳未満無料（ドリンク代別）",
+   "ticket": "https://giggs.eggs.mu/vzZCMfO",
+   "lineup": [
+    "一葦",
+    "Clutter Area",
+    "制服機動隊",
+    "ちゃんボーイズ",
+    "ヤマダホイハン",
+    "冷笑主義",
+    "ЯEGULUS",
+    "レトロマシンガンラバーズ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-05-reg-144af2",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-06",
+   "venue": "reg",
+   "title": "下北沢ReG pre. HELLO,NEW YEAR",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 2200,
+   "door": 2700,
+   "lineup": [
+    "MUTELESS",
+    "ミドリノキョウリュウ",
+    "Whiz",
+    "或陽",
+    "メトロチケット"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-06-reg-798b06",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-07",
+   "venue": "reg",
+   "title": "ReG presents 歌声が届くまで ～新春 全組バンドセットSP～",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 2700,
+   "door": 3300,
+   "note": "全組バンドセット",
+   "ticket": "https://tiget.net/events/529443",
+   "lineup": [
+    "海羽",
+    "さわりさ",
+    "churi",
+    "結芽乃"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-07-reg-d4d7c4",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "18:30開演で帰りやすい",
+    "前売3,000円以下"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "venue": "reg",
+   "title": "新音喜祭",
+   "open": "17:30",
+   "start": "18:00",
+   "adv": 2027,
+   "door": 2527,
+   "note": "ドリンク¥673",
+   "lineup": [
+    "ミヤマヨメナ",
+    "カワイ遥",
+    "TOMOKO",
+    "サマーフラストレーション",
+    "ガダラピック",
+    "LAICA"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-08-reg-2507e0",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-09",
+   "venue": "reg",
+   "title": "ハピコレ!!12th Anniversary!! ハピコレ!!CIRCUIT 2027",
+   "open": "12:00",
+   "start": "12:30",
+   "adv": 5500,
+   "door": 6500,
+   "note": "4会場サーキット・リストバンド交換はMOSAiC",
+   "ticket": "https://livepocket.jp/e/hapikore2027",
+   "lineup": [
+    "82回目の終身刑",
+    "S",
+    "HE",
+    "icontinew",
+    "ジョナゴールド",
+    "yesAND",
+    "Hakumay",
+    "unSea",
+    "Finally",
+    "天野なつ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-09-reg-0bca70",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-10",
+   "venue": "reg",
+   "title": "ぽこた誕生日2日前LIVE",
+   "open": "18:00",
+   "start": "18:30",
+   "note": "ワンマン",
+   "ticket": "https://tiget.net/events/520660",
+   "lineup": [
+    "ぽこた"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-10-reg-376611",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-11",
+   "venue": "reg",
+   "title": "ぽこた誕生日前日BAND LIVE",
+   "open": "17:30",
+   "start": "18:00",
+   "adv": 4300,
+   "note": "ワンマン",
+   "ticket": "https://tiget.net/events/520661",
+   "lineup": [
+    "ぽこた"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-11-reg-4ff029",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-12",
+   "venue": "reg",
+   "title": "じじい生誕祭AC LIVE",
+   "open": "18:30",
+   "start": "19:00",
+   "note": "ワンマン",
+   "ticket": "https://tiget.net/events/520664",
+   "lineup": [
+    "ぽこた"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-12-reg-4fc387",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-13",
+   "venue": "reg",
+   "title": "G-ROCK PARTY vol.33",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 3500,
+   "note": "女性¥2,000・高校生以下無料・ドリンク別",
+   "ticket": "https://tiget.net/events/541567",
+   "lineup": [
+    "HONEYBEE",
+    "小原涼",
+    "LYL",
+    "Qtwins",
+    "リストネコ",
+    "THE+BETH"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-13-reg-13909e",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-14",
+   "venue": "reg",
+   "title": "メメちゃんの宣戦布告vol.19 DAY1",
+   "open": "17:30",
+   "start": "18:00",
+   "adv": 2500,
+   "door": 3000,
+   "lineup": [
+    "メメ",
+    "THE SIPPERS",
+    "ドミナンラーフ",
+    "ネオンと無重力",
+    "ふれふら"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-14-reg-43af59",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-16",
+   "venue": "reg",
+   "title": "Mrs.シラストーム × RéG Presents \"アケマシテハ改\"",
+   "open": "16:30",
+   "start": "17:00",
+   "adv": 2000,
+   "door": 2500,
+   "lineup": [
+    "Mrs.シラストーム",
+    "Vertical Climb Roll",
+    "stay crows",
+    "Kudos Vein",
+    "たきまこと"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-16-reg-3b56a4",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-17",
+   "venue": "reg",
+   "title": "ASH FRAST NEXT LIVE FORM「NOBODY CHAINS」\"BATTLE Edition 40min\"",
+   "open": "12:30",
+   "start": "13:00",
+   "adv": 3000,
+   "door": 3500,
+   "note": "昼公演",
+   "ticket": "https://tiget.net/events/549545",
+   "lineup": [
+    "ASH FRAST",
+    "82回目の終身刑",
+    "ハヂチ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-17-reg-b8e7f7",
+   "lastOk": true,
+   "easy": [
+    "出演3組で長すぎない",
+    "昼から始まる",
+    "前売3,000円以下"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "venue": "reg",
+   "title": "福山沙織 20th Anniversary 3DAYS ONE-MAN「Still Still Singing」",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 5000,
+   "door": 5500,
+   "note": "ワンマン（バンドセット）",
+   "ticket": "https://livepocket.jp/e/ori-day03",
+   "lineup": [
+    "福山沙織"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-17-reg-a772db",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-18",
+   "venue": "reg",
+   "title": "ラストアキメネス 1st ONEMAN LIVE「言葉の呪縛が溶けるまで」",
+   "open": "18:30",
+   "start": "19:00",
+   "adv": 2500,
+   "note": "学割¥1,500・ドリンク別",
+   "ticket": "https://giggs.eggs.mu/vwTlvNR",
+   "lineup": [
+    "ラストアキメネス",
+    "メルサージ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-18-reg-22859c",
+   "lastOk": true,
+   "easy": [
+    "出演2組で長すぎない",
+    "19:00開演で帰りやすい",
+    "前売3,000円以下"
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "venue": "reg",
+   "title": "GALAXY vol.4",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 2300,
+   "door": 2800,
+   "note": "学生前売¥1,200",
+   "lineup": [
+    "DIXON",
+    "akailull",
+    "Rocko",
+    "NEWSTART",
+    "TRIΣH∅LA³"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-19-reg-e9682b",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-20",
+   "venue": "reg",
+   "title": "MONSTER PARADE Vol.132",
+   "open": "18:15",
+   "start": "18:45",
+   "adv": 2500,
+   "door": 3000,
+   "ticket": "https://tiget.net/events/548748",
+   "lineup": [
+    "愛沢絢夏",
+    "小原涼",
+    "夏井さら",
+    "Kanae",
+    "智子"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-20-reg-c5a373",
+   "hot": true,
+   "hotBy": [
+    "小原涼"
+   ],
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-21",
+   "venue": "reg",
+   "title": "キュートなだけじゃ終わらせない！ Make ROCUTE Sound The Winter",
+   "open": "18:00",
+   "start": "18:30",
+   "adv": 2200,
+   "door": 2700,
+   "lineup": [
+    "ヨイメロメイト",
+    "KiDULT",
+    "アイドルバンド(仮)",
+    "イルミナス"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-21-reg-8508eb",
+   "lastOk": true,
+   "easy": [
+    "出演4組で長すぎない",
+    "18:30開演で帰りやすい",
+    "前売3,000円以下"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "venue": "reg",
+   "title": "SOULBEAT",
+   "open": "17:45",
+   "start": "18:15",
+   "adv": 3000,
+   "door": 3500,
+   "ticket": "https://giggs.eggs.mu/vAmByjK",
+   "lineup": [
+    "The Poraliscope",
+    "THIS VERY DAY",
+    "水谷駿",
+    "ロカンダルコール",
+    "Kudos Vein"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-22-reg-7989d3",
+   "hot": true,
+   "hotBy": [
+    "The Poraliscope"
+   ],
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-24",
+   "venue": "reg",
+   "title": "SHIMOKITA ROCK BEAT vol.7",
+   "open": "15:30",
+   "start": "16:00",
+   "adv": 2200,
+   "door": 2700,
+   "lineup": [
+    "ボトルメール",
+    "ARUKUHOLE",
+    "Mr.Freiheit",
+    "Friday Union",
+    "THEトリオ製麺",
+    "星の旅人"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-24-reg-8075ae",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-25",
+   "venue": "reg",
+   "title": "RéG presents SOUND CONNECT",
+   "open": "17:30",
+   "start": "18:00",
+   "adv": 2500,
+   "door": 3000,
+   "ticket": "https://tiget.net/events/542926",
+   "lineup": [
+    "HUSKY05",
+    "Qalma",
+    "雨ノ寂",
+    "SHE IS LIGHT",
+    "NEONHYPE"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-01-25-reg-5f3f06",
+   "lastOk": true
+  },
+  {
+   "date": "2027-01-31",
+   "venue": "reg",
+   "title": "LUCY SHOW ―AFTER― Shout, Speed, Shake Your Memories",
+   "open": "14:30",
+   "start": "15:00",
+   "adv": 9500,
+   "note": "2回公演（2部 OPEN18:00/START18:30）・1D込み",
+   "ticket": "https://lucyshow-after.com/",
+   "lineup": [
+    "Lucy"
+   ],
+   "soldOut": true,
+   "added": "2027-01-03",
+   "slug": "2027-01-31-reg-8c1f99",
+   "hot": true,
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-05",
+   "venue": "shangrila",
+   "title": "ONE ON ONE",
+   "open": "18:00",
+   "start": "18:45",
+   "adv": 4500,
+   "note": "1D¥700別",
+   "ticket": "https://livepocket.jp/e/35w5o",
+   "lineup": [
+    "アルステイク",
+    "時速36㎞",
+    "ペルシカリア"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-05-shangrila-1d4c39",
+   "lastOk": true
+  },
+  {
+   "date": "2027-02-11",
+   "venue": "shangrila",
+   "title": "Shangri-LA ONEMAN TOUR -東名阪-",
+   "open": "17:00",
+   "start": "17:30",
+   "adv": 2980,
+   "note": "ワンマン・一般A¥2,980/手売B¥2,000・1D¥700別",
+   "ticket": "https://ticketdive.com/event/MpUFTeY6TR0vEl6zyvP2",
+   "lineup": [
+    "スパンコールグッドタイムズ"
+   ],
+   "added": "2027-01-03",
+   "slug": "2027-02-11-shangrila-0e0b76",
+   "lastOk": true
   }
  ],
  "genres": {
@@ -15992,6 +16899,17 @@
    ],
    "src": "now"
   },
+  "夏井さら": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.61,
+   "via": [
+    "愛沢絢夏",
+    "小原涼",
+    "momoca"
+   ],
+   "src": "now"
+  },
   "Kasabuta": {
    "g": "rock",
    "h": 1,
@@ -16209,6 +17127,16 @@
    "via": [
     "BOMB FACTORY",
     "PET"
+   ],
+   "src": "now"
+  },
+  "智子": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.71,
+   "via": [
+    "小原涼",
+    "愛沢絢夏"
    ],
    "src": "now"
   },
@@ -16614,6 +17542,16 @@
    ],
    "src": "now"
   },
+  "生活の設計": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.89,
+   "via": [
+    "砂の壁",
+    "Magic, Drums & Love"
+   ],
+   "src": "now"
+  },
   "HiJAXX": {
    "g": "alt",
    "h": 1,
@@ -16734,9 +17672,10 @@
   "海羽": {
    "g": "pop",
    "h": 1,
-   "c": 0.67,
+   "c": 1,
    "via": [
-    "ラナメリサ"
+    "ラナメリサ",
+    "churi"
    ],
    "src": "now"
   },
@@ -17603,6 +18542,107 @@
    ],
    "src": "now"
   },
+  "THE PINK MINDS": {
+   "g": "idol",
+   "h": 1,
+   "c": 0.53,
+   "via": [],
+   "src": "both"
+  },
+  "オトハコビ": {
+   "g": "rock",
+   "h": 1,
+   "c": 0.67,
+   "via": [
+    "アメリカンヴィンテージガール",
+    "UNSER"
+   ],
+   "src": "now"
+  },
+  "ワンダフル放送局": {
+   "g": "rock",
+   "h": 1,
+   "c": 0.67,
+   "via": [
+    "アメリカンヴィンテージガール",
+    "UNSER"
+   ],
+   "src": "now"
+  },
+  "さわりさ": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.67,
+   "via": [
+    "churi"
+   ],
+   "src": "now"
+  },
+  "結芽乃": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.67,
+   "via": [
+    "churi"
+   ],
+   "src": "now"
+  },
+  "THE SIPPERS": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.5,
+   "via": [
+    "メメ"
+   ],
+   "src": "now"
+  },
+  "ドミナンラーフ": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.5,
+   "via": [
+    "メメ"
+   ],
+   "src": "now"
+  },
+  "ネオンと無重力": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.5,
+   "via": [
+    "メメ"
+   ],
+   "src": "now"
+  },
+  "ふれふら": {
+   "g": "pop",
+   "h": 1,
+   "c": 0.5,
+   "via": [
+    "メメ"
+   ],
+   "src": "now"
+  },
+  "ハヂチ": {
+   "g": "rock",
+   "h": 1,
+   "c": 1,
+   "via": [
+    "ASH FRAST",
+    "82回目の終身刑"
+   ],
+   "src": "now"
+  },
+  "Kanae": {
+   "g": "pop",
+   "h": 1,
+   "c": 1,
+   "via": [
+    "愛沢絢夏",
+    "小原涼"
+   ],
+   "src": "now"
+  },
   "ROY Limited GIRLFRIEND": {
    "g": "idol",
    "h": 1,
@@ -17653,13 +18693,6 @@
    "src": "past"
   },
   "唯美人形": {
-   "g": "idol",
-   "h": 1,
-   "c": 0.66,
-   "via": [],
-   "src": "past"
-  },
-  "THE PINK MINDS": {
    "g": "idol",
    "h": 1,
    "c": 0.66,
@@ -17840,6 +18873,15 @@
    ],
    "src": "now"
   },
+  "ラストアキメネス": {
+   "g": "alt",
+   "h": 2,
+   "c": 0.6,
+   "via": [
+    "メルサージ"
+   ],
+   "src": "now"
+  },
   "人工天国": {
    "g": "rock",
    "h": 2,
@@ -17878,9 +18920,11 @@
   "√novA": "b-279b5118",
   "0mg": "0mg",
   "17 hours": "17-hours",
+  "175R": "175r",
   "2＆": "b-5b4ace73",
   "2xFE": "2xfe",
   "3markets[ ]": "3markets",
+  "45trio": "45trio",
   "4clutch": "4clutch",
   "54NUDE HONEYS": "54nude-honeys",
   "5th element will": "5th-element-will",
@@ -17903,6 +18947,7 @@
   "AiliceNoa": "ailicenoa",
   "Aivery": "aivery",
   "Akago hims": "akago-hims",
+  "akailull": "akailull",
   "AKARA": "akara",
   "Akari Dritschler": "akari-dritschler",
   "akebono": "akebono",
@@ -17964,13 +19009,16 @@
   "BAND merry.": "band-merry",
   "barberノーブル": "b-45f982b8",
   "BAREBONES": "barebones",
+  "BAUKHA": "baukha",
   "bay satoh": "bay-satoh",
   "bay-b": "bay-b",
   "bed": "bed",
+  "BEDTOWN)": "bedtown",
   "Beehive": "beehive",
   "BELLRING少女ハート": "b-839943f5",
   "bene": "bene",
   "Bentham": "bentham",
+  "bergamot romance": "bergamot-romance",
   "BIG MOUSE GLORY": "big-mouse-glory",
   "Billi": "billi",
   "Black Leech": "black-leech",
@@ -17986,6 +19034,7 @@
   "bocca": "bocca",
   "BOMB FACTORY": "bomb-factory",
   "Bon Kuhara": "bon-kuhara",
+  "BONCHI": "bonchi",
   "Bone Hair Neck": "bone-hair-neck",
   "Boogeyman": "boogeyman",
   "Boogie(JILUKA)": "boogie-jiluka",
@@ -18019,6 +19068,7 @@
   "castor": "castor",
   "CATSBIRD": "catsbird",
   "cattle": "cattle",
+  "CAUCUS": "caucus",
   "Cera": "cera",
   "Chalca": "chalca",
   "Chambers": "chambers",
@@ -18042,6 +19092,7 @@
   "COOL FOOL": "cool-fool",
   "CoolRuins": "coolruins",
   "coove": "coove",
+  "CopperRecoil": "copperrecoil",
   "cotan.": "cotan",
   "Crab 蟹 Club": "b-a17c0745",
   "CRZCRZ": "crzcrz",
@@ -18086,8 +19137,10 @@
   "Dirt Copy": "dirt-copy",
   "Dirty Rogues": "dirty-rogues",
   "DISCO!!": "disco",
+  "DIXON": "dixon",
   "DJ後藤まりこ": "b-8bcf7ee7",
   "DOGO": "dogo",
+  "Dolente": "dolente",
   "Doxie": "doxie",
   "Dr.VENUS": "dr-venus",
   "Drawry.": "drawry",
@@ -18123,8 +19176,10 @@
   "fazeer era（band set）": "b-da833811",
   "Fennel": "fennel",
   "Ferri-Chrome": "ferri-chrome",
+  "FFEINE": "ffeine",
   "Filmland": "filmland",
   "final wash?": "final-wash",
+  "Finally": "finally",
   "FINDER WILL KARTE": "finder-will-karte",
   "Fine,Great": "fine-great",
   "FIVE STATE DRIVE": "five-state-drive",
@@ -18145,6 +19200,7 @@
   "FREOLI": "freoli",
   "Frerious": "frerious",
   "FRETBUZZ": "fretbuzz",
+  "Friday Union": "friday-union",
   "Fried Banana Shop": "fried-banana-shop",
   "from to 01": "from-to-01",
   "fromm.": "fromm",
@@ -18158,6 +19214,7 @@
   "gallop circus": "gallop-circus",
   "GANGDEMIC": "gangdemic",
   "Garanbo": "garanbo",
+  "GAROCKTOKYO": "garocktokyo",
   "GeGeGe": "gegege",
   "Gemüse": "b-7a56850f",
   "GEN": "gen",
@@ -18175,6 +19232,7 @@
   "GOOD4NOTHING": "good4nothing",
   "Gordon": "gordon",
   "GRACE": "grace",
+  "GRANSONIA": "gransonia",
   "grating": "grating",
   "grating hunny": "grating-hunny",
   "GREAT MONKEYS": "great-monkeys",
@@ -18182,6 +19240,7 @@
   "GREEN MILK FROM THE PLANET ORANGE": "green-milk-from-the-planet-orange-90d24f7e",
   "Griev fib": "griev-fib",
   "Groggy-Froggy": "groggy-froggy",
+  "Groove ReView": "groove-review",
   "group_inou": "group-inou",
   "Grow Notes": "grow-notes",
   "Gum-9": "gum-9",
@@ -18192,6 +19251,7 @@
   "haguwanemui": "haguwanemui",
   "HAJIMETAL(mezcolanza)": "hajimetal-mezcolanza",
   "Hajō": "b-1f6ce538",
+  "Hakumay": "hakumay",
   "HALATION": "halation",
   "Half time Old": "half-time-old",
   "Hammersmark": "hammersmark",
@@ -18200,6 +19260,7 @@
   "hatenasign": "hatenasign",
   "HAWAIIAN6": "hawaiian6",
   "Hayato & His Brand New Beats": "hayato-his-brand-new-beats",
+  "HE": "he",
   "HEAVYMETALTHUNDER!!!": "heavymetalthunder",
   "HERE": "here",
   "HERT RATE QUEEN": "hert-rate-queen",
@@ -18215,6 +19276,8 @@
   "HOGO地球": "b-aea9b630",
   "Hold my beer": "hold-my-beer",
   "Homie Homicide": "homie-homicide",
+  "Honey Funny Candy": "honey-funny-candy",
+  "HONEYBEE": "honeybee",
   "HotDogBuddyBuddy": "hotdogbuddybuddy",
   "hotspring": "hotspring",
   "HOTSQUALL": "hotsquall",
@@ -18236,6 +19299,7 @@
   "indoor cats.": "indoor-cats",
   "Indus&Rocks": "indus-rocks",
   "INE-G": "ine-g",
+  "IneedS": "ineeds",
   "INSPIRE": "inspire",
   "io": "io",
   "irienchy": "irienchy",
@@ -18263,6 +19327,7 @@
   "kalmia": "kalmia",
   "KAMO": "kamo",
   "kamuri as SUWAMPTHING": "kamuri-as-suwampthing",
+  "Kanae": "kanae",
   "KANANOFU": "kananofu",
   "Kaoru": "kaoru",
   "kasabuta": "kasabuta",
@@ -18270,10 +19335,12 @@
   "katouchhiro": "katouchhiro",
   "Kawaru Gawaru": "kawaru-gawaru",
   "KAWAUSO NIGHT QUESTION...?": "kawauso-night-question",
+  "Kazutoshi Lee(LAIKA DAY DREAM)": "kazutoshi-lee-laika-day-dream",
   "Keeshond": "keeshond",
   "Keme with 宮下広輔": "b-9991953c",
   "KEROSENE 454": "kerosene-454",
   "Khamai Leon": "khamai-leon",
+  "KiDULT": "kidult",
   "kienai": "kienai",
   "kijō no kūron": "b-ffcd6c5e",
   "KIKO": "kiko",
@@ -18296,16 +19363,19 @@
   "KOMAGOME": "komagome",
   "KOMOREBI": "komorebi",
   "KONCOS": "koncos",
+  "Koyoi": "koyoi",
   "Kudos Vein": "kudos-vein",
   "kurage": "kurage",
   "Kurashism": "kurashism",
   "Kuu Craft": "kuu-craft",
   "kyon": "kyon",
+  "LA LA LOVE YOU": "la-la-love-you",
   "LA SEÑAS": "b-5ac93d6e",
   "LA ZOOTiES": "la-zooties",
   "Laget's Jam": "laget-s-jam",
   "Laget's Jam Stack": "laget-s-jam-stack",
   "Laica": "laica",
+  "LAICA": "laica-f04b89e2",
   "Lana": "lana",
   "Lanaruta": "lanaruta",
   "LAND SMITH": "land-smith",
@@ -18336,6 +19406,7 @@
   "LoFi Resist": "lofi-resist",
   "Logic for Girls": "logic-for-girls",
   "LONELY BABY DOLL": "lonely-baby-doll",
+  "Looisbos": "looisbos",
   "Loojy": "loojy",
   "Look back": "look-back",
   "LOOLOWNINGEN & THE FAR EAST IDIOTS": "loolowningen-the-far-east-idiots",
@@ -18350,7 +19421,8 @@
   "Lowly pops": "lowly-pops",
   "Lu.veluloom": "lu-veluloom",
   "Lu’Louise": "b-a3a55fcf",
-  "LUCY": "lucy",
+  "Lucy": "lucy",
+  "LUCY": "lucy-f1eb7d15",
   "LUDENS": "ludens",
   "lulu's": "lulu-s",
   "Lunark": "lunark",
@@ -18359,6 +19431,7 @@
   "Luv Sheep": "luv-sheep",
   "LUVPOLIS": "luvpolis",
   "Lux pipe": "lux-pipe",
+  "LYL": "lyl",
   "Lynx": "lynx",
   "M.E.C.": "m-e-c",
   "mabuta": "mabuta",
@@ -18388,9 +19461,12 @@
   "MAYSON's PARTY": "mayson-s-party",
   "MCあんにゅ": "b-985b060a",
   "me and the guitar": "me-and-the-guitar",
+  "medelu": "medelu",
   "MEGA X": "mega-x",
   "mele": "mele",
+  "Melissa Barry": "melissa-barry",
   "mellow fellow": "mellow-fellow",
+  "Mellows": "mellows",
   "Melltaku": "melltaku",
   "memekurage": "memekurage",
   "mementoa": "mementoa",
@@ -18398,6 +19474,7 @@
   "MEOWMEW": "meowmew",
   "Mercy Woodpecker": "mercy-woodpecker",
   "meteorite": "meteorite",
+  "MEvoke": "mevoke",
   "mevv": "mevv",
   "Michi Nakano": "michi-nakano",
   "micoto": "micoto",
@@ -18426,6 +19503,8 @@
   "MOTAHEAD": "motahead",
   "MOZU": "mozu",
   "Mozuis(アコースティック)": "b-b5516c5a",
+  "Mr.Freiheit": "mr-freiheit",
+  "Mrs.シラストーム": "b-24f9dd21",
   "Ms.RAINY": "ms-rainy",
   "Muddy/Unique": "muddy-unique",
   "müde": "b-9e70b3dc",
@@ -18433,6 +19512,7 @@
   "Mumbia Y Sus Candelosos": "mumbia-y-sus-candelosos",
   "MUMUMU": "mumumu",
   "MUSHS": "mushs",
+  "MUTELESS": "muteless",
   "myojou": "myojou",
   "mzsraz": "mzsraz",
   "mzsrz (弾き語りSET)": "b-afd2ad96",
@@ -18454,6 +19534,7 @@
   "Nemesilly": "nemesilly",
   "Nemurimachi": "nemurimachi",
   "NENEIS": "neneis",
+  "NEONHYPE": "neonhype",
   "NEPPA": "neppa",
   "nerdneko": "nerdneko",
   "NERMALS": "nermals",
@@ -18461,6 +19542,7 @@
   "NERUVAINA": "neruvaina",
   "nett!": "nett",
   "Newspeak": "newspeak",
+  "NEWSTART": "newstart",
   "NEWT": "newt",
   "NIGHT NARROW": "night-narrow",
   "night roomers": "night-roomers",
@@ -18533,6 +19615,7 @@
   "PENPALS": "penpals",
   "persimmon": "persimmon",
   "PET": "pet",
+  "PHALUX": "phalux",
   "Phantom Style": "phantom-style",
   "Pingpong Pearl": "pingpong-pearl",
   "Pink Love Cadillac": "pink-love-cadillac",
@@ -18552,6 +19635,7 @@
   "PUREMOROH": "puremoroh",
   "PUREMORPH": "puremorph",
   "PURPLE BUBBLE": "purple-bubble",
+  "Qalma": "qalma",
   "QLEPALETTE": "qlepalette",
   "Qoodow": "qoodow",
   "Qoonelu": "qoonelu",
@@ -18567,6 +19651,7 @@
   "RAISE A FLAG": "raise-a-flag",
   "RAKUSEN": "rakusen",
   "Ramblamp": "ramblamp",
+  "RANGSTEEN": "rangsteen",
   "RAW LIFES": "raw-lifes",
   "Raylowgh": "raylowgh",
   "Re:chol": "re-chol",
@@ -18595,6 +19680,7 @@
   "RISK Hedge": "risk-hedge",
   "Ritomo": "ritomo",
   "ROCK DEMOCRACY": "rock-democracy",
+  "ROCK-Tee": "rock-tee",
   "RockDemocracy(弾き語り)": "b-8ae30796",
   "ROCKISM": "rockism",
   "Rocko": "rocko",
@@ -18603,11 +19689,13 @@
   "Roronuph": "roronuph",
   "ROY": "roy",
   "Rubresist": "rubresist",
+  "RUDE BONES": "rude-bones",
   "RUKAニキ": "b-5274b955",
   "Rummy Nose Tetra": "rummy-nose-tetra",
   "RUSSIA GROUP": "russia-group",
   "RUSTYROUGE": "rustyrouge",
   "Ryuju Tanoue(w.a.u)": "ryuju-tanoue-w-a-u",
+  "S": "s-02aa629c",
   "SABANNAMAN": "sabannaman",
   "SABOTAGE": "sabotage",
   "sadchelsea": "sadchelsea",
@@ -18619,6 +19707,7 @@
   "Sames_are_Lame": "sames-are-lame",
   "Sar mo waits": "sar-mo-waits",
   "SAX CATS": "sax-cats",
+  "SCAFULL KING": "scafull-king",
   "SCOOBIE DO": "scoobie-do",
   "scooter akko": "scooter-akko",
   "SCREAMiN MUMMY CAT": "screamin-mummy-cat",
@@ -18652,9 +19741,11 @@
   "SideWays": "sideways",
   "sidewynder": "sidewynder",
   "Sigma-T": "sigma-t",
+  "Silent Blue": "silent-blue",
   "singularity": "singularity",
   "Sink Blue": "sink-blue",
   "Sissylamp": "sissylamp",
+  "SKA SKA CLUB": "ska-ska-club",
   "SKINHEAD GIRL": "skinhead-girl",
   "skool shutter": "skool-shutter",
   "SLAY's LINE.": "slay-s-line",
@@ -18679,7 +19770,9 @@
   "Stack Sar": "stack-sar",
   "Stain hung over": "stain-hung-over",
   "STANCE PUNKS": "stance-punks",
+  "stay crows": "stay-crows",
   "STRAIGHT BACK FORWARD": "straight-back-forward",
+  "Subtle Control)": "subtle-control",
   "sue": "sue",
   "SuiseiNoboAz": "suiseinoboaz",
   "Sun Stripe": "sun-stripe",
@@ -18691,6 +19784,7 @@
   "SUZZY(OLEDICKFOGGY)": "suzzy-oledickfoggy",
   "Swag Flaw": "swag-flaw",
   "sweatpool": "sweatpool",
+  "SWING-O": "swing-o",
   "switch board": "switch-board",
   "SYAYOS": "syayos",
   "syqsyq": "syqsyq",
@@ -18704,6 +19798,7 @@
   "taste the hack": "taste-the-hack",
   "TatsuyaNakamura": "tatsuyanakamura",
   "Tattletale": "tattletale",
+  "TECHNIC RUNNER": "technic-runner",
   "teiichi": "teiichi",
   "The 2 moon": "the-2-moon",
   "THE ALTO": "the-alto",
@@ -18716,8 +19811,10 @@
   "the C&C": "the-c-c",
   "The Cheserasera": "the-cheserasera",
   "THE CHINA WIFE MOTORS": "the-china-wife-motors",
+  "The Clovers": "the-clovers",
   "THE COMPROMISE": "the-compromise",
   "THE DEAD PAN SPEAKERS": "the-dead-pan-speakers",
+  "The February": "the-february",
   "THE FLAGRANCE": "the-flagrance",
   "the Floppy-Pinkies": "the-floppy-pinkies",
   "The Folie Phantom": "the-folie-phantom",
@@ -18739,8 +19836,10 @@
   "THE METRON": "the-metron",
   "THE MOLICE": "the-molice",
   "The Moratorium": "the-moratorium",
+  "The Nerdy Jugheads": "the-nerdy-jugheads",
   "THE NUGGETS": "the-nuggets",
   "The Peace": "the-peace",
+  "THE PINK MINDS": "the-pink-minds",
   "The Poraliscope": "the-poraliscope",
   "The Psychedelic Mars": "the-psychedelic-mars",
   "THE RAPTOLS": "the-raptols",
@@ -18754,6 +19853,7 @@
   "THE SENSATIONS": "the-sensations",
   "The Shady": "the-shady",
   "THE SICKRET": "the-sickret",
+  "THE SIPPERS": "the-sippers",
   "THE SPANISH BARROW'IN GUITAR": "the-spanish-barrow-in-guitar",
   "THE TAROS": "the-taros",
   "THE TOWER": "the-tower",
@@ -18768,6 +19868,7 @@
   "THE だいじょぶズ": "b-452d9f9e",
   "THE ティバ": "b-0f662fa6",
   "the ルーズターズ": "b-6a62365c",
+  "THE+BETH": "the-beth",
   "THE⭐︎CASKETS!!!": "b-5115e281",
   "Theatre Brook": "theatre-brook",
   "TheCanbellz": "thecanbellz",
@@ -18775,11 +19876,13 @@
   "Theo Mizú & Banda": "b-e57a9870",
   "THETRAINTRAINS": "thetraintrains",
   "theトラウツ": "b-e4afdb81",
+  "THEトリオ製麺": "b-b817cc0b",
   "Theゆうたろう": "b-87f5e512",
   "THE抱きしめるズ": "b-9288ae30",
   "TheΣ": "b-b8a1f37c",
   "Thiiird Place": "thiiird-place",
   "THIS VERY DAY": "this-very-day",
+  "THREE MINUTE MOVIE": "three-minute-movie",
   "THREE RING CIRCUS": "three-ring-circus",
   "THUNDERROADS": "thunderroads",
   "THURSDAY’S YOUTH": "b-0d2b865d",
@@ -18791,6 +19894,7 @@
   "Tomb’sTone": "b-0ed20851",
   "TOMMY (BOY)": "tommy-boy",
   "Tomoe": "tomoe",
+  "TOMOKO": "tomoko",
   "tomoya.(from kuvre.)": "tomoya-from-kuvre",
   "tonerico": "tonerico",
   "TONY & GG ININDERS": "tony-gg-ininders",
@@ -18806,6 +19910,7 @@
   "Trash Of Acorn": "trash-of-acorn",
   "tricot -Instrumental-": "tricot-instrumental",
   "TRIO LOS GATOS": "trio-los-gatos",
+  "TRIΣH∅LA³": "b-0f0b80a8",
   "TSR(Psychobilly Japan)": "tsr-psychobilly-japan",
   "Tsubasa Kurakami": "tsubasa-kurakami",
   "Tuberoe’s": "b-9a6e2b5f",
@@ -18816,13 +19921,16 @@
   "U-zhaan": "u-zhaan",
   "UG MAN": "ug-man",
   "umineco": "umineco",
+  "UMIRACCO": "umiracco",
   "un": "un",
   "Unas": "unas",
   "Under Rock": "under-rock",
   "Unfinished": "unfinished",
   "unhope": "unhope",
   "UNLiMiTED": "unlimited",
+  "unSea": "unsea",
   "UNSER": "unser",
+  "upstairs": "upstairs",
   "Urban escape": "urban-escape",
   "urei": "urei",
   "UtaKata": "utakata",
@@ -18845,6 +19953,7 @@
   "voyager": "voyager",
   "VYBE": "vybe",
   "W.C.R": "w-c-r",
+  "waffles": "waffles",
   "wagamama": "wagamama",
   "Walm": "walm",
   "wanbed": "wanbed",
@@ -18857,6 +19966,7 @@
   "WELL DONE SABOTAGE": "well-done-sabotage",
   "white octopus": "white-octopus",
   "Whitebait": "whitebait",
+  "Whiz": "whiz",
   "Whoomee": "whoomee",
   "wilberry": "wilberry",
   "Wisteria": "wisteria",
@@ -18870,6 +19980,7 @@
   "Y∀KiN": "b-8c707f07",
   "YAPOOL": "yapool",
   "Yebab": "yebab",
+  "yesAND": "yesand",
   "yokocima": "yokocima",
   "YOLON": "yolon",
   "yoog": "yoog",
@@ -18887,12 +19998,14 @@
   "yurumi": "yurumi",
   "yuta ozaki": "yuta-ozaki",
   "Yuto Yun Yunkers": "yuto-yun-yunkers",
+  "Zer0pard": "zer0pard",
   "ZERO-GRAVITY": "zero-gravity",
   "ZIPPYS": "zippys",
   "ZOOKEEPER": "zookeeper",
   "アイオモイ": "b-b055d47d",
   "あいか:クラブ": "b-cfce0177",
   "アイジロ。": "b-184911e9",
+  "アイドルバンド(仮)": "b-209f8e97",
   "あいはなゆま": "b-7c7efebb",
   "アイロニー": "b-4419dfd3",
   "アオギリ": "b-c8df5abd",
@@ -18909,6 +20022,7 @@
   "アモロゼシア": "b-f9e6c6d0",
   "アリキタリの優鬱": "b-cf2839fa",
   "アルガシュンスケ": "b-9c2153b3",
+  "アルステイク": "b-7d4ab2c9",
   "あるた(あいか:クラブ)": "b-ffafa6fb",
   "アルタノジス": "b-9f84a1d5",
   "アルル": "b-31fa9b8b",
@@ -18954,13 +20068,16 @@
   "オクマサハル": "b-bae668d5",
   "おシャベリな感情": "b-26c74acd",
   "おとなりにぎんが計画": "b-24a5f039",
+  "オトハコビ": "b-40281808",
   "オレンジの街": "b-520ca1dc",
+  "カイジューバイミー": "b-012bccdf",
   "かいせい(エンドクレジット)": "b-02b650aa",
   "カウントスリー": "b-8e9e54ae",
   "カジヒデキ": "b-619b1916",
   "かずき山盛り": "b-1f2bd43c",
   "カズミナナ": "b-4b3689d8",
   "かたこと": "b-c597c4f4",
+  "ガダラピック": "b-a6d750f1",
   "カトウマサタカ": "b-d2680189",
   "カトウマサタカANDダイアトニックス": "b-c76b0f78",
   "カドマチ": "b-45add4a9",
@@ -18978,6 +20095,7 @@
   "から探し": "b-34f947a2",
   "カレンちゃん生誕バンド": "b-49ad4f9a",
   "ガロ": "b-9a958635",
+  "カワイ遥": "b-09e35c93",
   "かんぺきな星": "b-de0467e1",
   "キキ・エディ": "b-404e032c",
   "キキレイレイ": "b-4dbf0e53",
@@ -18988,6 +20106,7 @@
   "キムラ": "b-6f95ed76",
   "キャプテンクーコッチ": "b-abddf765",
   "キュニコ": "b-8cb30e03",
+  "キュビノワ (Qubinoix)": "b-05404f67",
   "キングサリ": "b-c713058d",
   "くぐり": "b-e26a2122",
   "クジラ夜の街": "b-2ec83f94",
@@ -19032,17 +20151,20 @@
   "サトウタイジ": "b-87370eea",
   "サトシ": "b-dc67bf52",
   "サトヨシ(BIG MOUSE GLORY)": "b-dfb39140",
+  "サマーフラストレーション": "b-e5ffe56f",
   "さめさめバンド": "b-d42a3ca4",
   "さゆに!": "b-e018a72e",
   "サヨナカ": "b-ed5c5cce",
   "さよならステイチューン": "b-7f4c7516",
   "さらば帝国": "b-a35d8e7a",
+  "さわりさ": "b-d164017b",
   "サンカクスイ": "b-e1852703",
   "サンキュー": "b-a1a559bf",
   "サンサロサンセット": "b-5dafb301",
   "サンズ": "b-3efe7cf0",
   "サンドウ(そよ風1万発)": "b-10212dbe",
   "ジ・エンプティ": "b-6e389513",
+  "ジェニ・ジェニ": "b-1ba7f4c0",
   "ジェニジェニ": "b-7e95098a",
   "シシジュウロク": "b-c18fd069",
   "シトリン": "b-1eb16a07",
@@ -19056,6 +20178,7 @@
   "しゅう(from to 01)": "b-0b9ef4d7",
   "じゅじゅ": "b-9edae141",
   "しゅんひろ（サーミスタ）": "b-70270dcb",
+  "ジョナゴールド": "b-1807ca38",
   "しらかわ。": "b-357669b9",
   "じろー": "b-6e23f21a",
   "シンガロンズ": "b-994ef1f8",
@@ -19090,6 +20213,7 @@
   "そこに鳴る": "b-9bfcb518",
   "そよ風1万発": "b-2e83957d",
   "ダウン・バイ・ロー": "b-28fde88a",
+  "たきまこと": "b-14984de3",
   "たこやき野球連盟": "b-465ce5a9",
   "たすく": "b-aec92d38",
   "タツヤ(Boo bee Boo)": "b-f458b61d",
@@ -19103,6 +20227,7 @@
   "チミドロ": "b-6dca965b",
   "ちゃくら": "b-9bfbff01",
   "ちゃんぷるず": "b-1e1dc073",
+  "ちゃんボーイズ": "b-932fe4a7",
   "ちょこはち": "b-8b28c056",
   "ツキナミ": "b-b13de4f5",
   "つしまみれ": "b-2bf2b75d",
@@ -19120,6 +20245,7 @@
   "トップシークレットマン": "b-5df4f5cc",
   "トトトト": "b-48e64c25",
   "トナリア": "b-6de5cadf",
+  "ドミナンラーフ": "b-4afb4008",
   "ドミンゴス": "b-9c7d9b82",
   "トモフスキー": "b-5f9d876e",
   "トラックジャケッツ": "b-f27e7381",
@@ -19136,6 +20262,7 @@
   "ナツコ・ポラリス": "b-410008b7",
   "ナツノコエ": "b-59a16012",
   "ナナケタ": "b-1c15bc9c",
+  "ナナビット": "b-b7dcec8f",
   "ならみちwith同級生": "b-16b2a27f",
   "ニーネ": "b-7f73dc7d",
   "ニオレオ": "b-4019b5d7",
@@ -19145,6 +20272,7 @@
   "にょっき": "b-e1e7f7ab",
   "にんじん苦手": "b-ce21c9b8",
   "ぬま (band set)": "b-239994fc",
+  "ネオンと無重力": "b-a101f020",
   "ねく": "b-0afb8469",
   "ネクスタリア": "b-c8b97bb9",
   "ネコニスズ": "b-461bf9dc",
@@ -19159,6 +20287,8 @@
   "パぁ(band set)": "b-06472b33",
   "バース": "b-e13a7aca",
   "パーマトリックス": "b-53f2124f",
+  "ハイエナカー": "b-53b56f96",
+  "はいから東京": "b-e12ab315",
   "はいた雨ツブ": "b-db64efed",
   "ハイドアウト": "b-e1db866f",
   "パキルカ": "b-637406b7",
@@ -19166,6 +20296,7 @@
   "ハゼガレ": "b-426dfe16",
   "パターソン": "b-ff4c3324",
   "はたはた": "b-984c1597",
+  "ハヂチ": "b-6c641e31",
   "ハチトラズ": "b-dd7af0ae",
   "バックドロップシンデレラ": "b-0d585f43",
   "ハナミチ": "b-069ade2f",
@@ -19208,6 +20339,7 @@
   "ふなしゅー(soyouth)": "b-3f57d102",
   "プピリットパロ": "b-8e254daa",
   "プライドの高い深夜のコンビニアルバイト": "b-576ceae4",
+  "プラムラム": "b-28eca8ed",
   "ふらりふら": "b-445f1deb",
   "フラワーカンパニーズ": "b-dfb51fd1",
   "プランクトン’s": "b-ac26156e",
@@ -19215,13 +20347,16 @@
   "プルスタンス": "b-9213244b",
   "ブルベア": "b-cef0b0e2",
   "ブレーメンの色彩": "b-8c0bb5a2",
+  "ふれふら": "b-c5f5ac95",
   "ヘアピンカーブ": "b-0caf9c87",
   "ベイビーフーノー": "b-dd3c172f",
   "ペーポーズ": "b-557aeab3",
   "ベターユース": "b-51823cdf",
   "ペルシカリア": "b-2a333551",
+  "ぽこた": "b-af3b708f",
   "ほしはるき": "b-92c67878",
   "ポップしなないで": "b-3d88ff67",
+  "ボトルメール": "b-84ed2ff5",
   "ホノカ": "b-bd0b088e",
   "ホローホログラム": "b-20189a55",
   "ほわほわ": "b-c16b2409",
@@ -19252,9 +20387,11 @@
   "みつば": "b-3a628d64",
   "ミドリノキョウリュウ": "b-7292192e",
   "ミナトロジカ": "b-8486c021",
+  "ミヤマヨメナ": "b-7dc95a8e",
   "ミルミールズ": "b-65294ca3",
   "メイビスレーヌ": "b-3c128a0d",
   "メとメ": "b-1d44aca5",
+  "メトロチケット": "b-56e21ce7",
   "メトロワ": "b-8c9f77ff",
   "メメ": "b-d2c8b98a",
   "メルクマールメルマール": "b-607a4631",
@@ -19276,14 +20413,18 @@
   "ヤスナガシュウヘイズ": "b-2d68f198",
   "やっほー": "b-ef8ea7df",
   "やないも。": "b-16f7b7c6",
+  "やなぎさわまちこ": "b-30262f46",
   "ヤマジカズヒデ": "b-9953df76",
+  "ヤマダホイハン": "b-d637f601",
   "やまもとはると": "b-f88f57f9",
   "ゆいざらす": "b-982748b5",
+  "ゆーきゃん": "b-b2b4afce",
   "ユカリ": "b-e910f2d6",
   "ユキノユーリ": "b-7d15ce2e",
   "ゆっくりな光": "b-21e3ddec",
   "ゆっくり走れ": "b-464cc1c6",
   "ゆるめるモ！": "b-548d77df",
+  "ヨイメロメイト": "b-752bcc72",
   "ヨコスカアラタ(Paper moon Endroll)": "b-25b398bc",
   "よこやま": "b-21073f91",
   "ヨシキ(ORCALAND)": "b-db0239aa",
@@ -19294,15 +20435,18 @@
   "ライティライト": "b-e4e785b3",
   "ライトニングブリザード": "b-86bb32b2",
   "ライラックヘイジー": "b-cc121630",
+  "ラストアキメネス": "b-35a5c0ab",
   "ラストラリー": "b-a4aff9c2",
   "ラッコかもしれない": "b-31e08195",
   "ラナメリサ": "b-96d15f05",
   "ラフベリーディッティーズ": "b-9cf42eaf",
   "ララサティ": "b-c794aa92",
+  "らんまん": "b-0d9066f7",
   "リ・ファンデ": "b-67f2d9a9",
   "リ・ファンデ (band set)": "b-da2fb908",
   "リールー": "b-0c22caf1",
   "りすとねこ": "b-9ec1f8db",
+  "リストネコ": "b-f72ba744",
   "りべる": "b-10fab4e7",
   "リンイシヅカ(band set)": "b-f5d0b722",
   "リンダ&マーヤ+タイチ": "b-5ebcc5eb",
@@ -19315,6 +20459,7 @@
   "レトロマシンガンラバーズ": "b-2a87edf5",
   "レンゲ（花酔い）": "b-e485e3e1",
   "ロイヤルギャル": "b-4e5d3d9b",
+  "ロカンダルコール": "b-713aca93",
   "ロッカ": "b-3c7dfe80",
   "ロボ宙 & VIDEOTAPEMUSIC": "b-cd6f27d7",
   "ロマンス&バカンス": "b-523a6359",
@@ -19323,14 +20468,18 @@
   "わあくらいふばらんす": "b-a37589de",
   "わがまま家族": "b-0794b33e",
   "ワク (Marie Louise)": "b-5899a420",
+  "わざざ": "b-5c5db14f",
   "わたしたちは真悟": "b-3185c5bd",
   "ワタリ(Roti Art)": "b-cd1d4701",
   "ワッフルストア": "b-6a602ec6",
   "ワンショット": "b-dc79a427",
+  "ワンダフル放送局": "b-93611c7f",
   "愛しておくれ": "b-31fba8b0",
   "愛沢絢夏": "b-48cee1ff",
   "愛野可奈": "b-db88bede",
   "旭荘201": "b-e8691281",
+  "或陽": "b-2f321d30",
+  "安城夢那": "b-ba411fac",
   "暗暗裡": "b-2789e99a",
   "杏結": "b-82d95ebc",
   "伊東ミキオ": "b-89c621e2",
@@ -19338,7 +20487,9 @@
   "伊藤千由李": "b-d0392271",
   "衣美": "b-8562fd20",
   "井上鉄平": "b-c01c9a1a",
+  "井上陽介(Turntable Films": "b-27c7dec6",
   "一ノ瀬リカ": "b-16d0087c",
+  "一葦": "b-840c3d56",
   "一神愛音": "b-56d35bad",
   "一凛は蒼く": "b-2d4f06c1",
   "壱タカシTrio": "b-b7eb4b74",
@@ -19350,6 +20501,7 @@
   "羽原裕太郎": "b-add3efb4",
   "雨つつ寝": "b-d1852972",
   "雨ノ杏": "b-9ef48e0d",
+  "雨ノ寂": "b-ed11b55d",
   "雨音とアプローズ": "b-978c0a8e",
   "雨模様のソラリス": "b-cde1d707",
   "卯咲ゆめ": "b-b71c42a3",
@@ -19433,6 +20585,7 @@
   "空中分解クラブ": "b-33af3be0",
   "栗沢踊ル者": "b-050690d3",
   "穴井仁吉": "b-42364ba2",
+  "結芽乃": "b-efafc71f",
   "結構生活": "b-7edd3388",
   "月とレプリカ": "b-e349d6f9",
   "月と徒花": "b-f9524b15",
@@ -19449,6 +20602,7 @@
   "工藤和彦": "b-9ec4880d",
   "広石武彦": "b-e44fcdb3",
   "江戸川ドミノス": "b-02230f9f",
+  "江草一平": "b-1275fd04",
   "江本祐介": "b-c1e8007c",
   "江野利内": "b-4676bff8",
   "甲田伸太郎": "b-9644daeb",
@@ -19464,9 +20618,11 @@
   "高木フトシ": "b-64d3abb3",
   "高木克": "b-5711c29a",
   "高木大丈夫": "b-95b2f854",
+  "黒田倫弘": "b-b8eb2fcc",
   "佐古勇気": "b-b7c6c879",
   "佐多良哉": "b-b356ff2c",
   "佐藤緑": "b-794dec51",
+  "佐野史紀(SOFTTOUCH": "b-d8518e7b",
   "砂の壁": "b-fecd7919",
   "座布団忍者": "b-8534883e",
   "細海魚": "b-b61f729d",
@@ -19490,12 +20646,14 @@
   "四星球": "b-05a400f9",
   "屍淫": "b-49299c5b",
   "市川周": "b-ef960f59",
+  "市川虹響": "b-ade99658",
   "志摩陽立": "b-74282ef0",
   "紫月×峰(あるゆえ)": "b-49d63e6b",
   "至福ぽんちょ": "b-51cce436",
   "詞画聲": "b-0343bf63",
   "寺中友将": "b-dc0ae45d",
   "寺中友将(KEYTALK)": "b-bcfc5c02",
+  "時速36㎞": "b-574b6586",
   "七月灯日": "b-c10e5d35",
   "実来": "b-9b0aad77",
   "弱社男性": "b-39708898",
@@ -19554,13 +20712,16 @@
   "人畜乱弾": "b-938f87a7",
   "水戸華之介 with 扇愛奈(piano)": "b-39c414ba",
   "水槽とクレマチス": "b-9f48ef95",
+  "水谷駿": "b-cc97ee68",
   "水母蛸": "b-4c2b3349",
   "睡眠船": "b-50566810",
   "杉田桜太ろう": "b-b51ac620",
   "瀬川洋 & Travelin’ Ocean Bluebirds": "b-0b99cb72",
   "是猫": "b-2bfb63a8",
+  "制服機動隊": "b-be9bb70e",
   "成御天音": "b-8fadf9e5",
   "成松朱羽": "b-c9d0e70e",
+  "星の旅人": "b-41ebda95",
   "星間軌道": "b-bec968dc",
   "正岡子規": "b-102607db",
   "正山陽子BAND": "b-b6e8be4f",
@@ -19568,6 +20729,7 @@
   "清野研太朗": "b-739f20fe",
   "生音バンド": "b-e1a89b35",
   "生活の設計": "b-1e6fa67c",
+  "生熊耕治": "b-4ce3e0ec",
   "西田どらやき": "b-0e71db8b",
   "西躰優希": "b-7579d516",
   "青い春": "b-1a289150",
@@ -19634,6 +20796,7 @@
   "直と(SHAKE FILLETS)": "b-ae219c74",
   "椎野恭一": "b-3ce6a23e",
   "定期とクリームパン": "b-169ddd87",
+  "天野なつ": "b-0bbfe31e",
   "天野花": "b-779c042b",
   "田中聖 a.k.a JOKER": "b-8c5e6589",
   "電柱治": "b-760df651",
@@ -19685,6 +20848,7 @@
   "武藤景介": "b-8a8ec525",
   "楓子": "b-a19c3c31",
   "福永幸海": "b-7879e001",
+  "福山沙織": "b-22e3d446",
   "福田圭史": "b-0d2a0c10",
   "平胤": "b-eccc01c3",
   "平胤(BAND SET)": "b-59b3cd7f",
@@ -19712,6 +20876,7 @@
   "無黎明": "b-c5c74729",
   "名越由貴夫": "b-31ac697c",
   "明くる夜の羊": "b-cb5cd0d4",
+  "木下僚介": "b-53c49573",
   "木曽さんちゅう": "b-527fdd56",
   "夜行日記": "b-be746ffd",
   "夜明けの一番星": "b-c13afc87",
@@ -19732,6 +20897,7 @@
   "鈴原優美": "b-51bd447f",
   "零9世代": "b-7d4845be",
   "零雨": "b-4c4f06d0",
+  "連峰は晴れているか": "b-fd625319",
   "麓": "b-f1736a1a",
   "和WarlucK樂": "b-27edd8db",
   "和久井沙良": "b-beb44c5a",
@@ -19756,6 +20922,7 @@
   "髙浪 凌(ジュウ)": "b-306c9b2e",
   "μtopia": "b-21c5bba0",
   "ΣØΔØМ": "b-d64108ec",
+  "ЯEGULUS": "b-d1e30ab7",
   "ผ้าอ้อม99999": "b-fe076432"
  },
  "bandVideos": {},
@@ -19774,9 +20941,9 @@
     "why": "NINGENKYOU・GREAT MONKEYSなど、下北沢でよく出演しているバンドが出演"
    },
    {
-    "slug": "2027-01-06-rokudemonai-7d05b8",
+    "slug": "2027-01-06-reg-798b06",
     "label": "平日の帰りにふらっと",
-    "why": "19:00開演・終電までに終わりそう・前売¥3,500"
+    "why": "18:30開演・終電までに終わりそう・前売¥2,200"
    }
   ]
  }

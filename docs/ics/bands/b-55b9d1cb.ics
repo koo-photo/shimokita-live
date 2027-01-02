@@ -17,4 +17,33 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-09-reg-0bca70@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270109T120000
+DTEND;TZID=Asia/Tokyo:20270109T153000
+SUMMARY:ハピコレ!!12th Anniversary!! ハピコレ!!CIRCUIT 2027（ReG
+ ）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：82回目の終身刑、
+ S、HE、icontinew、ジョナゴールド、yesAND、Hakumay、unSea、
+ Finally、天野なつ\nチケット：https://livepocket.jp/e/hapikore2
+ 027\nhttps://shimokita-live.com/events/2027-01-09-reg-0bca70/
+URL:https://shimokita-live.com/events/2027-01-09-reg-0bca70/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-reg-b8e7f7@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270117T123000
+DTEND;TZID=Asia/Tokyo:20270117T160000
+SUMMARY:ASH FRAST NEXT LIVE FORM「NOBODY CHAINS」"BATTLE Edition 40min"
+ （ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 12:30／開演 13:00\n出演：ASH FRAST、82回目の
+ 終身刑、ハヂチ\nチケット：https://tiget.net/events/549545\nh
+ ttps://shimokita-live.com/events/2027-01-17-reg-b8e7f7/
+URL:https://shimokita-live.com/events/2027-01-17-reg-b8e7f7/
+END:VEVENT
 END:VCALENDAR

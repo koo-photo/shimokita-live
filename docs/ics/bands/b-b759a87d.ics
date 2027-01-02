@@ -17,4 +17,31 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-13-reg-13909e@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270113T180000
+DTEND;TZID=Asia/Tokyo:20270113T213000
+SUMMARY:G-ROCK PARTY vol.33（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：HONEYBEE、小原涼、
+ LYL、Qtwins、リストネコ、THE+BETH\nチケット：https://tiget.
+ net/events/541567\nhttps://shimokita-live.com/events/2027-01-13-reg-1390
+ 9e/
+URL:https://shimokita-live.com/events/2027-01-13-reg-13909e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-reg-c5a373@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270120T181500
+DTEND;TZID=Asia/Tokyo:20270120T214500
+SUMMARY:MONSTER PARADE Vol.132（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:15／開演 18:45\n出演：愛沢絢夏、小原
+ 涼、夏井さら、Kanae、智子\nチケット：https://tiget.net/ev
+ ents/548748\nhttps://shimokita-live.com/events/2027-01-20-reg-c5a373/
+URL:https://shimokita-live.com/events/2027-01-20-reg-c5a373/
+END:VEVENT
 END:VCALENDAR

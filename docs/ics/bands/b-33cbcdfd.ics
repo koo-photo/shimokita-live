@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-23-daisy-abd0d2@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270123T180000
 DTEND;TZID=Asia/Tokyo:20270123T213000
 SUMMARY:774 TOUR 2027 クリア条件なし STAGE 02（DaisyBar）
@@ -30,5 +30,19 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：774、ヤサシクア
  、アイオモイ\nチケット：https://daisybar.jp/contact/\nhttps:/
  /shimokita-live.com/events/2027-01-23-daisy-abd0d2/
 URL:https://shimokita-live.com/events/2027-01-23-daisy-abd0d2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-livehaus-a7f693@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270206T110000
+DTEND;TZID=Asia/Tokyo:20270206T143000
+SUMMARY:NEW PLAYLIST!!（LIVE HAUS）
+LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
+ 1F
+DESCRIPTION:開場 11:00／開演 11:30\n出演：アメリカンヴィ
+ ンテージガール、オトハコビ、UNSER、ワンダフル放送
+ 局\nチケット：https://livehaus.jp/event/20270206-67037f/\nhttps://
+ shimokita-live.com/events/2027-02-06-livehaus-a7f693/
+URL:https://shimokita-live.com/events/2027-02-06-livehaus-a7f693/
 END:VEVENT
 END:VCALENDAR

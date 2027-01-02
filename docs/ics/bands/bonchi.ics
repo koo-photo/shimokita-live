@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BONCHIの下北沢ライブ（シモキタ ライブナビ
+ ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-mona-c5c42f@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Remember Records Presents.Neighbors vol.2（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:出演：BONCHI、らんまん、The February、まんぷく
+ っ、プラムラム、はいから東京、ハイエナカー\nチケ
+ ット：https://www.mona-records.com/livespace/27520/\nhttps://shimokit
+ a-live.com/events/2027-02-11-mona-c5c42f/
+URL:https://shimokita-live.com/events/2027-02-11-mona-c5c42f/
+END:VEVENT
+END:VCALENDAR

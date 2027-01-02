@@ -17,4 +17,17 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-06-reg-798b06@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270106T180000
+DTEND;TZID=Asia/Tokyo:20270106T213000
+SUMMARY:下北沢ReG pre. HELLO\,NEW YEAR（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：MUTELESS、ミドリノ
+ キョウリュウ、Whiz、或陽、メトロチケット\nhttps://shim
+ okita-live.com/events/2027-01-06-reg-798b06/
+URL:https://shimokita-live.com/events/2027-01-06-reg-798b06/
+END:VEVENT
 END:VCALENDAR

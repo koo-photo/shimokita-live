@@ -16,4 +16,291 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-05-reg-144af2@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270105T151500
+DTEND;TZID=Asia/Tokyo:20270105T184500
+SUMMARY:青春謳歌 2027（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 15:15／開演 15:45\n出演：一葦、Clutter Area
+ 、制服機動隊、ちゃんボーイズ、ヤマダホイハン、冷
+ 笑主義、ЯEGULUS、レトロマシンガンラバーズ\nチケッ
+ ト：https://giggs.eggs.mu/vzZCMfO\nhttps://shimokita-live.com/events/2
+ 027-01-05-reg-144af2/
+URL:https://shimokita-live.com/events/2027-01-05-reg-144af2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-reg-798b06@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270106T180000
+DTEND;TZID=Asia/Tokyo:20270106T213000
+SUMMARY:下北沢ReG pre. HELLO\,NEW YEAR（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：MUTELESS、ミドリノ
+ キョウリュウ、Whiz、或陽、メトロチケット\nhttps://shim
+ okita-live.com/events/2027-01-06-reg-798b06/
+URL:https://shimokita-live.com/events/2027-01-06-reg-798b06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-reg-d4d7c4@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270107T180000
+DTEND;TZID=Asia/Tokyo:20270107T213000
+SUMMARY:ReG presents 歌声が届くまで ～新春 全組バンドセ
+ ットSP～（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：海羽、さわりさ
+ 、churi、結芽乃\nチケット：https://tiget.net/events/529443\nht
+ tps://shimokita-live.com/events/2027-01-07-reg-d4d7c4/
+URL:https://shimokita-live.com/events/2027-01-07-reg-d4d7c4/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-reg-2507e0@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270108T173000
+DTEND;TZID=Asia/Tokyo:20270108T210000
+SUMMARY:新音喜祭（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：ミヤマヨメナ、
+ カワイ遥、TOMOKO、サマーフラストレーション、ガダラ
+ ピック、LAICA\nhttps://shimokita-live.com/events/2027-01-08-reg-2507
+ e0/
+URL:https://shimokita-live.com/events/2027-01-08-reg-2507e0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-reg-0bca70@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270109T120000
+DTEND;TZID=Asia/Tokyo:20270109T153000
+SUMMARY:ハピコレ!!12th Anniversary!! ハピコレ!!CIRCUIT 2027（ReG
+ ）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 12:00／開演 12:30\n出演：82回目の終身刑、
+ S、HE、icontinew、ジョナゴールド、yesAND、Hakumay、unSea、
+ Finally、天野なつ\nチケット：https://livepocket.jp/e/hapikore2
+ 027\nhttps://shimokita-live.com/events/2027-01-09-reg-0bca70/
+URL:https://shimokita-live.com/events/2027-01-09-reg-0bca70/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-reg-376611@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270110T180000
+DTEND;TZID=Asia/Tokyo:20270110T213000
+SUMMARY:ぽこた誕生日2日前LIVE（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ぽこた\nチケット
+ ：https://tiget.net/events/520660\nhttps://shimokita-live.com/events/20
+ 27-01-10-reg-376611/
+URL:https://shimokita-live.com/events/2027-01-10-reg-376611/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-reg-4ff029@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270111T173000
+DTEND;TZID=Asia/Tokyo:20270111T210000
+SUMMARY:ぽこた誕生日前日BAND LIVE（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：ぽこた\nチケット
+ ：https://tiget.net/events/520661\nhttps://shimokita-live.com/events/20
+ 27-01-11-reg-4ff029/
+URL:https://shimokita-live.com/events/2027-01-11-reg-4ff029/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-reg-4fc387@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270112T183000
+DTEND;TZID=Asia/Tokyo:20270112T220000
+SUMMARY:じじい生誕祭AC LIVE（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ぽこた\nチケット
+ ：https://tiget.net/events/520664\nhttps://shimokita-live.com/events/20
+ 27-01-12-reg-4fc387/
+URL:https://shimokita-live.com/events/2027-01-12-reg-4fc387/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-reg-13909e@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270113T180000
+DTEND;TZID=Asia/Tokyo:20270113T213000
+SUMMARY:G-ROCK PARTY vol.33（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：HONEYBEE、小原涼、
+ LYL、Qtwins、リストネコ、THE+BETH\nチケット：https://tiget.
+ net/events/541567\nhttps://shimokita-live.com/events/2027-01-13-reg-1390
+ 9e/
+URL:https://shimokita-live.com/events/2027-01-13-reg-13909e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-reg-43af59@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270114T173000
+DTEND;TZID=Asia/Tokyo:20270114T210000
+SUMMARY:メメちゃんの宣戦布告vol.19 DAY1（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：メメ、THE SIPPERS、
+ ドミナンラーフ、ネオンと無重力、ふれふら\nhttps://sh
+ imokita-live.com/events/2027-01-14-reg-43af59/
+URL:https://shimokita-live.com/events/2027-01-14-reg-43af59/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-reg-3b56a4@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270116T163000
+DTEND;TZID=Asia/Tokyo:20270116T200000
+SUMMARY:Mrs.シラストーム × RéG Presents "アケマシテハ改"
+ （ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 16:30／開演 17:00\n出演：Mrs.シラストーム
+ 、Vertical Climb Roll、stay crows、Kudos Vein、たきまこと\nhttp
+ s://shimokita-live.com/events/2027-01-16-reg-3b56a4/
+URL:https://shimokita-live.com/events/2027-01-16-reg-3b56a4/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-reg-b8e7f7@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270117T123000
+DTEND;TZID=Asia/Tokyo:20270117T160000
+SUMMARY:ASH FRAST NEXT LIVE FORM「NOBODY CHAINS」"BATTLE Edition 40min"
+ （ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 12:30／開演 13:00\n出演：ASH FRAST、82回目の
+ 終身刑、ハヂチ\nチケット：https://tiget.net/events/549545\nh
+ ttps://shimokita-live.com/events/2027-01-17-reg-b8e7f7/
+URL:https://shimokita-live.com/events/2027-01-17-reg-b8e7f7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-reg-a772db@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270117T183000
+DTEND;TZID=Asia/Tokyo:20270117T220000
+SUMMARY:福山沙織 20th Anniversary 3DAYS ONE-MAN「Still Still Singing
+ 」（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：福山沙織\nチケッ
+ ト：https://livepocket.jp/e/ori-day03\nhttps://shimokita-live.com/even
+ ts/2027-01-17-reg-a772db/
+URL:https://shimokita-live.com/events/2027-01-17-reg-a772db/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-reg-22859c@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270118T183000
+DTEND;TZID=Asia/Tokyo:20270118T220000
+SUMMARY:ラストアキメネス 1st ONEMAN LIVE「言葉の呪縛が溶
+ けるまで」（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ラストアキメネ
+ ス、メルサージ\nチケット：https://giggs.eggs.mu/vwTlvNR\nhtt
+ ps://shimokita-live.com/events/2027-01-18-reg-22859c/
+URL:https://shimokita-live.com/events/2027-01-18-reg-22859c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-reg-e9682b@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270119T180000
+DTEND;TZID=Asia/Tokyo:20270119T213000
+SUMMARY:GALAXY vol.4（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：DIXON、akailull、Rock
+ o、NEWSTART、TRIΣH∅LA³\nhttps://shimokita-live.com/events/2027-01-
+ 19-reg-e9682b/
+URL:https://shimokita-live.com/events/2027-01-19-reg-e9682b/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-reg-c5a373@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270120T181500
+DTEND;TZID=Asia/Tokyo:20270120T214500
+SUMMARY:MONSTER PARADE Vol.132（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:15／開演 18:45\n出演：愛沢絢夏、小原
+ 涼、夏井さら、Kanae、智子\nチケット：https://tiget.net/ev
+ ents/548748\nhttps://shimokita-live.com/events/2027-01-20-reg-c5a373/
+URL:https://shimokita-live.com/events/2027-01-20-reg-c5a373/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-reg-8508eb@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270121T180000
+DTEND;TZID=Asia/Tokyo:20270121T213000
+SUMMARY:キュートなだけじゃ終わらせない！ Make ROCUTE Soun
+ d The Winter（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ヨイメロメイト
+ 、KiDULT、アイドルバンド(仮)、イルミナス\nhttps://shimok
+ ita-live.com/events/2027-01-21-reg-8508eb/
+URL:https://shimokita-live.com/events/2027-01-21-reg-8508eb/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-reg-7989d3@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270122T174500
+DTEND;TZID=Asia/Tokyo:20270122T211500
+SUMMARY:SOULBEAT（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:45／開演 18:15\n出演：The Poraliscope、THIS 
+ VERY DAY、水谷駿、ロカンダルコール、Kudos Vein\nチケッ
+ ト：https://giggs.eggs.mu/vAmByjK\nhttps://shimokita-live.com/events/2
+ 027-01-22-reg-7989d3/
+URL:https://shimokita-live.com/events/2027-01-22-reg-7989d3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-reg-8075ae@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270124T153000
+DTEND;TZID=Asia/Tokyo:20270124T190000
+SUMMARY:SHIMOKITA ROCK BEAT vol.7（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 15:30／開演 16:00\n出演：ボトルメール、AR
+ UKUHOLE、Mr.Freiheit、Friday Union、THEトリオ製麺、星の旅人
+ \nhttps://shimokita-live.com/events/2027-01-24-reg-8075ae/
+URL:https://shimokita-live.com/events/2027-01-24-reg-8075ae/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-reg-5f3f06@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270125T173000
+DTEND;TZID=Asia/Tokyo:20270125T210000
+SUMMARY:RéG presents SOUND CONNECT（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：HUSKY05、Qalma、雨
+ ノ寂、SHE IS LIGHT、NEONHYPE\nチケット：https://tiget.net/event
+ s/542926\nhttps://shimokita-live.com/events/2027-01-25-reg-5f3f06/
+URL:https://shimokita-live.com/events/2027-01-25-reg-5f3f06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-reg-8c1f99@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270131T143000
+DTEND;TZID=Asia/Tokyo:20270131T180000
+SUMMARY:LUCY SHOW ―AFTER― Shout\, Speed\, Shake Your Memories（ReG
+ ）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 14:30／開演 15:00\n出演：Lucy\nチケット：ht
+ tps://lucyshow-after.com/\nhttps://shimokita-live.com/events/2027-01-31-
+ reg-8c1f99/
+URL:https://shimokita-live.com/events/2027-01-31-reg-8c1f99/
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//shimokita-live-navi//JP
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LUCYの下北沢ライブ（シモキタ ライブナビ）
+X-WR-CALNAME:Lucyの下北沢ライブ（シモキタ ライブナビ）
 X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -17,30 +17,17 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-04-mosaic-e6c2a9@shimokita-live-navi
-DTSTAMP:20270102T155722Z
-DTSTART;TZID=Asia/Tokyo:20270104T183000
-DTEND;TZID=Asia/Tokyo:20270104T220000
-SUMMARY:『LUCY pre FINAL FOUR RIOT』（MOSAiC）
-LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
- 沢1F・B1
-DESCRIPTION:開場 18:30／開演 19:00\n出演：LUCY、雨模様のソ
- ラリス、GREAT MONKEYS、syqsyq\nチケット：https://livepocket.jp
- /e/lucy_ffr_0104\nhttps://shimokita-live.com/events/2027-01-04-mosaic-e6
- c2a9/
-URL:https://shimokita-live.com/events/2027-01-04-mosaic-e6c2a9/
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-05-flowers-ed38cf@shimokita-live-navi
-DTSTAMP:20270102T155722Z
-DTSTART;TZID=Asia/Tokyo:20270105T183000
-DTEND;TZID=Asia/Tokyo:20270105T220000
-SUMMARY:FINAL FOUR RIOT（Flowers Loft）
-LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
- A FRONT B1
-DESCRIPTION:開場 18:30／開演 19:00\n出演：LUCY、KIKO、KIRA:MINA
- \nチケット：https://www.loft-prj.co.jp/schedule/flowersloft/371262\
- nhttps://shimokita-live.com/events/2027-01-05-flowers-ed38cf/
-URL:https://shimokita-live.com/events/2027-01-05-flowers-ed38cf/
+UID:2027-01-31-reg-8c1f99@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270131T143000
+DTEND;TZID=Asia/Tokyo:20270131T180000
+SUMMARY:LUCY SHOW ―AFTER― Shout\, Speed\, Shake Your Memories（ReG
+ ）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 14:30／開演 15:00\n出演：Lucy\nチケット：ht
+ tps://lucyshow-after.com/\nhttps://shimokita-live.com/events/2027-01-31-
+ reg-8c1f99/
+URL:https://shimokita-live.com/events/2027-01-31-reg-8c1f99/
 END:VEVENT
 END:VCALENDAR

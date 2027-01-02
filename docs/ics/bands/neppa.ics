@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-05-holic-9140f8@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270105T180000
 DTEND;TZID=Asia/Tokyo:20270105T213000
 SUMMARY:新春！ライホリはじめ 2027（LIVEHOLIC）
@@ -31,7 +31,7 @@ URL:https://shimokita-live.com/events/2027-01-05-holic-9140f8/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-flowers-88ecac@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270113T180000
 DTEND;TZID=Asia/Tokyo:20270113T213000
 SUMMARY:Cue-ｷｭｰ-vol.13（Flowers Loft）
@@ -45,7 +45,7 @@ URL:https://shimokita-live.com/events/2027-01-13-flowers-88ecac/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-mosaic-e8e1d9@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270201T180000
 DTEND;TZID=Asia/Tokyo:20270201T213000
 SUMMARY:1st Digital Full Album release tour「あの日の、おとのあ
@@ -57,5 +57,20 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：ロマンス失敗学
  ト：https://tiget.net/events/549922\nhttps://shimokita-live.com/events
  /2027-02-01-mosaic-e8e1d9/
 URL:https://shimokita-live.com/events/2027-02-01-mosaic-e8e1d9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-holic-b1615f@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270211T110000
+DTEND;TZID=Asia/Tokyo:20270211T143000
+SUMMARY:LIVEHOLIC presents. "恋せよ男子2027" supported by 激ロッ
+ ク & Skream!（LIVEHOLIC）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:開場 11:00／開演 12:00\n出演：IneedS、Koyoi、medelu
+ 、Mellows、NEONHYPE、NEPPA、PHALUX、S、HE、Silent Blue、THE PINK
+  MINDS、安城夢那、GAROCKTOKYO\nhttps://shimokita-live.com/events/2
+ 027-02-11-holic-b1615f/
+URL:https://shimokita-live.com/events/2027-02-11-holic-b1615f/
 END:VEVENT
 END:VCALENDAR

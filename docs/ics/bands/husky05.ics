@@ -17,4 +17,17 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-25-reg-5f3f06@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270125T173000
+DTEND;TZID=Asia/Tokyo:20270125T210000
+SUMMARY:RéG presents SOUND CONNECT（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:30／開演 18:00\n出演：HUSKY05、Qalma、雨
+ ノ寂、SHE IS LIGHT、NEONHYPE\nチケット：https://tiget.net/event
+ s/542926\nhttps://shimokita-live.com/events/2027-01-25-reg-5f3f06/
+URL:https://shimokita-live.com/events/2027-01-25-reg-5f3f06/
+END:VEVENT
 END:VCALENDAR

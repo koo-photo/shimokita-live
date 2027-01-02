@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-08-mona-8378b3@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270108T180000
 DTEND;TZID=Asia/Tokyo:20270108T213000
 SUMMARY:『LOW'S BAR 〜miyano tetsuro BIRTHDAY edition〜』（mona reco
@@ -34,7 +34,7 @@ URL:https://shimokita-live.com/events/2027-01-08-mona-8378b3/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-mona-d218a6@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270110T180000
 DTEND;TZID=Asia/Tokyo:20270110T213000
 SUMMARY:mona records×ULTRA-VYBE pre.“VYBE FORWARD LIVE SHOW”（mona 
@@ -49,7 +49,7 @@ URL:https://shimokita-live.com/events/2027-01-10-mona-d218a6/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-mona-2953f7@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270115T190000
 DTEND;TZID=Asia/Tokyo:20270115T223000
 SUMMARY:コーヒーハウス・モナレコーズ（mona records）
@@ -62,7 +62,7 @@ URL:https://shimokita-live.com/events/2027-01-15-mona-2953f7/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-mona-212049@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270116T120000
 DTEND;TZID=Asia/Tokyo:20270116T153000
 SUMMARY:『振り返ればそこに道がある。 〜丸岡雅弘バン
@@ -76,7 +76,7 @@ URL:https://shimokita-live.com/events/2027-01-16-mona-212049/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-mona-3aa933@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270116T183000
 DTEND;TZID=Asia/Tokyo:20270116T220000
 SUMMARY:Mellow Fellow presents『I Gotta! Feelin' Vol.39』-Brandnew Toky
@@ -90,7 +90,7 @@ URL:https://shimokita-live.com/events/2027-01-16-mona-3aa933/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-mona-277058@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270117T120000
 DTEND;TZID=Asia/Tokyo:20270117T153000
 SUMMARY:カミングアップ vol.62（mona records）
@@ -104,7 +104,7 @@ URL:https://shimokita-live.com/events/2027-01-17-mona-277058/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-mona-2e45a5@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270117T183000
 DTEND;TZID=Asia/Tokyo:20270117T220000
 SUMMARY:～modern room～『The Sound Gallery Vol.37』（mona records）
@@ -118,7 +118,7 @@ URL:https://shimokita-live.com/events/2027-01-17-mona-2e45a5/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-mona-c8abbb@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270119T183000
 DTEND;TZID=Asia/Tokyo:20270119T220000
 SUMMARY:TOKYO PLAYGROUND nano#4（mona records）
@@ -132,7 +132,7 @@ URL:https://shimokita-live.com/events/2027-01-19-mona-c8abbb/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-mona-fe5e7f@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270128T183000
 DTEND;TZID=Asia/Tokyo:20270128T220000
 SUMMARY:“Good Beer\, Good Vibes”『Grow Up! Vol.10』（mona records
@@ -147,7 +147,7 @@ URL:https://shimokita-live.com/events/2027-01-28-mona-fe5e7f/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-mona-30ad75@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270131T114500
 DTEND;TZID=Asia/Tokyo:20270131T151500
 SUMMARY:NOITON SHOW -THE FIRST MISSION-（mona records）
@@ -158,5 +158,34 @@ DESCRIPTION:開場 11:45／開演 12:00\n出演：NOITON、bulbs of passi
  ：https://www.mona-records.com/livespace/27286/\nhttps://shimokita-live
  .com/events/2027-01-31-mona-30ad75/
 URL:https://shimokita-live.com/events/2027-01-31-mona-30ad75/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-mona-10643b@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270206T113000
+DTEND;TZID=Asia/Tokyo:20270206T150000
+SUMMARY:『うたと余白！2』（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:開場 11:30／開演 11:45\n出演：ゆーきゃん、井
+ 上陽介(Turntable Films、Subtle Control)、Kazutoshi Lee(LAIKA DAY DR
+ EAM)、佐野史紀(SOFTTOUCH、BEDTOWN)\nチケット：https://www.mon
+ a-records.com/livespace/27432/\nhttps://shimokita-live.com/events/2027-0
+ 2-06-mona-10643b/
+URL:https://shimokita-live.com/events/2027-02-06-mona-10643b/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-mona-c5c42f@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Remember Records Presents.Neighbors vol.2（mona records）
+LOCATION:下北沢mona records 東京都世田谷区北沢2-13-5 伊奈
+ ビル2F・3F
+DESCRIPTION:出演：BONCHI、らんまん、The February、まんぷく
+ っ、プラムラム、はいから東京、ハイエナカー\nチケ
+ ット：https://www.mona-records.com/livespace/27520/\nhttps://shimokit
+ a-live.com/events/2027-02-11-mona-c5c42f/
+URL:https://shimokita-live.com/events/2027-02-11-mona-c5c42f/
 END:VEVENT
 END:VCALENDAR

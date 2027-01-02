@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-12-holic-f5f0c8@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270112T180000
 DTEND;TZID=Asia/Tokyo:20270112T213000
 SUMMARY:PROVE vol.3（LIVEHOLIC）
@@ -29,5 +29,18 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：ちゃんぷるず、Ne
  murimachi、十三月革命、月とレプリカ、アイロニー\nhttp
  s://shimokita-live.com/events/2027-01-12-holic-f5f0c8/
 URL:https://shimokita-live.com/events/2027-01-12-holic-f5f0c8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-holic-595190@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270201T183000
+DTEND;TZID=Asia/Tokyo:20270201T220000
+SUMMARY:僕らの後ろに道がある 143（LIVEHOLIC）
+LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
+ 5F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：GRANSONIA、アイロ
+ ニー、Zer0pard、Swag Flaw、MEvoke\nhttps://shimokita-live.com/event
+ s/2027-02-01-holic-595190/
+URL:https://shimokita-live.com/events/2027-02-01-holic-595190/
 END:VEVENT
 END:VCALENDAR

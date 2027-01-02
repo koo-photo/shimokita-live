@@ -18,8 +18,22 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-07-reg-d4d7c4@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270107T180000
+DTEND;TZID=Asia/Tokyo:20270107T213000
+SUMMARY:ReG presents 歌声が届くまで ～新春 全組バンドセ
+ ットSP～（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：海羽、さわりさ
+ 、churi、結芽乃\nチケット：https://tiget.net/events/529443\nht
+ tps://shimokita-live.com/events/2027-01-07-reg-d4d7c4/
+URL:https://shimokita-live.com/events/2027-01-07-reg-d4d7c4/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-28-440-630539@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270128T183000
 DTEND;TZID=Asia/Tokyo:20270128T220000
 SUMMARY:Feel Flows vol.5（440）

@@ -17,4 +17,32 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-16-reg-3b56a4@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270116T163000
+DTEND;TZID=Asia/Tokyo:20270116T200000
+SUMMARY:Mrs.シラストーム × RéG Presents "アケマシテハ改"
+ （ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 16:30／開演 17:00\n出演：Mrs.シラストーム
+ 、Vertical Climb Roll、stay crows、Kudos Vein、たきまこと\nhttp
+ s://shimokita-live.com/events/2027-01-16-reg-3b56a4/
+URL:https://shimokita-live.com/events/2027-01-16-reg-3b56a4/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-reg-7989d3@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270122T174500
+DTEND;TZID=Asia/Tokyo:20270122T211500
+SUMMARY:SOULBEAT（ReG）
+LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
+ 沢B1F
+DESCRIPTION:開場 17:45／開演 18:15\n出演：The Poraliscope、THIS 
+ VERY DAY、水谷駿、ロカンダルコール、Kudos Vein\nチケッ
+ ト：https://giggs.eggs.mu/vAmByjK\nhttps://shimokita-live.com/events/2
+ 027-01-22-reg-7989d3/
+URL:https://shimokita-live.com/events/2027-01-22-reg-7989d3/
+END:VEVENT
 END:VCALENDAR

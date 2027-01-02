@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-23-basement-b7ad02@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sings（Extended）（BASEMENTBAR）
@@ -31,5 +31,18 @@ DESCRIPTION:出演：生活の設計、persimmon、砂の壁、cambelle
  %ef%bc%89/\nhttps://shimokita-live.com/events/2027-01-23-basement-b7ad02
  /
 URL:https://shimokita-live.com/events/2027-01-23-basement-b7ad02/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-livehaus-8d2c24@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270214T120000
+DTEND;TZID=Asia/Tokyo:20270214T153000
+SUMMARY:permanent waves vol.3（LIVE HAUS）
+LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
+ 1F
+DESCRIPTION:開場 12:00\n出演：bergamot romance、Looisbos、persimmo
+ n、waffles\nチケット：https://livehaus.jp/event/20270214-76f7a5/\n
+ https://shimokita-live.com/events/2027-02-14-livehaus-8d2c24/
+URL:https://shimokita-live.com/events/2027-02-14-livehaus-8d2c24/
 END:VEVENT
 END:VCALENDAR

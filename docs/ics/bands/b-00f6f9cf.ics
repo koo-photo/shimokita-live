@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-28-shelter-7d1e84@shimokita-live-navi
-DTSTAMP:20270102T155722Z
+DTSTAMP:20270102T155956Z
 DTSTART;TZID=Asia/Tokyo:20270128T184500
 DTEND;TZID=Asia/Tokyo:20270128T221500
 SUMMARY:ゆけゆけゴーゴー!!! ☆たこち生誕祭☆（SHELTER）
@@ -30,5 +30,17 @@ DESCRIPTION:開場 18:45／開演 19:15\n出演：ロリータ18号、コ
  ://www.loft-prj.co.jp/schedule/shelter/369653\nhttps://shimokita-live.co
  m/events/2027-01-28-shelter-7d1e84/
 URL:https://shimokita-live.com/events/2027-01-28-shelter-7d1e84/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-251-88286f@shimokita-live-navi
+DTSTAMP:20270102T155956Z
+DTSTART;TZID=Asia/Tokyo:20270212T183000
+DTEND;TZID=Asia/Tokyo:20270212T220000
+SUMMARY:251 presents Ignition!!! ~ Special Two Man Show ~（CLUB251）
+LOCATION:下北沢CLUB251 東京都世田谷区代沢5-29-15 SYビルB1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：カイジューバイ
+ ミー、ロリータ18号\nチケット：https://livepocket.jp/e/25127
+ 0212\nhttps://shimokita-live.com/events/2027-02-12-251-88286f/
+URL:https://shimokita-live.com/events/2027-02-12-251-88286f/
 END:VEVENT
 END:VCALENDAR
