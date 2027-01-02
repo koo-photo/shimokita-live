@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-11-holic-8fad7d@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270111T183000
 DTEND;TZID=Asia/Tokyo:20270111T220000
 SUMMARY:小林と小林（LIVEHOLIC）
@@ -28,5 +28,17 @@ LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
 DESCRIPTION:開場 18:30／開演 19:00\n出演：小林私、小林右
  京\nhttps://shimokita-live.com/events/2027-01-11-holic-8fad7d/
 URL:https://shimokita-live.com/events/2027-01-11-holic-8fad7d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-shelter-450d66@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270214T183000
+DTEND;TZID=Asia/Tokyo:20270214T220000
+SUMMARY:小林私主催『有線・寄辺・交差点』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：小林私、PK shampoo\
+ nhttps://shimokita-live.com/events/2027-02-14-shelter-450d66/
+URL:https://shimokita-live.com/events/2027-02-14-shelter-450d66/
 END:VEVENT
 END:VCALENDAR

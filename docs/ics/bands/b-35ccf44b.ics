@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//shimokita-live-navi//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:コクボユウタ(ビビビ!!!)の下北沢ライブ（シ
+ モキタ ライブナビ）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-04-rokudemonai-47b216@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270104T153000
+DTEND;TZID=Asia/Tokyo:20270104T190000
+SUMMARY:サワムカイナイト番外編【サワムカイ10周年×木
+ 曽さんちゅう】（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 15:30／開演 16:00\n出演：木曽さんちゅう
+ 、カトウマサタカ、松野浩介(THE だいじょぶズ)、コク
+ ボユウタ(ビビビ!!!)、渡辺ヒロ(ザ・ラヂオカセッツ)
+ 、直と(SHAKE FILLETS)、トロ(TOODLES)\nhttps://shimokita-live.com/e
+ vents/2027-01-04-rokudemonai-47b216/
+URL:https://shimokita-live.com/events/2027-01-04-rokudemonai-47b216/
+END:VEVENT
+END:VCALENDAR

@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-05-que-de2a98@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270105T183000
 DTEND;TZID=Asia/Tokyo:20270105T220000
 SUMMARY:"Brand New Days 〜ハナイキノアライヤロウドモ〜"（
@@ -33,7 +33,7 @@ URL:https://shimokita-live.com/events/2027-01-05-que-de2a98/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-440-630539@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270128T183000
 DTEND;TZID=Asia/Tokyo:20270128T220000
 SUMMARY:Feel Flows vol.5（440）
@@ -43,5 +43,17 @@ DESCRIPTION:開場 18:30／開演 19:00\n出演：橋本桃子 (band set)
  s://tiget.net/events/536596\nhttps://shimokita-live.com/events/2027-01-2
  8-440-630539/
 URL:https://shimokita-live.com/events/2027-01-28-440-630539/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-que-f1e530@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:夜霧のメロディ（CLUB Que）
+LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
+ ンビルB2
+DESCRIPTION:出演：Keme with 宮下広輔、はしもとねね、ラナ
+ メリサ\nhttps://shimokita-live.com/events/2027-02-02-que-f1e530/
+URL:https://shimokita-live.com/events/2027-02-02-que-f1e530/
 END:VEVENT
 END:VCALENDAR

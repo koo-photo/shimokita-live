@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-20-chikamichi-4dbaf7@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:「utopia」（近道）
@@ -28,5 +28,18 @@ DESCRIPTION:出演：宇宙遊泳、軒下はたち、Kina Krush、sweatp
  ool、yorishiro\nチケット：https://chikamichi-otemae.com/chikamichi
  /4189/\nhttps://shimokita-live.com/events/2027-01-20-chikamichi-4dbaf7/
 URL:https://shimokita-live.com/events/2027-01-20-chikamichi-4dbaf7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-era-23b156@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270203T180000
+DTEND;TZID=Asia/Tokyo:20270203T213000
+SUMMARY:ERA pre. "kaze ni naru"（ERA）
+LOCATION:下北沢ERA 東京都世田谷区北沢2-34-5 プリマヴェ
+ ール下北沢4F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：amepixel、amber for (R
+ e) Utopia、Echoes of Gain、Kurashism、sleepyroom、yorishiro\nhttps:/
+ /shimokita-live.com/events/2027-02-03-era-23b156/
+URL:https://shimokita-live.com/events/2027-02-03-era-23b156/
 END:VEVENT
 END:VCALENDAR

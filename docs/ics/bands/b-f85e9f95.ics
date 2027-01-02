@@ -17,4 +17,16 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-shelter-bc05c2@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270211T114500
+DTEND;TZID=Asia/Tokyo:20270211T151500
+SUMMARY:NottDagr pre.「FLAG」（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 11:45／開演 12:15\n出演：Bray me、キノコホ
+ テル\nhttps://shimokita-live.com/events/2027-02-11-shelter-bc05c2/
+URL:https://shimokita-live.com/events/2027-02-11-shelter-bc05c2/
+END:VEVENT
 END:VCALENDAR

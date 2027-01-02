@@ -17,4 +17,18 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-18-rokudemonai-24f79f@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270118T180000
+DTEND;TZID=Asia/Tokyo:20270118T213000
+SUMMARY:オシャレキゾク60（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ラフベリーディ
+ ッティーズ、ニャー♡ウェイヴ、スターレフト・キッ
+ ド(SUGAMOプロレス)、ヤギヌマメイ、中板橋へそりんち
+ ょ！\nhttps://shimokita-live.com/events/2027-01-18-rokudemonai-24f79f/
+URL:https://shimokita-live.com/events/2027-01-18-rokudemonai-24f79f/
+END:VEVENT
 END:VCALENDAR

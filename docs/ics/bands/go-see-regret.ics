@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-07-chikamatsu-e6fa0d@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270107T140000
 DTEND;TZID=Asia/Tokyo:20270107T173000
 SUMMARY:『CHIKAMATSU New Year survival 2027 Day1』（近松）
@@ -31,5 +31,19 @@ DESCRIPTION:開場 14:00／開演 14:30\n出演：Slimy Morning、ハナ
  ット：https://chikamatsu-nite.com/schedule/2027/01/07-id3693.php\nhtt
  ps://shimokita-live.com/events/2027-01-07-chikamatsu-e6fa0d/
 URL:https://shimokita-live.com/events/2027-01-07-chikamatsu-e6fa0d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-mosaic-0f9732@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270203T180000
+DTEND;TZID=Asia/Tokyo:20270203T213000
+SUMMARY:GO SEE REGRET 初自主企画「弱虫ロックスター」（MOS
+ AiC）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：GO SEE REGRET\nチケ
+ ット：https://tiget.net/events/531796\nhttps://shimokita-live.com/eve
+ nts/2027-02-03-mosaic-0f9732/
+URL:https://shimokita-live.com/events/2027-02-03-mosaic-0f9732/
 END:VEVENT
 END:VCALENDAR

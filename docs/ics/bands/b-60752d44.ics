@@ -17,4 +17,17 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-10-rokudemonai-0439a1@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270110T113000
+DTEND;TZID=Asia/Tokyo:20270110T150000
+SUMMARY:「小熊と鳥海 じょいJOYジョイントリサイタル」
+ （ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 11:30／開演 12:00\n出演：小熊あやめ\nhttps:
+ //shimokita-live.com/events/2027-01-10-rokudemonai-0439a1/
+URL:https://shimokita-live.com/events/2027-01-10-rokudemonai-0439a1/
+END:VEVENT
 END:VCALENDAR

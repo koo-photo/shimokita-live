@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-06-shangrila-b9db1f@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270106T180000
 DTEND;TZID=Asia/Tokyo:20270106T213000
 SUMMARY:BABYTANTS presents. Road to LIQUIDROOM「マジックアワーイ
@@ -31,5 +31,21 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：BABYTANTS、ゆるめ
  https://livepocket.jp/e/n3lhs\nhttps://shimokita-live.com/events/2027-01
  -06-shangrila-b9db1f/
 URL:https://shimokita-live.com/events/2027-01-06-shangrila-b9db1f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-rokudemonai-59c072@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270122T180000
+DTEND;TZID=Asia/Tokyo:20270122T213000
+SUMMARY:『はじめましてはじめました3回目』（ろくでも
+ ない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：アップアップガ
+ ールズ（仮）、姫事絶対値、2＆、ゆるめるモ！、あ
+ んず【ぽんず本店】、THETRAINTRAINS\nチケット：https://tig
+ et.net/events/545792\nhttps://shimokita-live.com/events/2027-01-22-rokud
+ emonai-59c072/
+URL:https://shimokita-live.com/events/2027-01-22-rokudemonai-59c072/
 END:VEVENT
 END:VCALENDAR

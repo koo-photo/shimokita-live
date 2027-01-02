@@ -17,4 +17,17 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-10-shelter-366e4d@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270210T190000
+DTEND;TZID=Asia/Tokyo:20270210T223000
+SUMMARY:Lenalee anaphylaxic Tour FINAL（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 19:00／開演 19:20\n出演：Lenalee、WELL DONE、S
+ ABOTAGE、Griev fib\nhttps://shimokita-live.com/events/2027-02-10-shelte
+ r-366e4d/
+URL:https://shimokita-live.com/events/2027-02-10-shelter-366e4d/
+END:VEVENT
 END:VCALENDAR

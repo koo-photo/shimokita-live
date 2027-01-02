@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-07-era-5ba5c0@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270107T180000
 DTEND;TZID=Asia/Tokyo:20270107T213000
 SUMMARY:下北沢ERA PRE. 『C'est la vie! Vol.29』（ERA）
@@ -30,5 +30,20 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：Luv Sheep、A.w.u、FIN
  56579&date=2027%2F01%2F07%28THU%29\nhttps://shimokita-live.com/events/20
  27-01-07-era-5ba5c0/
 URL:https://shimokita-live.com/events/2027-01-07-era-5ba5c0/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-mosaic-e8e1d9@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270201T180000
+DTEND;TZID=Asia/Tokyo:20270201T213000
+SUMMARY:1st Digital Full Album release tour「あの日の、おとのあ
+ しあと ツアー」（MOSAiC）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ロマンス失敗学
+ 、NEPPA、ユカリ、Ms.RAINY、ミッドナイトシープ\nチケッ
+ ト：https://tiget.net/events/549922\nhttps://shimokita-live.com/events
+ /2027-02-01-mosaic-e8e1d9/
+URL:https://shimokita-live.com/events/2027-02-01-mosaic-e8e1d9/
 END:VEVENT
 END:VCALENDAR

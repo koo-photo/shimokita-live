@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-24-shelter-0ee6c3@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270124T180000
 DTEND;TZID=Asia/Tokyo:20270124T213000
 SUMMARY:『火の玉宣言新春スペシャル』 STANCE PUNKS vs PK sha
@@ -30,5 +30,17 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：STANCE PUNKS、PK shamp
  oo\nチケット：https://www.loft-prj.co.jp/schedule/shelter/366281\nh
  ttps://shimokita-live.com/events/2027-01-24-shelter-0ee6c3/
 URL:https://shimokita-live.com/events/2027-01-24-shelter-0ee6c3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-shelter-450d66@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270214T183000
+DTEND;TZID=Asia/Tokyo:20270214T220000
+SUMMARY:小林私主催『有線・寄辺・交差点』（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 18:30／開演 19:00\n出演：小林私、PK shampoo\
+ nhttps://shimokita-live.com/events/2027-02-14-shelter-450d66/
+URL:https://shimokita-live.com/events/2027-02-14-shelter-450d66/
 END:VEVENT
 END:VCALENDAR

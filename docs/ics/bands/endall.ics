@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-17-shelter-befa16@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270117T120000
 DTEND;TZID=Asia/Tokyo:20270117T153000
 SUMMARY:ENDALL presents “二重螺旋”（SHELTER）
@@ -29,5 +29,18 @@ DESCRIPTION:開場 12:00／開演 12:30\n出演：ENDALL、STRAIGHT BACK
  FORWARD\nチケット：https://www.loft-prj.co.jp/schedule/shelter/3687
  72\nhttps://shimokita-live.com/events/2027-01-17-shelter-befa16/
 URL:https://shimokita-live.com/events/2027-01-17-shelter-befa16/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-shelter-f09fe4@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270207T120000
+DTEND;TZID=Asia/Tokyo:20270207T153000
+SUMMARY:ENDALL presents "二重螺旋"（SHELTER）
+LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
+ 1
+DESCRIPTION:開場 12:00／開演 12:30\n出演：ENDALL、GREEN MILK FRO
+ M THE PLANET ORANGE\nhttps://shimokita-live.com/events/2027-02-07-shelte
+ r-f09fe4/
+URL:https://shimokita-live.com/events/2027-02-07-shelter-f09fe4/
 END:VEVENT
 END:VCALENDAR

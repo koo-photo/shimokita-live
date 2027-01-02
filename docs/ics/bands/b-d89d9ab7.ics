@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-08-chikamatsu-90609b@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270108T140000
 DTEND;TZID=Asia/Tokyo:20270108T173000
 SUMMARY:『CHIKAMATSU New Year survival 2027 Day2』（近松）
@@ -34,7 +34,7 @@ URL:https://shimokita-live.com/events/2027-01-08-chikamatsu-90609b/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-chikamatsu-00cced@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270110T183000
 DTEND;TZID=Asia/Tokyo:20270110T220000
 SUMMARY:サヨナカ 2nd EP「afterglow」リリースツアー『消え
@@ -49,7 +49,7 @@ URL:https://shimokita-live.com/events/2027-01-10-chikamatsu-00cced/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-chikamatsu-85179c@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:『ひみつきちvol.1』（近松）
@@ -63,7 +63,7 @@ URL:https://shimokita-live.com/events/2027-01-16-chikamatsu-85179c/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-daisy-b9c4f6@shimokita-live-navi
-DTSTAMP:20270102T154757Z
+DTSTAMP:20270102T155722Z
 DTSTART;TZID=Asia/Tokyo:20270121T180000
 DTEND;TZID=Asia/Tokyo:20270121T213000
 SUMMARY:ordinary（DaisyBar）
@@ -74,5 +74,20 @@ DESCRIPTION:開場 18:00／開演 18:30\n出演：おかえり、BOSTERI
  isybar.jp/contact/\nhttps://shimokita-live.com/events/2027-01-21-daisy-b
  9c4f6/
 URL:https://shimokita-live.com/events/2027-01-21-daisy-b9c4f6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-mosaic-e8e1d9@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270201T180000
+DTEND;TZID=Asia/Tokyo:20270201T213000
+SUMMARY:1st Digital Full Album release tour「あの日の、おとのあ
+ しあと ツアー」（MOSAiC）
+LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
+ 沢1F・B1
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ロマンス失敗学
+ 、NEPPA、ユカリ、Ms.RAINY、ミッドナイトシープ\nチケッ
+ ト：https://tiget.net/events/549922\nhttps://shimokita-live.com/events
+ /2027-02-01-mosaic-e8e1d9/
+URL:https://shimokita-live.com/events/2027-02-01-mosaic-e8e1d9/
 END:VEVENT
 END:VCALENDAR

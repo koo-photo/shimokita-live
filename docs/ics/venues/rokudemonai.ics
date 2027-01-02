@@ -17,4 +17,265 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-04-rokudemonai-47b216@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270104T153000
+DTEND;TZID=Asia/Tokyo:20270104T190000
+SUMMARY:サワムカイナイト番外編【サワムカイ10周年×木
+ 曽さんちゅう】（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 15:30／開演 16:00\n出演：木曽さんちゅう
+ 、カトウマサタカ、松野浩介(THE だいじょぶズ)、コク
+ ボユウタ(ビビビ!!!)、渡辺ヒロ(ザ・ラヂオカセッツ)
+ 、直と(SHAKE FILLETS)、トロ(TOODLES)\nhttps://shimokita-live.com/e
+ vents/2027-01-04-rokudemonai-47b216/
+URL:https://shimokita-live.com/events/2027-01-04-rokudemonai-47b216/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-rokudemonai-7d05b8@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270106T183000
+DTEND;TZID=Asia/Tokyo:20270106T220000
+SUMMARY:「絵恋がわくわく」〜新春ツーマンライブ〜（
+ ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：絵恋ちゃん、久
+ 保田雅人（わくわくさん）\nhttps://shimokita-live.com/events/
+ 2027-01-06-rokudemonai-7d05b8/
+URL:https://shimokita-live.com/events/2027-01-06-rokudemonai-7d05b8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-rokudemonai-c75f9f@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270107T163000
+DTEND;TZID=Asia/Tokyo:20270107T200000
+SUMMARY:"VALENTIA NEW YEAR GIG" 2venue circuit（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 16:30／開演 16:50\n出演：Aqueduct、Aut of Stock
+ 、DaLiL Black、kasabuta、LOUD BEAST、LUDENS、NEWT、SECOND OF MISSI
+ ON\nhttps://shimokita-live.com/events/2027-01-07-rokudemonai-c75f9f/
+URL:https://shimokita-live.com/events/2027-01-07-rokudemonai-c75f9f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-rokudemonai-6877ce@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270109T103000
+DTEND;TZID=Asia/Tokyo:20270109T140000
+SUMMARY:「新春！真昼の爆音」（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 10:30／開演 10:50\n出演：Neroid、Entique、Sink
+  Blue、ひみつきち\nhttps://shimokita-live.com/events/2027-01-09-ro
+ kudemonai-6877ce/
+URL:https://shimokita-live.com/events/2027-01-09-rokudemonai-6877ce/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-rokudemonai-eb778c@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270109T163000
+DTEND;TZID=Asia/Tokyo:20270109T200000
+SUMMARY:【新春弾き語り暴動】（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 16:30／開演 17:00\n出演：シモダコータ、
+ 竹村駿(THE RAPTOLS)、伊東隼人(The Endrolls)、ツチハシノブ
+ ユキ、和田純次（円盤少女）、ナガノゴウ\nhttps://shimo
+ kita-live.com/events/2027-01-09-rokudemonai-eb778c/
+URL:https://shimokita-live.com/events/2027-01-09-rokudemonai-eb778c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-rokudemonai-0439a1@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270110T113000
+DTEND;TZID=Asia/Tokyo:20270110T150000
+SUMMARY:「小熊と鳥海 じょいJOYジョイントリサイタル」
+ （ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 11:30／開演 12:00\n出演：小熊あやめ\nhttps:
+ //shimokita-live.com/events/2027-01-10-rokudemonai-0439a1/
+URL:https://shimokita-live.com/events/2027-01-10-rokudemonai-0439a1/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-rokudemonai-9a387f@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270110T160000
+DTEND;TZID=Asia/Tokyo:20270110T193000
+SUMMARY:「今年最初のお願いしました！」第1部（ろくで
+ もない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 16:00／開演 16:30\n出演：中田ちさと\nhttps:
+ //shimokita-live.com/events/2027-01-10-rokudemonai-9a387f/
+URL:https://shimokita-live.com/events/2027-01-10-rokudemonai-9a387f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-rokudemonai-edc85e@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270113T180000
+DTEND;TZID=Asia/Tokyo:20270113T213000
+SUMMARY:『指を鳴らせ vol.17』（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：BUG、VISION、THE HEAD
+ GEARS、RockDemocracy(弾き語り)、Led List、Sally Fizz Robber\nhttp
+ s://shimokita-live.com/events/2027-01-13-rokudemonai-edc85e/
+URL:https://shimokita-live.com/events/2027-01-13-rokudemonai-edc85e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-rokudemonai-1e8345@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270115T180000
+DTEND;TZID=Asia/Tokyo:20270115T213000
+SUMMARY:音友 トーク&アコースティックライブ「袴で新年
+ 会2027」（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：音友、貘、mag、
+ サトシ、seiya\nhttps://shimokita-live.com/events/2027-01-15-rokudemo
+ nai-1e8345/
+URL:https://shimokita-live.com/events/2027-01-15-rokudemonai-1e8345/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-rokudemonai-8e759d@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270116T110000
+DTEND;TZID=Asia/Tokyo:20270116T143000
+SUMMARY:andmerry.presents BAND merry. MINIワンマン（ろくでもな
+ い夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 11:00／開演 11:30\n出演：BAND merry.\nhttps://sh
+ imokita-live.com/events/2027-01-16-rokudemonai-8e759d/
+URL:https://shimokita-live.com/events/2027-01-16-rokudemonai-8e759d/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-rokudemonai-09a9ac@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270117T123000
+DTEND;TZID=Asia/Tokyo:20270117T160000
+SUMMARY:「今年最初のお願いしました！」第1部（ろくで
+ もない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 12:30／開演 13:00\n出演：CHICKEN BLOW THE IDOL\n
+ https://shimokita-live.com/events/2027-01-17-rokudemonai-09a9ac/
+URL:https://shimokita-live.com/events/2027-01-17-rokudemonai-09a9ac/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-rokudemonai-24f79f@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270118T180000
+DTEND;TZID=Asia/Tokyo:20270118T213000
+SUMMARY:オシャレキゾク60（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ラフベリーディ
+ ッティーズ、ニャー♡ウェイヴ、スターレフト・キッ
+ ド(SUGAMOプロレス)、ヤギヌマメイ、中板橋へそりんち
+ ょ！\nhttps://shimokita-live.com/events/2027-01-18-rokudemonai-24f79f/
+URL:https://shimokita-live.com/events/2027-01-18-rokudemonai-24f79f/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-rokudemonai-59a465@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270119T180000
+DTEND;TZID=Asia/Tokyo:20270119T213000
+SUMMARY:「今夜、下北沢で」（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：タマキング、サ
+ ーカス船のプッケ、矢澤壮太、AC!U GROMOV CHIMAIRA、SHAKTPU
+ NK、HEAVYMETALTHUNDER!!!\nhttps://shimokita-live.com/events/2027-01-19-
+ rokudemonai-59a465/
+URL:https://shimokita-live.com/events/2027-01-19-rokudemonai-59a465/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-rokudemonai-c55b2a@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270120T183000
+DTEND;TZID=Asia/Tokyo:20270120T220000
+SUMMARY:『マサルさん・ばったちゃんリアルW生誕祭』（
+ ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：ザ・アーリーヌ
+ ードルズ\nhttps://shimokita-live.com/events/2027-01-20-rokudemonai-c
+ 55b2a/
+URL:https://shimokita-live.com/events/2027-01-20-rokudemonai-c55b2a/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-rokudemonai-49e301@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270121T183000
+DTEND;TZID=Asia/Tokyo:20270121T220000
+SUMMARY:「強烈の歌とトークと酒と飯２回目」（ろくで
+ もない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:30／開演 19:00\n出演：強烈\nチケット：
+ https://tiget.net/events/544903\nhttps://shimokita-live.com/events/2027-
+ 01-21-rokudemonai-49e301/
+URL:https://shimokita-live.com/events/2027-01-21-rokudemonai-49e301/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-rokudemonai-59c072@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270122T180000
+DTEND;TZID=Asia/Tokyo:20270122T213000
+SUMMARY:『はじめましてはじめました3回目』（ろくでも
+ ない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：アップアップガ
+ ールズ（仮）、姫事絶対値、2＆、ゆるめるモ！、あ
+ んず【ぽんず本店】、THETRAINTRAINS\nチケット：https://tig
+ et.net/events/545792\nhttps://shimokita-live.com/events/2027-01-22-rokud
+ emonai-59c072/
+URL:https://shimokita-live.com/events/2027-01-22-rokudemonai-59c072/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-rokudemonai-fb1dc2@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270127T180000
+DTEND;TZID=Asia/Tokyo:20270127T213000
+SUMMARY:『指を鳴らせ vol.18』（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:00／開演 18:30\n出演：ROCKISM、The Freaks、
+ ANTI HIMITSU CLUB、REAR END BUMPER\nhttps://shimokita-live.com/events/2
+ 027-01-27-rokudemonai-fb1dc2/
+URL:https://shimokita-live.com/events/2027-01-27-rokudemonai-fb1dc2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-rokudemonai-940d2c@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270130T181500
+DTEND;TZID=Asia/Tokyo:20270130T214500
+SUMMARY:RAKUSEN pre.『落選夜話 vol.03』（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 18:15／開演 18:30\n出演：RAKUSEN、赤気、skoo
+ l shutter、コバヤシコトリとチーム少年ジジイ、Yuto Yun 
+ Yunkers\nhttps://shimokita-live.com/events/2027-01-30-rokudemonai-940d2c
+ /
+URL:https://shimokita-live.com/events/2027-01-30-rokudemonai-940d2c/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-rokudemonai-c455ab@shimokita-live-navi
+DTSTAMP:20270102T155722Z
+DTSTART;TZID=Asia/Tokyo:20270131T170000
+DTEND;TZID=Asia/Tokyo:20270131T203000
+SUMMARY:昭和歌謡ナイト（ろくでもない夜）
+LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
+ ルイビル3F
+DESCRIPTION:開場 17:00／開演 17:00\n出演：暴動天国、CRZCRZ
+ 、和WarlucK樂、原子炉キャンディーズ\nhttps://shimokita-liv
+ e.com/events/2027-01-31-rokudemonai-c455ab/
+URL:https://shimokita-live.com/events/2027-01-31-rokudemonai-c455ab/
+END:VEVENT
 END:VCALENDAR

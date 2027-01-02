@@ -1,11 +1,12 @@
 # シモキタ ライブナビ
 
-> 東京・下北沢のライブハウス20会場のインディーズライブ情報サイト。各会場の公式スケジュールを毎週確認して、公演日・時間・料金・出演者・チケットページをまとめている。運営：カメラマンこうへい（https://koo-photo.jimdosite.com）。最終更新：2026-12-26。
+> 東京・下北沢のライブハウス20会場のインディーズライブ情報サイト。各会場の公式スケジュールを毎週確認して、公演日・時間・料金・出演者・チケットページをまとめている。運営：カメラマンこうへい（https://koo-photo.jimdosite.com）。最終更新：2027-01-03。
 
 ## 主なページ
 
 - [ライブスケジュール（これからの全公演）](https://shimokita-live.com/schedule/)
 - [2027年1月のライブ](https://shimokita-live.com/schedule/2027-01/)
+- [2027年2月のライブ](https://shimokita-live.com/schedule/2027-02/)
 - [今週のおすすめライブ（3本）](https://shimokita-live.com/this-week/)：毎週月曜更新
 - [出演バンド一覧](https://shimokita-live.com/bands/)：バンドごとの出演予定・よく対バンしているバンド
 - [下北沢のライブハウス一覧](https://shimokita-live.com/venues/)：住所・駅からの徒歩分・キャパ・ロッカー
