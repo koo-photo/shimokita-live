@@ -90,6 +90,12 @@ const vids = {};
 if (fs.existsSync(D + '/research/videos.tsv')) for (const l of fs.readFileSync(D + '/research/videos.tsv', 'utf8').split('\n')) { const [n, id] = l.split('\t'); if (n && /^[\w-]{11}$/.test((id || '').trim())) vids[n.trim()] = id.trim(); }
 j.bandVideos = vids;
 
+// ---- 音の雰囲気タグ（research/traits.tsv: バンド名\tタグ,タグ\t出典URL。毎週の更新でAIが公式情報から付ける） ----
+const TRAITS = { loud: '轟音・激しい', emo: 'エモい・胸にくる', dance: '踊れる・ノれる', mellow: 'しっとり・聴き入る', pop: 'キャッチー・口ずさめる', acoustic: '弾き語り・アコースティック', unique: '個性的・実験的' };
+const traits = {};
+if (fs.existsSync(D + '/research/traits.tsv')) for (const l of fs.readFileSync(D + '/research/traits.tsv', 'utf8').split('\n')) { const [n, t, src] = l.split('\t'); if (!n || !t || !/^https?:/.test((src || '').trim())) continue; const ks = t.split(',').map(x => x.trim()).filter(x => TRAITS[x]); if (ks.length) traits[n.trim()] = ks; }
+j.traitNames = TRAITS; j.traits = traits;
+
 // ---- 今週のおすすめ3本（ビルド日から7日間） ----
 {
   const to = new Date(Date.parse(today + 'T00:00:00Z') + 6 * 864e5).toISOString().slice(0, 10);
@@ -112,4 +118,4 @@ const nIcs=0;
 // ---- サイト設定の追加分 ----
 j.site.url = j.site.url || 'https://claude.ai/artifact/R3NTRNJMXfq9PKqM8S7qMH';
 fs.writeFileSync(J, JSON.stringify(j, null, 1));
-console.log('extras: venues', Object.keys(VI).length, 'hot', j.events.filter(e => e.hot && e.date >= today).length, '/', scores.length, 'cut', cut, 'new', j.events.filter(e => e.added === today).length, 'easy', j.events.filter(e => e.easy && e.date >= today).length, 'lastOk', j.events.filter(e => e.lastOk && e.date >= today).length, 'bands', allBands.length, 'videos', Object.keys(vids).length, 'thisWeek', j.thisWeek.picks.map(p => p.label + ':' + p.slug).join(' / '));
+console.log('extras: venues', Object.keys(VI).length, 'hot', j.events.filter(e => e.hot && e.date >= today).length, '/', scores.length, 'cut', cut, 'new', j.events.filter(e => e.added === today).length, 'easy', j.events.filter(e => e.easy && e.date >= today).length, 'lastOk', j.events.filter(e => e.lastOk && e.date >= today).length, 'bands', allBands.length, 'videos', Object.keys(vids).length, 'traits', Object.keys(traits).length, 'thisWeek', j.thisWeek.picks.map(p => p.label + ':' + p.slug).join(' / '));

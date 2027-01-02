@@ -100,6 +100,7 @@ h2{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:clamp(19
 `;
 const header = `<header class="sh-top"><div class="sw"><a class="lg" href="/">${SITE}</a><nav aria-label="メイン"><a href="/schedule/">スケジュール</a><a href="/shindan/">診断</a><a href="/bands/">バンド</a><a href="/venues/">ライブハウス</a><a href="/guide/">はじめての方へ</a><a href="/my/">マイリスト</a></nav></div></header>`;
 const footer = `<footer class="sf"><div class="sw"><nav aria-label="サイト内リンク"><a href="/">トップ</a><a href="/schedule/">ライブスケジュール</a><a href="/this-week/">今週のおすすめ</a><a href="/bands/">出演バンド一覧</a><a href="/venues/">下北沢のライブハウス一覧</a><a href="/guide/">はじめてのライブハウス</a><a href="/shindan/">おすすめ診断</a><a href="/listing/">掲載・ピックアップのご相談</a><a href="/about/">製作者について</a></nav><p>運営：${esc(j.site.creator.name)}（<a href="${esc(j.site.creator.x)}" rel="noopener">X</a>・<a href="${esc(j.site.creator.instagram)}" rel="noopener">Instagram</a>）／情報は各会場の公式スケジュールをもとに毎週更新しています（最終更新 ${esc(j.updated)}）。最新の情報は会場・主催者の発表をご確認ください。</p></div></footer>`;
+const GA = j.site.gaId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${j.site.gaId}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${j.site.gaId}');</script>` : '';
 const TABBAR = (app.match(/<nav class="tabbar"[\s\S]*?<\/nav>/) || [''])[0];
 const page = ({ title, desc, p, body, ld = [], type = 'website', noindex = false }) => `<!DOCTYPE html>
 <html lang="ja">
@@ -121,6 +122,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:t
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
 <link rel="stylesheet" href="/assets/page.css">
 ${ld.map(jsonld).join('\n')}
+${GA}
 </head>
 <body>
 ${header}
@@ -218,6 +220,8 @@ ${list.length ? `<ul class="evl">${list.map(evRow).join('')}</ul>` : '<p>掲載�
 const bandEv = {}; for (const e of EV) for (const b of e.lineup) (bandEv[b] = bandEv[b] || []).push(e);
 const co = {}; for (const e of EV) { if (e.lineup.length < 2 || e.lineup.length > 15) continue; for (const a of e.lineup) for (const b of e.lineup) if (a !== b) { co[a] = co[a] || {}; co[a][b] = (co[a][b] || 0) + 1; } }
 let nBand = 0;
+const SIMM = new Map(); if (j.sim) j.sim.nb.forEach((l, i) => { if (l.length) SIMM.set(j.sim.names[i], l.map(([k, x]) => [j.sim.names[k], x])); });
+const TRN = j.traitNames || {}, TRT = j.traits || {};
 for (const [b, slug] of Object.entries(BS)) {
   const all = bandEv[b] || [], fut = all.filter(e => e.date >= today), past = all.filter(e => e.date < today).reverse();
   const p = `/bands/${slug}/`, g = genreLabel(b);
@@ -230,6 +234,7 @@ for (const [b, slug] of Object.entries(BS)) {
 <p class="lead">${fut.length ? `${esc(b)}の下北沢でのライブ出演予定は${fut.length}公演（${esc(j.updated)}時点）。${vs.length ? esc(vs.slice(0, 4).join('、')) + 'などに出演しています。' : ''}` : `${esc(b)}の下北沢での出演予定は、いまは掲載していません。`}</p>
 <dl class="facts">
 <dt>ジャンル</dt><dd>${g ? esc(g.txt) + (g.inf ? `<br><span class="note">推定：${g.inf.via && g.inf.via.length ? esc(g.inf.via.join('、')) + 'との対バンから' : '過去の対バンの傾向から'}</span>` : g.src ? `<br><span class="note">${esc(g.src)}より</span>` : '') : '未登録'}</dd>
+${(TRT[b] || []).length ? `<dt>雰囲気</dt><dd>${esc(TRT[b].map(t => TRN[t]).join('・'))}</dd>` : ''}
 <dt>出演予定</dt><dd>${fut.length ? `${fut.length}公演・次回 ${dlabel(fut[0].date)} ${esc(vname(V[fut[0].venue]))}` : 'いまは掲載なし'}</dd>
 </dl>
 <div class="btns"><a class="btn r" href="${ytSearch(b)}" rel="noopener">YouTubeで聴く</a><a class="btn" href="https://open.spotify.com/search/${encodeURIComponent(b)}" rel="noopener">Spotify</a><a class="btn" href="https://music.apple.com/jp/search?term=${encodeURIComponent(b)}" rel="noopener">Apple Music</a><a class="btn" href="https://x.com/search?q=${encodeURIComponent(b)}" rel="noopener">Xで最新情報</a></div>
@@ -239,6 +244,7 @@ ${fut.length ? `<ul class="evl">${fut.map(evRow).join('')}</ul>` : '<p>いま掲
 <div class="btns">${subBtns(`/ics/bands/${slug}.ics`, b + 'の出演予定')}</div>
 <p class="note">購読すると、${esc(b)}の下北沢での新しい出演予定が、毎週の更新のたびにカレンダーへ自動で追加されます。</p>
 ${mates.length ? `<h2>よく対バンしているバンド</h2><ul class="blinks">${mates.map(([m, n]) => `<li><a href="${bandPath(m)}">${esc(m)}<small>${n}回</small></a></li>`).join('')}</ul><p class="note">掲載中の公演で同じ日に出演した回数です。好みが近いバンドを探すときの参考にどうぞ。</p>` : ''}
+${(SIMM.get(b) || []).length ? `<h2>近いバンド</h2><ul class="blinks">${SIMM.get(b).map(([m, x]) => `<li><a href="${bandPath(m)}">${esc(m)}<small>${x}%</small></a></li>`).join('')}</ul><p class="note">下北沢の対バンのつながりから学習した「近さ」です。直接共演していなくても、同じバンドとよく対バンしているバンドが近くなります。</p>` : ''}
 ${past.length ? `<h2>最近の出演</h2><ul class="evl">${past.slice(0, 6).map(evRow).join('')}</ul>` : ''}`;
   write(p + 'index.html', page({ title: `${b}のライブ出演予定（下北沢）｜${SITE}`, desc: `${b}の下北沢でのライブ出演予定${fut.length ? fut.length + '公演' : ''}。${fut.length ? '次回は' + dfull(fut[0].date) + '・' + vname(V[fut[0].venue]) + '。' : ''}${g ? 'ジャンル：' + g.txt + '。' : ''}${mates.length ? 'よく対バンしているバンド：' + mates.slice(0, 4).map(x => x[0]).join('、') + '。' : ''}`.slice(0, 160), p, body, noindex: !fut.length, ld: [ld, { '@context': 'https://schema.org', ...crumbs([['トップ', '/'], ['出演バンド一覧', '/bands/'], [b, p]]) }] }));
   write(`/ics/bands/${slug}.ics`, icsCal(fut, `${b}の下北沢ライブ（シモキタ ライブナビ）`));
@@ -292,6 +298,7 @@ const appPage = ({ pg, p, title, desc, h1, lead, trail, show, css = '', extra = 
 <link rel="canonical" href="${url(p)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url(p)}"><meta property="og:image" content="${url('/og.png')}"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
 ${ld.map(jsonld).join('\n')}
+${GA}
 <style>body>section${show.map(id => `:not(#${id})`).join('')}{display:none!important}${home ? '' : 'body>section:not(#xtra)>.wrap>.sh:first-child>h2,body>section:not(#xtra)>.wrap>h2:first-child{display:none}body>section:not(#xtra):not(#top){padding-top:clamp(8px,2vw,16px)}'}${css}</style>`;
   const ph = home ? '' : `<div class="phead"><div class="wrap"><nav class="crumb" aria-label="パンくずリスト"><a href="/">トップ</a>${(trail || []).map(([n, q]) => ` ＞ <a href="${q}">${esc(n)}</a>`).join('')} ＞ <span aria-current="page">${esc(h1)}</span></nav><h1>${esc(h1)}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></div>`;
   return app.replace('<html lang="ja">', `<html lang="ja" data-page="${pg}">`).replace(/<title>[\s\S]*?<\/title>/, hd)
@@ -317,7 +324,7 @@ write('/my/index.html', appPage({ pg: 'my', p: '/my/', noindex: true, title: `�
 // 掲載依頼
 write('/listing/index.html', appPage({ pg: 'listing', p: '/listing/', title: `掲載・ピックアップのご相談｜${SITE}`, desc: `下北沢の公演のスケジュール掲載（無料）・情報の修正・ピックアップ枠のご相談はこちら。フォームで文面をつくって、Gmail・メール・DMで送れます。`, h1: '掲載・ピックアップのご相談', lead: 'バンド・主催者・ライブハウスの方へ。スケジュール掲載は無料です。', show: ['listing'], ld: [bcLD([['トップ', '/'], ['掲載・ピックアップのご相談', '/listing/']])] }));
 // 製作者について
-const aboutExtra = `<h2>このサイトについて</h2><p>${SITE}は、「インディーズのライブに行ってみたいけど、どうやって探せばいいかわからない」人のための、下北沢のライブ情報サイトです。</p><dl class="facts"><dt>運営</dt><dd>${esc(c.name)}（バンドのライブ写真・MV撮影）</dd><dt>SNS</dt><dd><a href="${esc(c.x)}" rel="noopener">X（@${esc(c.handle)}）</a>／<a href="${esc(c.instagram)}" rel="noopener">Instagram</a></dd><dt>Webサイト</dt><dd><a href="${esc(c.web)}" rel="noopener">${esc(c.web)}</a></dd>${j.site.listing && j.site.listing.email ? `<dt>お問い合わせ</dt><dd>${esc(j.site.listing.email)}</dd>` : ''}</dl><h3>掲載情報について</h3><p>下北沢のライブハウス${j.venues.length}会場の公式スケジュールを毎週確認し、公演日・時間・料金・出演者・チケットページを掲載しています。出演者のジャンルは、各アーティストのジャンル登録や共演の傾向をもとにした目安です。会場のキャパ・ロッカーなどはチケットサイトや紹介記事の情報です。</p><p>内容は変更になることがあります。最新の情報は会場・主催者の発表をご確認ください。誤りや掲載の依頼は<a href="/listing/">掲載・ピックアップのご相談</a>からお知らせください。</p><p class="note">最終更新：${esc(j.updated)}</p>`;
+const aboutExtra = `<h2>このサイトについて</h2><p>${SITE}は、「インディーズのライブに行ってみたいけど、どうやって探せばいいかわからない」人のための、下北沢のライブ情報サイトです。</p><dl class="facts"><dt>運営</dt><dd>${esc(c.name)}（バンドのライブ写真・MV撮影）</dd><dt>SNS</dt><dd><a href="${esc(c.x)}" rel="noopener">X（@${esc(c.handle)}）</a>／<a href="${esc(c.instagram)}" rel="noopener">Instagram</a></dd><dt>Webサイト</dt><dd><a href="${esc(c.web)}" rel="noopener">${esc(c.web)}</a></dd>${j.site.listing && j.site.listing.email ? `<dt>お問い合わせ</dt><dd>${esc(j.site.listing.email)}</dd>` : ''}</dl><h3>掲載情報について</h3><p>下北沢のライブハウス${j.venues.length}会場の公式スケジュールを毎週確認し、公演日・時間・料金・出演者・チケットページを掲載しています。出演者のジャンルは、各アーティストのジャンル登録や共演の傾向をもとにした目安です。会場のキャパ・ロッカーなどはチケットサイトや紹介記事の情報です。</p><p>内容は変更になることがあります。最新の情報は会場・主催者の発表をご確認ください。誤りや掲載の依頼は<a href="/listing/">掲載・ピックアップのご相談</a>からお知らせください。</p>${j.site.gaId ? '<h3>アクセス解析について</h3><p>サイトをよくするために、Googleアナリティクスでアクセス状況と、診断の「合ってた／あまり合ってない」などの操作を、個人が分からない形で集計しています。Googleアナリティクスはクッキーを使います。ブラウザの設定でクッキーを無効にすると、集計されません。</p>' : ''}<p class="note">最終更新：${esc(j.updated)}</p>`;
 write('/about/index.html', appPage({ pg: 'about', p: '/about/', title: `製作者について・運営者情報｜${SITE}`, desc: `${SITE}を作っている${c.name}の紹介と、掲載情報の集め方・更新頻度・お問い合わせ先。`, h1: '製作者について', lead: '', show: ['creator', 'xtra'], extra: aboutExtra, ld: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: '製作者について', url: url('/about/'), mainEntity: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram, c.web] } }, bcLD([['トップ', '/'], ['製作者について', '/about/']])] }));
 const jj = JSON.parse(JSON.stringify(j)); jj.site.static = true; jj.site.baseUrl = BASE;
 write('/events.json', JSON.stringify(jj));
