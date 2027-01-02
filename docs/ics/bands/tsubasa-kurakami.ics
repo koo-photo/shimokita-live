@@ -17,15 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-26-waver-b05fde@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T180000
-DTEND;TZID=Asia/Tokyo:20261226T213000
-SUMMARY:Tsubasa Kurakami『2nd ONE MAN LIVE』（WAVER）
-LOCATION:下北沢WAVER 東京都世田谷区北沢2-14-13 B1F
-DESCRIPTION:開場 18:00／開演 18:45\n出演：Tsubasa Kurakami\nhttps
- ://shimokita-live.com/events/2026-12-26-waver-b05fde/
-URL:https://shimokita-live.com/events/2026-12-26-waver-b05fde/
-END:VEVENT
 END:VCALENDAR

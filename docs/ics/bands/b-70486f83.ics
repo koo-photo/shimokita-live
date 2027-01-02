@@ -17,18 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-28-rokudemonai-80b0af@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T193000
-DTEND;TZID=Asia/Tokyo:20261228T230000
-SUMMARY:十四代目トイレの花子さん ワンマン（ろくでも
- ない夜）
-LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
- ルイビル3F
-DESCRIPTION:開場 19:30／開演 20:00\n出演：十四代目トイレ
- の花子さん\nhttps://shimokita-live.com/events/2026-12-28-rokudemona
- i-80b0af/
-URL:https://shimokita-live.com/events/2026-12-28-rokudemonai-80b0af/
-END:VEVENT
 END:VCALENDAR

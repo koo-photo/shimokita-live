@@ -18,39 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-30-flowers-56022f@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261230T100000
-DTEND;TZID=Asia/Tokyo:20261230T133000
-SUMMARY:ENDSCAPE×Cue presents.『Flowers LOFT COUNT DOWN SPECIAL〜Good 
- bye 2026〜』（Flowers Loft）
-LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
- A FRONT B1
-DESCRIPTION:開場 10:00／開演 10:20\n出演：チセツナガラ、
- ハイドアウト、Shawoo、Slimy Morning、アイジロ。、ウマ
- シカて、月追う彼方、パキルカ、ミナトロジカ、ミル
- ミールズ、メトロワ、ヨルノピクニック、Esteban、Navy 
- HERETIC、night roomers\nチケット：https://www.loft-prj.co.jp/sched
- ule/flowersloft/368854\nhttps://shimokita-live.com/events/2026-12-30-flo
- wers-56022f/
-URL:https://shimokita-live.com/events/2026-12-30-flowers-56022f/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-chikamatsu-28e799@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T190000
-DTEND;TZID=Asia/Tokyo:20261231T223000
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.6（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:開場 19:00／開演 19:30\n出演：明くる夜の羊、OR
- CALAND、月追う彼方、Chimothy→、ミッドナイトシープ\nht
- tps://shimokita-live.com/events/2026-12-31-chikamatsu-28e799/
-URL:https://shimokita-live.com/events/2026-12-31-chikamatsu-28e799/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-31-flowers-7efb48@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270131T183000
 DTEND;TZID=Asia/Tokyo:20270131T220000
 SUMMARY:「月追う彼方の新年会 2027」（Flowers Loft）

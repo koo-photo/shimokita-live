@@ -18,48 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-29-chikamatsu-514fd9@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.4（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:出演：Navy HERETIC、プルスタンス、マクラ、Fuse
- e、メトロワ、サウルス、Seskimo、イロムク、ココラシ
- カ\nhttps://shimokita-live.com/events/2026-12-29-chikamatsu-514fd9/
-URL:https://shimokita-live.com/events/2026-12-29-chikamatsu-514fd9/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-holic-504c02@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day3（LIVEHOLI
- C）
-LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
- 5F
-DESCRIPTION:出演：プルスタンス、未完成のプライリスト
- 、零9世代、みじんこらっく、アイジロ。\nhttps://shimoki
- ta-live.com/events/2026-12-30-holic-504c02/
-URL:https://shimokita-live.com/events/2026-12-30-holic-504c02/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-mosaic-ea26d6@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:COUNTDOWN MOSAiC 2026➤2027（MOSAiC）
-LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
- 沢1F・B1
-DESCRIPTION:出演：ウマシカて、ORCALAND、kogare、tonerico、ハ
- イドアウト、プルスタンス\nhttps://shimokita-live.com/events/
- 2026-12-31-mosaic-ea26d6/
-URL:https://shimokita-live.com/events/2026-12-31-mosaic-ea26d6/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-18-shelter-5993da@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270118T180000
 DTEND;TZID=Asia/Tokyo:20270118T213000
 SUMMARY:プルスタンス presents “ONE STEP”（SHELTER）

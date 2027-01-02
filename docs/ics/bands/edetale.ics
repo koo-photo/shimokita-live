@@ -18,22 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-chikamatsu-8c8d65@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T133000
-DTEND;TZID=Asia/Tokyo:20261226T170000
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.1（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:開場 13:30／開演 14:00\n出演：ライラックヘイ
- ジー、kogare、みじんこらっく、.99、Emanone、Edetale、エ
- ンプティルーム\nhttps://shimokita-live.com/events/2026-12-26-chik
- amatsu-8c8d65/
-URL:https://shimokita-live.com/events/2026-12-26-chikamatsu-8c8d65/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-31-holic-7541e2@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270131T113000
 DTEND;TZID=Asia/Tokyo:20270131T150000
 SUMMARY:かけらを拾い集めて（LIVEHOLIC）

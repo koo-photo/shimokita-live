@@ -18,36 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-30-mosaic-f6ffc1@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:COUNTDOWN MOSAiC 2026➤2027（MOSAiC）
-LOCATION:下北沢MOSAiC 東京都世田谷区北沢2-2-14 モアイ茶
- 沢1F・B1
-DESCRIPTION:出演：ENEMY FLECK、スランプガール、Viewtrade、
- フジタカコ、プライドの高い深夜のコンビニアルバイ
- ト、Blue rose paradigm、「夜と同時に、動き出す。」、レ
- イラ\nhttps://shimokita-live.com/events/2026-12-30-mosaic-f6ffc1/
-URL:https://shimokita-live.com/events/2026-12-30-mosaic-f6ffc1/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-chikamatsu-a59a25@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.5（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:出演：プライドの高い深夜のコンビニアルバ
- イト、レイラ、ノーボアダムズ、東京パピーズ、弁天
- ランド、マイアミパーティ\nhttps://shimokita-live.com/events/
- 2026-12-30-chikamatsu-a59a25/
-URL:https://shimokita-live.com/events/2026-12-30-chikamatsu-a59a25/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-06-daisy-2de3e9@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270106T190000
 DTEND;TZID=Asia/Tokyo:20270106T223000
 SUMMARY:serial experiments（DaisyBar）
@@ -61,7 +33,7 @@ URL:https://shimokita-live.com/events/2027-01-06-daisy-2de3e9/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-shelter-ae422c@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270119T183000
 DTEND;TZID=Asia/Tokyo:20270119T220000
 SUMMARY:otona ni nattemo × 下北沢SHELTER 連続企画 『下北沢を
@@ -76,7 +48,7 @@ URL:https://shimokita-live.com/events/2027-01-19-shelter-ae422c/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-shelter-55ecdd@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270122T183000
 DTEND;TZID=Asia/Tokyo:20270122T220000
 SUMMARY:『tiny spark!』（SHELTER）

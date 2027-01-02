@@ -17,37 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-26-basement-812bde@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T183000
-DTEND;TZID=Asia/Tokyo:20261226T220000
-SUMMARY:BLAST JAMS!!（BASEMENTBAR・THREE同時開催）（BASEMENTBAR
- ）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開演 18:30\n出演：ALL MIX SPBAND、Glimpse Group、Hi-No
- mady、QUINCANPOIX、Rojo、Souta and The Blitz Attack Boys、The Boing
- 、The Memphis Bell、The Rolling Papers、Bobby's bar、bocca、アハ
- 体験、ジェニジェニ、すてばち、はたはた、フーテン
- 族、マイティマウンテンズ、有刺鉄戦\nhttps://shimokita-l
- ive.com/events/2026-12-26-basement-812bde/
-URL:https://shimokita-live.com/events/2026-12-26-basement-812bde/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-basement-ea7627@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T190000
-DTEND;TZID=Asia/Tokyo:20261231T223000
-SUMMARY:CALABASH COUNTDOWN PARTY 2026-2027（BASEMENTBAR・THREE）（BAS
- EMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 19:00\n出演：Fine\,Great、Glimpse Group、CheChe
- 、Dead By Inches、Fried Banana Shop、Giallo、GeGeGe、o_all、から
- 探し、からくりごっこ、砂の壁、年齢バンド、マイテ
- ィマウンテンズ、パターソン\nhttps://shimokita-live.com/even
- ts/2026-12-31-basement-ea7627/
-URL:https://shimokita-live.com/events/2026-12-31-basement-ea7627/
-END:VEVENT
 END:VCALENDAR

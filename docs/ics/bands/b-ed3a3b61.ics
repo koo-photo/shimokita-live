@@ -17,16 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-28-rokudemonai-eebf33@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T153000
-DTEND;TZID=Asia/Tokyo:20261228T190000
-SUMMARY:中村ピアノ ワンマン（ろくでもない夜）
-LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
- ルイビル3F
-DESCRIPTION:開場 15:30／開演 16:00\n出演：中村ピアノ\nhttps:
- //shimokita-live.com/events/2026-12-28-rokudemonai-eebf33/
-URL:https://shimokita-live.com/events/2026-12-28-rokudemonai-eebf33/
-END:VEVENT
 END:VCALENDAR

@@ -18,50 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-29-holic-7ab30e@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261229T130000
-DTEND;TZID=Asia/Tokyo:20261229T163000
-SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day2（LIVEHOLI
- C）
-LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
- 5F
-DESCRIPTION:開場 13:00／開演 13:30\n出演：弱社男性、栗沢
- 踊ル者、Sick the Tale、LAND SMITH、UNSER、スロウ、Cabooon、
- 赤塚壮太、アメリカンヴィンテージガール、ヒューマ
- ンエラー、GO SEE REGRET\nhttps://shimokita-live.com/events/2026-12-
- 29-holic-7ab30e/
-URL:https://shimokita-live.com/events/2026-12-29-holic-7ab30e/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-daisy-13c6ac@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:DaisyBar COUNT DOWN ordinary（DaisyBar）
-LOCATION:下北沢DaisyBar 東京都世田谷区北沢2-2-3 エルサン
- ト北沢B1
-DESCRIPTION:出演：もしもFortissimo、Mimosa、去勢、弱社男性
- 、Blue rose paradigm、sidewynder、ぬま (band set)、low's\nチケ
- ット：https://giggs.eggs.mu/vCxMqTs\nhttps://shimokita-live.com/event
- s/2026-12-30-daisy-13c6ac/
-URL:https://shimokita-live.com/events/2026-12-30-daisy-13c6ac/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-waver-dcb3ac@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261230T142000
-DTEND;TZID=Asia/Tokyo:20261230T175000
-SUMMARY:『COUNTDOWN WAVER 2026』（WAVER）
-LOCATION:下北沢WAVER 東京都世田谷区北沢2-14-13 B1F
-DESCRIPTION:開場 14:20／開演 14:35\n出演：ManKind、Lux pipe、UN
- SER、トリケラトプス、Mimosa、ウミトラ、弱社男性、蝙
- 蝠、鳥葬\nhttps://shimokita-live.com/events/2026-12-30-waver-dcb3ac/
-URL:https://shimokita-live.com/events/2026-12-30-waver-dcb3ac/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-05-mosaic-77e366@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270105T173000
 DTEND;TZID=Asia/Tokyo:20270105T210000
 SUMMARY:Eggs×MOSAiC pre. 『アオキハルヘ vol.17』（MOSAiC）
@@ -76,7 +34,7 @@ URL:https://shimokita-live.com/events/2027-01-05-mosaic-77e366/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-daisy-b9c4f6@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270121T180000
 DTEND;TZID=Asia/Tokyo:20270121T213000
 SUMMARY:ordinary（DaisyBar）
@@ -90,7 +48,7 @@ URL:https://shimokita-live.com/events/2027-01-21-daisy-b9c4f6/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-chikamatsu-89ddc3@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270126T171500
 DTEND;TZID=Asia/Tokyo:20270126T204500
 SUMMARY:『CHIKAMATSU SAMPLER 2027』収録アーティスト選考ライ

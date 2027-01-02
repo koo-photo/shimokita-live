@@ -17,17 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-27-reg-d3219b@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T180000
-DTEND;TZID=Asia/Tokyo:20261227T213000
-SUMMARY:詞画聲 3rd Oneman “向き合え”（ReG）
-LOCATION:下北沢ReG 東京都世田谷区代沢5-30-10 アール下北
- 沢B1F
-DESCRIPTION:開場 18:00／開演 19:00\n出演：詞画聲\nチケット
- ：https://livepocket.jp/e/eqs1y\nhttps://shimokita-live.com/events/2026
- -12-27-reg-d3219b/
-URL:https://shimokita-live.com/events/2026-12-27-reg-d3219b/
-END:VEVENT
 END:VCALENDAR

@@ -300,7 +300,7 @@ ${ld.map(jsonld).join('\n')}
 };
 const bcLD = (list) => ({ '@context': 'https://schema.org', ...crumbs(list) });
 // トップ
-write('/index.html', appPage({ pg: 'home', p: '/', home: true, title: topTitle, desc: topDesc, show: ['pick', 'top', 'week', 'next'], css: '#finder{display:none!important}#top .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:14em}', extra: '', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE, url: url('/'), inLanguage: 'ja', description: topDesc, publisher: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram] } }] }).replace('<footer>', staticLinks + '\n<footer>'));
+write('/index.html', appPage({ pg: 'home', p: '/', home: true, title: topTitle, desc: topDesc, show: ['pick', 'top', 'week', 'next'], css: '#finder{display:none!important}#top .wrap{grid-template-columns:minmax(0,1fr)!important}.hero h1{max-width:none}', extra: '', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE, url: url('/'), inLanguage: 'ja', description: topDesc, publisher: { '@type': 'Person', name: c.name, url: c.web, sameAs: [c.x, c.instagram] } }] }).replace('<footer>', staticLinks + '\n<footer>'));
 // スケジュール
 write('/schedule/index.html', appPage({ pg: 'schedule', p: '/schedule/', title: `下北沢のライブスケジュール（インディーズ）｜${SITE}`, desc: `下北沢のライブハウス${j.venues.length}会場で、これから開催されるインディーズライブ${future.length}公演。今夜・今週末・予算・時間帯・ジャンルで絞り込めます。毎週更新。`, h1: '下北沢のライブスケジュール', lead: `ライブハウス${j.venues.length}会場の${future.length}公演（${esc(j.updated)}更新）。上のボタンや条件で絞り込めます。`, show: ['schedule', 'xtra'], extra: `<h2>月別のスケジュール</h2>${monthNav('')}`, ld: [bcLD([['トップ', '/'], ['ライブスケジュール', '/schedule/']])] }));
 // 診断

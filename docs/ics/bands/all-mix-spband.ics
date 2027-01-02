@@ -17,21 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-26-basement-812bde@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T183000
-DTEND;TZID=Asia/Tokyo:20261226T220000
-SUMMARY:BLAST JAMS!!（BASEMENTBAR・THREE同時開催）（BASEMENTBAR
- ）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開演 18:30\n出演：ALL MIX SPBAND、Glimpse Group、Hi-No
- mady、QUINCANPOIX、Rojo、Souta and The Blitz Attack Boys、The Boing
- 、The Memphis Bell、The Rolling Papers、Bobby's bar、bocca、アハ
- 体験、ジェニジェニ、すてばち、はたはた、フーテン
- 族、マイティマウンテンズ、有刺鉄戦\nhttps://shimokita-l
- ive.com/events/2026-12-26-basement-812bde/
-URL:https://shimokita-live.com/events/2026-12-26-basement-812bde/
-END:VEVENT
 END:VCALENDAR

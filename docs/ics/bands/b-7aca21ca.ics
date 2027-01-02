@@ -18,24 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-livehaus-cadf72@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T140000
-DTEND;TZID=Asia/Tokyo:20261231T173000
-SUMMARY:GOODBYE 2026 / HALLO 2027（LIVE HAUS）
-LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
- 1F
-DESCRIPTION:開場 14:00／開演 14:00\n出演：小西康陽、ロボ
- 宙 & VIDEOTAPEMUSIC、It's My Pleasure、TUCKER、でぶコーネリア
- スEX、MEGA X、THREE RING CIRCUS、OCHA∞ME、エンヤコーラー
- ズ feat. おきゃなぴー\nチケット：https://livehaus.jp/event/2
- 0261231-f6ff18/\nhttps://shimokita-live.com/events/2026-12-31-livehaus-c
- adf72/
-URL:https://shimokita-live.com/events/2026-12-31-livehaus-cadf72/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-15-mona-2953f7@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270115T190000
 DTEND;TZID=Asia/Tokyo:20270115T223000
 SUMMARY:コーヒーハウス・モナレコーズ（mona records）

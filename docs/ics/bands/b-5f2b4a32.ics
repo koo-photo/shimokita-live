@@ -17,17 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-29-rokudemonai-9e0812@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261229T193000
-DTEND;TZID=Asia/Tokyo:20261229T230000
-SUMMARY:森田理紗子（きみとバンド）ワンマン（ろくで
- もない夜）
-LOCATION:下北沢ろくでもない夜 東京都世田谷区北沢2-6-5 
- ルイビル3F
-DESCRIPTION:開場 19:30／開演 20:00\n出演：森田理紗子\nhttps:
- //shimokita-live.com/events/2026-12-29-rokudemonai-9e0812/
-URL:https://shimokita-live.com/events/2026-12-29-rokudemonai-9e0812/
-END:VEVENT
 END:VCALENDAR

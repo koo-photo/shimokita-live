@@ -17,32 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-26-chikamatsu-8c8d65@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T133000
-DTEND;TZID=Asia/Tokyo:20261226T170000
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.1（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:開場 13:30／開演 14:00\n出演：ライラックヘイ
- ジー、kogare、みじんこらっく、.99、Emanone、Edetale、エ
- ンプティルーム\nhttps://shimokita-live.com/events/2026-12-26-chik
- amatsu-8c8d65/
-URL:https://shimokita-live.com/events/2026-12-26-chikamatsu-8c8d65/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-holic-504c02@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:LIVEHOLIC presents COUNT DOWN SPECIAL 2026→2027 day3（LIVEHOLI
- C）
-LOCATION:下北沢LIVEHOLIC 東京都世田谷区北沢2-6-5 ルイビル
- 5F
-DESCRIPTION:出演：プルスタンス、未完成のプライリスト
- 、零9世代、みじんこらっく、アイジロ。\nhttps://shimoki
- ta-live.com/events/2026-12-30-holic-504c02/
-URL:https://shimokita-live.com/events/2026-12-30-holic-504c02/
-END:VEVENT
 END:VCALENDAR

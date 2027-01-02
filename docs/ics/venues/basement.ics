@@ -18,106 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-basement-812bde@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T183000
-DTEND;TZID=Asia/Tokyo:20261226T220000
-SUMMARY:BLAST JAMS!!（BASEMENTBAR・THREE同時開催）（BASEMENTBAR
- ）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開演 18:30\n出演：ALL MIX SPBAND、Glimpse Group、Hi-No
- mady、QUINCANPOIX、Rojo、Souta and The Blitz Attack Boys、The Boing
- 、The Memphis Bell、The Rolling Papers、Bobby's bar、bocca、アハ
- 体験、ジェニジェニ、すてばち、はたはた、フーテン
- 族、マイティマウンテンズ、有刺鉄戦\nhttps://shimokita-l
- ive.com/events/2026-12-26-basement-812bde/
-URL:https://shimokita-live.com/events/2026-12-26-basement-812bde/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-basement-8cc2b1@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T120000
-DTEND;TZID=Asia/Tokyo:20261227T153000
-SUMMARY:Magic\, Drums & Love／ミートザホープス presents “Some 
- Buddy”（BASEMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 12:00／開演 12:00\n出演：Magic\, Drums & Love、
- ミートザホープス、少年キッズボウイ\nhttps://shimokita-l
- ive.com/events/2026-12-27-basement-8cc2b1/
-URL:https://shimokita-live.com/events/2026-12-27-basement-8cc2b1/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-basement-99dd35@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T183000
-DTEND;TZID=Asia/Tokyo:20261227T220000
-SUMMARY:LA SEÑAS✕Doxie 2man Live 狂宴 -KYOEN- Vol.8（BASEMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 18:30／開演 19:00\n出演：LA SEÑAS、Doxie\nhttp
- s://shimokita-live.com/events/2026-12-27-basement-99dd35/
-URL:https://shimokita-live.com/events/2026-12-27-basement-99dd35/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-basement-ca0e9e@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T190000
-DTEND;TZID=Asia/Tokyo:20261228T223000
-SUMMARY:ANGURA presents ‘SHOCK FACTOR 5’（BASEMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 19:00／開演 20:00\n出演：pinponpanpon、bed\nhtt
- ps://shimokita-live.com/events/2026-12-28-basement-ca0e9e/
-URL:https://shimokita-live.com/events/2026-12-28-basement-ca0e9e/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-basement-aa9d3c@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261229T173000
-DTEND;TZID=Asia/Tokyo:20261229T210000
-SUMMARY:BASEMENTBAR Presents. 12-2×12月（1日目）（BASEMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 17:30／開演 18:00\n出演：theトラウツ、弁
- 天ランド、teiichi、THE TAROS、ダウン・バイ・ロー、エ
- ブリデイトキメキ\nhttps://shimokita-live.com/events/2026-12-29-b
- asement-aa9d3c/
-URL:https://shimokita-live.com/events/2026-12-29-basement-aa9d3c/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-basement-e2fb50@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261230T173000
-DTEND;TZID=Asia/Tokyo:20261230T210000
-SUMMARY:BASEMENTBAR Presents. 12-2×12月（2日目）（BASEMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 17:30／開演 18:00\n出演：HOGO地球、すなお
- 、さらば帝国、志摩陽立、白い犬、ガミガミ\nhttps://sh
- imokita-live.com/events/2026-12-30-basement-e2fb50/
-URL:https://shimokita-live.com/events/2026-12-30-basement-e2fb50/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-basement-ea7627@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T190000
-DTEND;TZID=Asia/Tokyo:20261231T223000
-SUMMARY:CALABASH COUNTDOWN PARTY 2026-2027（BASEMENTBAR・THREE）（BAS
- EMENTBAR）
-LOCATION:下北沢BASEMENTBAR 東京都世田谷区代沢5-18-1 カラバ
- ッシュビルB1
-DESCRIPTION:開場 19:00\n出演：Fine\,Great、Glimpse Group、CheChe
- 、Dead By Inches、Fried Banana Shop、Giallo、GeGeGe、o_all、から
- 探し、からくりごっこ、砂の壁、年齢バンド、マイテ
- ィマウンテンズ、パターソン\nhttps://shimokita-live.com/even
- ts/2026-12-31-basement-ea7627/
-URL:https://shimokita-live.com/events/2026-12-31-basement-ea7627/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-05-basement-34b44a@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270105T180000
 DTEND;TZID=Asia/Tokyo:20270105T213000
 SUMMARY:UTAIZOME（BASEMENTBAR）
@@ -132,7 +34,7 @@ URL:https://shimokita-live.com/events/2027-01-05-basement-34b44a/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-basement-3a4ce8@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270108T190000
 DTEND;TZID=Asia/Tokyo:20270108T223000
 SUMMARY:Trinity（BASEMENTBAR）
@@ -145,7 +47,7 @@ URL:https://shimokita-live.com/events/2027-01-08-basement-3a4ce8/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-basement-5cc374@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270109T173000
 DTEND;TZID=Asia/Tokyo:20270109T210000
 SUMMARY:LET'S GO! Rockin'n'Rollin' vol.132 ～Happy New Year Rockin'Night
@@ -160,7 +62,7 @@ URL:https://shimokita-live.com/events/2027-01-09-basement-5cc374/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-basement-0870d6@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Little Tenderness（BASEMENTBAR）
@@ -174,7 +76,7 @@ URL:https://shimokita-live.com/events/2027-01-22-basement-0870d6/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-basement-b7ad02@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sings（Extended）（BASEMENTBAR）
@@ -189,7 +91,7 @@ URL:https://shimokita-live.com/events/2027-01-23-basement-b7ad02/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-basement-e92b6a@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270128T193000
 DTEND;TZID=Asia/Tokyo:20270128T230000
 SUMMARY:"国語"（BASEMENTBAR）
@@ -202,7 +104,7 @@ URL:https://shimokita-live.com/events/2027-01-28-basement-e92b6a/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-basement-b983bd@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T220000
 SUMMARY:踊る首 Vol.2（BASEMENTBAR）

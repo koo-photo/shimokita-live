@@ -17,18 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-27-shelter-95738b@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T120000
-DTEND;TZID=Asia/Tokyo:20261227T153000
-SUMMARY:畳ノ下ニ UNDERGROUNDヲ（SHELTER）
-LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
- 1
-DESCRIPTION:開場 12:00／開演 12:30\n出演：UG MAN、ABNORMALS、TH
- E DEAD PAN SPEAKERS\nチケット：https://www.loft-prj.co.jp/schedule/
- shelter/368691\nhttps://shimokita-live.com/events/2026-12-27-shelter-957
- 38b/
-URL:https://shimokita-live.com/events/2026-12-27-shelter-95738b/
-END:VEVENT
 END:VCALENDAR

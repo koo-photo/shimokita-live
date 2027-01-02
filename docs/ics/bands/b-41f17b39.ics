@@ -16,18 +16,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-27-livehaus-b5a2e9@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T193000
-DTEND;TZID=Asia/Tokyo:20261227T230000
-SUMMARY:UNLOCK Vol.2（LIVE HAUS）
-LOCATION:下北沢LIVE HAUS 東京都世田谷区北沢2-14-2 JOW3ビルB
- 1F
-DESCRIPTION:開場 19:30／開演 20:00\n出演：三IX、type-R、kmatt
- 、nouzen、szk、bay-b\nチケット：https://livehaus.jp/event/202612
- 27-478501/\nhttps://shimokita-live.com/events/2026-12-27-livehaus-b5a2e9
- /
-URL:https://shimokita-live.com/events/2026-12-27-livehaus-b5a2e9/
-END:VEVENT
 END:VCALENDAR

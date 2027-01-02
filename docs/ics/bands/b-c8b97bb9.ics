@@ -17,16 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-27-shangrila-bf00d7@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T130000
-DTEND;TZID=Asia/Tokyo:20261227T163000
-SUMMARY:山本琉愛生誕祭（シャングリラ）
-LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
- ia B1
-DESCRIPTION:開場 13:00／開演 13:30\n出演：ネクスタリア\nhtt
- ps://shimokita-live.com/events/2026-12-27-shangrila-bf00d7/
-URL:https://shimokita-live.com/events/2026-12-27-shangrila-bf00d7/
-END:VEVENT
 END:VCALENDAR

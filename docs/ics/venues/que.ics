@@ -18,87 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-que-9d9a21@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T164500
-DTEND;TZID=Asia/Tokyo:20261226T201500
-SUMMARY:Respect up beat “Amazing Stage Final”（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 16:45／開演 17:30\n出演：Respect up beat\nチケ
- ット：https://clubque.net/schedule/17190/\nhttps://shimokita-live.com
- /events/2026-12-26-que-9d9a21/
-URL:https://shimokita-live.com/events/2026-12-26-que-9d9a21/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-que-19ce15@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261227T174500
-DTEND;TZID=Asia/Tokyo:20261227T211500
-SUMMARY:カスタネッツ・ワンマン60th HAPPY PARTY!!（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 17:45／開演 18:15\n出演：ザ・カスタネッ
- ツ\nチケット：https://clubque.net/schedule/17308/\nhttps://shimoki
- ta-live.com/events/2026-12-27-que-19ce15/
-URL:https://shimokita-live.com/events/2026-12-27-que-19ce15/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-que-1847e8@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T183000
-DTEND;TZID=Asia/Tokyo:20261228T220000
-SUMMARY:“IINE! Allergy Ⅱ”（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 18:30／開演 19:00\n出演：MASTARICA、生音バ
- ンド、サトウタイジ\nチケット：https://clubque.net/schedule
- /17234/\nhttps://shimokita-live.com/events/2026-12-28-que-1847e8/
-URL:https://shimokita-live.com/events/2026-12-28-que-1847e8/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-que-0779a3@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261229T170000
-DTEND;TZID=Asia/Tokyo:20261229T203000
-SUMMARY:KOGA COVER NIGHT 2026 -RED SIDE-（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 17:00／開演 17:30\nチケット：https://clubque.n
- et/schedule/17145/\nhttps://shimokita-live.com/events/2026-12-29-que-077
- 9a3/
-URL:https://shimokita-live.com/events/2026-12-29-que-0779a3/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-que-3d9d5d@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261230T173000
-DTEND;TZID=Asia/Tokyo:20261230T210000
-SUMMARY:KOGA COVER NIGHT 2026 -WHITE SIDE-（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 17:30／開演 18:00\nチケット：https://clubque.n
- et/schedule/17149/\nhttps://shimokita-live.com/events/2026-12-30-que-3d9
- d5d/
-URL:https://shimokita-live.com/events/2026-12-30-que-3d9d5d/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-que-03d697@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T154500
-DTEND;TZID=Asia/Tokyo:20261231T191500
-SUMMARY:QUE'S COUNTDOWN 2027（CLUB Que）
-LOCATION:下北沢CLUB Que 東京都世田谷区北沢2-5-2 ビッグベ
- ンビルB2
-DESCRIPTION:開場 15:45／開演 16:15\n出演：極東ファロスキ
- ッカー、赤いくらげ、ΣØΔØМ、TimeSlip-Rendezvous\nチケ
- ット：https://clubque.net/schedule/17507/\nhttps://shimokita-live.com
- /events/2026-12-31-que-03d697/
-URL:https://shimokita-live.com/events/2026-12-31-que-03d697/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-05-que-de2a98@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270105T183000
 DTEND;TZID=Asia/Tokyo:20270105T220000
 SUMMARY:"Brand New Days 〜ハナイキノアライヤロウドモ〜"（
@@ -112,7 +33,7 @@ URL:https://shimokita-live.com/events/2027-01-05-que-de2a98/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-que-058cc5@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270106T183000
 DTEND;TZID=Asia/Tokyo:20270106T220000
 SUMMARY:"スマイリー原島 天国の住人になって１年祭"（CL
@@ -126,7 +47,7 @@ URL:https://shimokita-live.com/events/2027-01-06-que-058cc5/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-que-5bc98d@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270109T180000
 DTEND;TZID=Asia/Tokyo:20270109T213000
 SUMMARY:"2027年も一休の日を開催します。「一休の日2027
@@ -140,7 +61,7 @@ URL:https://shimokita-live.com/events/2027-01-09-que-5bc98d/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-que-3bb5a9@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270110T180000
 DTEND;TZID=Asia/Tokyo:20270110T213000
 SUMMARY:"PENPALS 30th ANIVERSARY SERIES Vol.1 KAMIJO TWIN'S 60th "W"KANRE
@@ -154,7 +75,7 @@ URL:https://shimokita-live.com/events/2027-01-10-que-3bb5a9/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-que-cb1fd1@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270111T180000
 DTEND;TZID=Asia/Tokyo:20270111T213000
 SUMMARY:modern room 『The Sound Gallery "New Year Special"』（CLUB Que
@@ -169,7 +90,7 @@ URL:https://shimokita-live.com/events/2027-01-11-que-cb1fd1/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-que-7548b0@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270113T183000
 DTEND;TZID=Asia/Tokyo:20270113T220000
 SUMMARY:"Queの素敵な新春歌い初め’27"（CLUB Que）
@@ -182,7 +103,7 @@ URL:https://shimokita-live.com/events/2027-01-13-que-7548b0/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-que-be8341@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270114T183000
 DTEND;TZID=Asia/Tokyo:20270114T220000
 SUMMARY:多次元制御機構よだか presents「空論力」（CLUB Que
@@ -196,7 +117,7 @@ URL:https://shimokita-live.com/events/2027-01-14-que-be8341/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-que-8d773b@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270115T183000
 DTEND;TZID=Asia/Tokyo:20270115T220000
 SUMMARY:『井垣宏章』還暦！無限に成長期〜60歳のお誕生
@@ -213,7 +134,7 @@ URL:https://shimokita-live.com/events/2027-01-15-que-8d773b/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-que-c680ee@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270116T180000
 DTEND;TZID=Asia/Tokyo:20270116T213000
 SUMMARY:毒を喰らわばvol.3モナリザヘイトミー!! 3rd Annivers
@@ -228,7 +149,7 @@ URL:https://shimokita-live.com/events/2027-01-16-que-c680ee/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-que-bc8073@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270117T173000
 DTEND;TZID=Asia/Tokyo:20270117T210000
 SUMMARY:カミナリグモ BAND ONEMAN LIVE "Our Prologue at Dawn" -夜
@@ -242,7 +163,7 @@ URL:https://shimokita-live.com/events/2027-01-17-que-bc8073/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-que-ce6717@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270119T183000
 DTEND;TZID=Asia/Tokyo:20270119T220000
 SUMMARY:"New yeah!!!"（CLUB Que）
@@ -255,7 +176,7 @@ URL:https://shimokita-live.com/events/2027-01-19-que-ce6717/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-que-ec8467@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270120T183000
 DTEND;TZID=Asia/Tokyo:20270120T220000
 SUMMARY:"新春最大喜録会"（CLUB Que）
@@ -268,7 +189,7 @@ URL:https://shimokita-live.com/events/2027-01-20-que-ec8467/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-que-343e17@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270121T183000
 DTEND;TZID=Asia/Tokyo:20270121T220000
 SUMMARY:"其々のロード"（CLUB Que）
@@ -281,7 +202,7 @@ URL:https://shimokita-live.com/events/2027-01-21-que-343e17/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-que-4c81d4@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270122T183000
 DTEND;TZID=Asia/Tokyo:20270122T220000
 SUMMARY:"BUZZ PLANET TOURS vol.2"（CLUB Que）
@@ -294,7 +215,7 @@ URL:https://shimokita-live.com/events/2027-01-22-que-4c81d4/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-que-6012c8@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270123T180000
 DTEND;TZID=Asia/Tokyo:20270123T213000
 SUMMARY:「壊れる/生かされる あれが人間だよ。吸う、吸
@@ -308,7 +229,7 @@ URL:https://shimokita-live.com/events/2027-01-23-que-6012c8/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-que-74f263@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270124T180000
 DTEND;TZID=Asia/Tokyo:20270124T213000
 SUMMARY:"タオヤメマスラヲ’27"（CLUB Que）
@@ -322,7 +243,7 @@ URL:https://shimokita-live.com/events/2027-01-24-que-74f263/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-que-01bac6@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270128T183000
 DTEND;TZID=Asia/Tokyo:20270128T220000
 SUMMARY:MOMOSU IS NOT DEAD. 〜ももすとバンドの方程式〜（CLU
@@ -336,7 +257,7 @@ URL:https://shimokita-live.com/events/2027-01-28-que-01bac6/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-que-f07c46@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DEAD or ALIVE 番外編　Shinwaホールディングス(株)　N
@@ -350,7 +271,7 @@ URL:https://shimokita-live.com/events/2027-01-30-que-f07c46/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-que-ecb4bc@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:穴井仁吉 68th Birthday Live Momo Yama Ana Q Sakana Keita + Ha

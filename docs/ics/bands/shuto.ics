@@ -16,18 +16,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-28-flowers-ceb68e@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T143000
-DTEND;TZID=Asia/Tokyo:20261228T180000
-SUMMARY:GEAR（Flowers Loft）
-LOCATION:下北沢Flowers Loft 東京都世田谷区北沢2-24-5 SHIMOKIT
- A FRONT B1
-DESCRIPTION:開場 14:30／開演 15:00\n出演：dansa med dig、Highvva
- ter、Forbear、shuto、Walm、Cusper、Michi Nakano、回春李、Dead 
- By Inches\nチケット：https://www.loft-prj.co.jp/schedule/flowerslof
- t/368812\nhttps://shimokita-live.com/events/2026-12-28-flowers-ceb68e/
-URL:https://shimokita-live.com/events/2026-12-28-flowers-ceb68e/
-END:VEVENT
 END:VCALENDAR

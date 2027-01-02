@@ -17,31 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-29-shelter-48e039@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261229T184500
-DTEND;TZID=Asia/Tokyo:20261229T221500
-SUMMARY:IdolPunch presents ViolentPops vol.82『IdolPunch vs 四星球』
- （SHELTER）
-LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
- 1
-DESCRIPTION:開場 18:45／開演 19:30\n出演：IdolPunch、四星球\n
- チケット：https://livepocket.jp/e/fthnv\nhttps://shimokita-live.com
- /events/2026-12-29-shelter-48e039/
-URL:https://shimokita-live.com/events/2026-12-29-shelter-48e039/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-30-shelter-830a55@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261230T183000
-DTEND;TZID=Asia/Tokyo:20261230T220000
-SUMMARY:ViolentPops vol.83『IdolPunch ONE MAN LIVE』（SHELTER）
-LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
- 1
-DESCRIPTION:開場 18:30／開演 19:00\n出演：IdolPunch\nチケット
- ：https://www.loft-prj.co.jp/schedule/shelter/368466\nhttps://shimokita
- -live.com/events/2026-12-30-shelter-830a55/
-URL:https://shimokita-live.com/events/2026-12-30-shelter-830a55/
-END:VEVENT
 END:VCALENDAR

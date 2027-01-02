@@ -18,37 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-251-f3e464@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261226T160000
-DTEND;TZID=Asia/Tokyo:20261226T193000
-SUMMARY:JaccaPoP presents マジメな話もしてもいい？年末SP（
- CLUB251）
-LOCATION:下北沢CLUB251 東京都世田谷区代沢5-29-15 SYビルB1
-DESCRIPTION:開場 16:00\n出演：JaccaPoP、MID POP、ピューパ!!、
- i_andscape.、CUBΣLIC、グデイ、ZIPPYS\nhttps://shimokita-live.com/
- events/2026-12-26-251-f3e464/
-URL:https://shimokita-live.com/events/2026-12-26-251-f3e464/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-shangrila-f1d9c1@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261231T110000
-DTEND;TZID=Asia/Tokyo:20261231T143000
-SUMMARY:『NEW AGE WEEKEND 2026』FINAL COUNTDOWN（シャングリラ）
-LOCATION:下北沢シャングリラ 東京都世田谷区北沢2-4-5 mos
- ia B1
-DESCRIPTION:開場 11:00／開演 11:30\n出演：雨模様のソラリ
- ス、SOMOSOMO、KIKO、KACHIDOKI、パピプペポは難しい、may in
-  film、猫の眼に宇宙、ROY、Limited GIIRFRIEND、メルクマー
- ルメルマール、PUREMOROH、kijō no kūron、棘-おどろ-、会
- 心ノ一撃、YOUR ADVISORY BOARD、グデイ、Noreco\nhttps://shimoki
- ta-live.com/events/2026-12-31-shangrila-f1d9c1/
-URL:https://shimokita-live.com/events/2026-12-31-shangrila-f1d9c1/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-08-251-dfe2b0@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270108T182000
 DTEND;TZID=Asia/Tokyo:20270108T215000
 SUMMARY:カレンちゃん生誕祭2027（CLUB251）

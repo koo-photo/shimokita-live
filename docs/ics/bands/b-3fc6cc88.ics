@@ -18,21 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-29-chikamatsu-514fd9@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:『CHIKAMATSU COUNTDOWN 26/27』Day.4（近松）
-LOCATION:下北沢近松 東京都世田谷区北沢2-14-16 北沢プラ
- ザB1F
-DESCRIPTION:出演：Navy HERETIC、プルスタンス、マクラ、Fuse
- e、メトロワ、サウルス、Seskimo、イロムク、ココラシ
- カ\nhttps://shimokita-live.com/events/2026-12-29-chikamatsu-514fd9/
-URL:https://shimokita-live.com/events/2026-12-29-chikamatsu-514fd9/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-17-chikamatsu-c11a17@shimokita-live-navi
-DTSTAMP:20261226T143211Z
+DTSTAMP:20270102T154757Z
 DTSTART;TZID=Asia/Tokyo:20270117T153000
 DTEND;TZID=Asia/Tokyo:20270117T190000
 SUMMARY:『世界は君が創るモノ』（近松）

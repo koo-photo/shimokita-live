@@ -17,18 +17,4 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2026-12-28-shelter-d3631b@shimokita-live-navi
-DTSTAMP:20261226T143211Z
-DTSTART;TZID=Asia/Tokyo:20261228T183000
-DTEND;TZID=Asia/Tokyo:20261228T220000
-SUMMARY:まりクリ大忘年会《東京編》（SHELTER）
-LOCATION:下北沢SHELTER 東京都世田谷区北沢2-6-10 仙田ビルB
- 1
-DESCRIPTION:開場 18:30／開演 19:00\n出演：クリトリック・
- リス、DJ後藤まりこ、トップシークレットマン\nチケ
- ット：https://www.loft-prj.co.jp/schedule/shelter/362325\nhttps://shi
- mokita-live.com/events/2026-12-28-shelter-d3631b/
-URL:https://shimokita-live.com/events/2026-12-28-shelter-d3631b/
-END:VEVENT
 END:VCALENDAR
